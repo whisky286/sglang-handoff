@@ -1,54 +1,62 @@
-# SGLang FT request-recovery 验证状态（2026-11-30）
+# SGLang FT request-recovery 验证状态（2026-11-30，第二轮）
 
 ## 代码版本
 - 仓库: /home/hww/projects/sglang
 - 分支: npu-0908-request-continuity
-- HEAD: 1826c4bb7 (fix(ft): resync control-plane fan-out on route mask change)
-- 与远端 flurway/npu-0908-request-continuity 一致（ahead 0 / behind 0），线性追加提交
-- 本次改动: manager.py / tokenizer_manager.py / run_ft_request_recovery.sh，+15 -1
-  - FaultToleranceManager 新增 on_route_changed 回调，route DP mask 变化时触发
-  - TokenizerManager 用 update_control_communicator_fan_out(sum(mask)) 重设控制面 fan-out
+- HEAD: df4c4e78a (fix(ft): allow cancellation while request recovery is paused)
+- 与远端 flurway/npu-0908-request-continuity 一致，线性历史
+- 相关提交:
+  - 1826c4bb7 fix(ft): resync control-plane fan-out on route mask change（本次主改动）
+  - df4c4e78a fix(ft): allow cancellation while request recovery is paused（外部 agent 修复）
 
 ## 运行环境
 - 服务器: sg144 (node73-144), CANN 9.0.0, driver 26.1.1
-- NPU: ASCEND_RT_VISIBLE_DEVICES=12,13,14,15（env.sh 设定，运行时空闲）
+- NPU: ASCEND_RT_VISIBLE_DEVICES=12,13,14,15
 - Python: /home/hww/miniconda3/envs/sglang-ft/bin/python (3.11.15, torch_npu 2.10.0.post2)
-  - 注意: 默认 /usr/bin/python 与 envs/sglang 是 3.9 / torch_npu 2.8.0，会因 `str | None` 和
-    缺少 torch_npu.npu.set_op_timeout_ms 失败，不能用于 FT
+  - 注意: /usr/bin/python 与 envs/sglang 为 3.9 / torch_npu 2.8.0，会失败，不能用于 FT
 - 模型: /mnt/share/weights/DeepSeek-V2-Lite-Chat
-- 命令:
-  bash test/manual/ep/run_ft_request_recovery.sh --device npu --case all
+- 命令: bash test/manual/ep/run_ft_request_recovery.sh --device npu --case all
+  以及单独 --case repeat
 
-## 结果: 3 PASS / 1 FAIL / 1 NOT RUN
+## 结果: 4 PASS / 1 FAIL
 | case | 结果 | 说明 |
 |---|---|---|
-| nonstream | PASS | 故障->暂停->scale-down->恢复重放 |
-| stream | PASS | 同上，流式 |
-| before-first | PASS | 首 token 前故障 |
-| cancel | FAIL | abort_request 返回 HTTP 503 |
-| repeat | NOT RUN | all 在 cancel 失败后中止 |
+| nonstream | PASS | |
+| stream | PASS | |
+| before-first | PASS | |
+| repeat | PASS | 两轮故障（kill rank1, rank2），两次 scale-down success，membership_epoch 1->2 |
+| cancel | FAIL | abort 已 200，但后续 scale_down 等待 ACK 600s 超时 |
 
-三个 PASS 的 case 都完成了故障注入后 scale-down 提交新 route mask 并恢复重放，
-说明 on_route_changed -> fan-out 重同步路径在真实 4 卡 NPU 上工作正常，控制面未挂死。
+### repeat 关键证据
+- run: artifacts/ft_request_recovery/run-20261130-202507-411997
+- scale-down-1: {"success":true,"membership_epoch":1}
+- scale-down-2: {"success":true,"membership_epoch":2}
+- result.json: success true
+结论: on_route_changed -> fan-out 重同步在多次 route mask 变化下工作正常。
 
-## cancel 失败根因（与本次改动无关）
-日志: [19:09:32] FAIL: abort_request returned HTTP 503
+## cancel 失败分析（新问题，位于 abort 修复之后）
+日志: artifacts/ft_request_recovery/run-20261130-200023-4092837/cancel/server.log
+时间线:
+- 20:10:24 rank2/rank3 NPU stream synchronize timeout (507046)，KV release deferred until device recovery
+- 20:10:24 POST /generate -> 503（符合预期）
+- 20:10:24 POST /abort_request -> 200 OK（df4c4e78a 生效）
+- 20:20:24 fault tolerance apply scale_down failed:  （空消息 = asyncio.TimeoutError）
+- 20:20:24 kill_process_tree，server 保留诊断
 
-- python/sglang/srt/entrypoints/http_server.py:192 FT_ADMISSION_BYPASS_PATHS
-  只含 /fault_tolerance/status, /fault_tolerance/apply, /health, /metrics, /ping
-- http_server.py:461-469 的 fault_tolerance_admission_gate 在 FT 暂停期间
-  对所有非 bypass 路径返回 503
-- /abort_request 不在白名单，导致暂停期间取消在途请求被 503 挡住
-- 该行为来自 edaee40bf feat(ft): add DP-only fault tolerance，非 1826c4bb7 引入
+分析:
+- _send_command_collect 等待存活 rank 0,2,3 的 ACK，600s 内未收齐
+- 最可能 rank2 在 stream timeout 后卡住，无法处理 FT 控制命令
+- 与 fan-out 改动无关: FT 命令 ACK 走 send_to_scheduler 原始 ZMQ + PendingFTCommand，
+  不是 on_route_changed 重设的 FanOutCommunicator
+- 其他 4 个 case 也出现 stream timeout 但均恢复；cancel 中 rank2 未恢复
 
-## 其他观察
-- cancel case 注入故障时，server.log 出现 Device 2 stream synchronize timeout
-  (AclrtSynchronizeStreamWithTimeout, 507046)，随 abort 时刻出现，需确认是否预期
-- 失败后脚本按设计保留 server: PID 3084414，端口 31000，NPU 12-15 仍占用
-- 产物目录: artifacts/ft_request_recovery/run-20261130-185947-2935331 (9.1MB)
-- 控制台日志: artifacts/ft_request_recovery/console-ft-20261130-185947.log
+## 待外部 agent 分析
+1. 为什么 cancel 场景 abort 之后 rank2 的 FT 控制命令 ACK 超时（设备恢复是否卡住）
+2. abort 一个位于已 kill rank 上的请求，是否影响存活 rank 的控制面/设备恢复
+3. 是否需要让 scale_down 对已故障 rank 的 ACK 更宽容，或先完成设备恢复再下发命令
 
-## 建议
-1. 将 /abort_request 加入 FT_ADMISSION_BYPASS_PATHS，再重跑 cancel
-2. 单独跑 --case repeat（两轮故障，最能验证多次 mask 变化时 fan-out 反复重设）
-3. 确认 Device 2 stream timeout 是否故障注入的预期现象
+## 产物
+- 第一轮（3 PASS / cancel 503）: validation/2026-11-30/logs/（旧）
+- 第二轮:
+  - repeat: validation/2026-11-30/logs/repeat/
+  - cancel: validation/2026-11-30/logs/cancel-v2/
