@@ -1,0 +1,269 @@
+[18:59:48] nonstream: starting npu server PID=2935443
+[18:59:58] nonstream: waiting for status (10s / 900s)
+[19:00:08] nonstream: waiting for status (20s / 900s)
+[19:00:18] nonstream: waiting for status (30s / 900s)
+[19:00:28] nonstream: waiting for status (40s / 900s)
+[19:00:38] nonstream: waiting for status (50s / 900s)
+[19:00:48] nonstream: waiting for status (60s / 900s)
+[19:00:58] nonstream: waiting for status (70s / 900s)
+awk: fatal: cannot open file `/proc/2960520/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/2960659/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/2960739/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/2960834/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/2962159/status' for reading: No such file or directory
+[19:01:11] nonstream: kill own rank 1 PID=2942044, round=1
+[19:01:21] nonstream: waiting for status (10s / 180s)
+awk: fatal: cannot open file `/proc/2965573/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/2965613/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/2965644/status' for reading: No such file or directory
+[19:02:38] nonstream: PASS (original clients finished; recovery records released)
+test/manual/ep/run_ft_request_recovery.sh: line 194: 2935443 Killed                  DEEP_USE_MODE=ops SGLANG_USE_MESSAGE_QUEUE_BROADCASTER=0 SGLANG_ONE_VISIBLE_DEVICE_PER_PROCESS=0 SGLANG_FORCE_STREAM_INTERVAL=1 python -m sglang.launch_server "${args[@]}" > "$CASE_DIR/server.log" 2>&1
+[19:02:48] stream: starting npu server PID=2988218
+[19:02:58] stream: waiting for status (10s / 900s)
+[19:03:08] stream: waiting for status (20s / 900s)
+[19:03:18] stream: waiting for status (30s / 900s)
+[19:03:28] stream: waiting for status (40s / 900s)
+[19:03:38] stream: waiting for status (50s / 900s)
+awk: fatal: cannot open file `/proc/3008393/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/3008407/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/3008479/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/3008593/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/3010211/status' for reading: No such file or directory
+[19:03:53] stream: kill own rank 1 PID=2994848, round=1
+awk: fatal: cannot open file `/proc/3013557/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/3013578/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/3013691/status' for reading: No such file or directory
+[19:05:22] stream: PASS (original clients finished; recovery records released)
+test/manual/ep/run_ft_request_recovery.sh: line 194: 2988218 Killed                  DEEP_USE_MODE=ops SGLANG_USE_MESSAGE_QUEUE_BROADCASTER=0 SGLANG_ONE_VISIBLE_DEVICE_PER_PROCESS=0 SGLANG_FORCE_STREAM_INTERVAL=1 python -m sglang.launch_server "${args[@]}" > "$CASE_DIR/server.log" 2>&1
+[19:05:33] before-first: starting npu server PID=3036558
+[19:05:43] before-first: waiting for status (10s / 900s)
+[19:05:53] before-first: waiting for status (20s / 900s)
+[19:06:03] before-first: waiting for status (30s / 900s)
+[19:06:13] before-first: waiting for status (40s / 900s)
+[19:06:23] before-first: waiting for status (50s / 900s)
+awk: fatal: cannot open file `/proc/3056574/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/3056587/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/3056671/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/3056693/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/3057177/status' for reading: No such file or directory
+[19:06:36] before-first: kill own rank 1 PID=3042740, round=1
+awk: fatal: cannot open file `/proc/3060350/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/3060377/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/3060393/status' for reading: No such file or directory
+[19:08:05] before-first: PASS (original clients finished; recovery records released)
+test/manual/ep/run_ft_request_recovery.sh: line 194: 3036558 Killed                  DEEP_USE_MODE=ops SGLANG_USE_MESSAGE_QUEUE_BROADCASTER=0 SGLANG_ONE_VISIBLE_DEVICE_PER_PROCESS=0 SGLANG_FORCE_STREAM_INTERVAL=1 python -m sglang.launch_server "${args[@]}" > "$CASE_DIR/server.log" 2>&1
+[19:08:16] cancel: starting npu server PID=3084414
+[19:08:26] cancel: waiting for status (10s / 900s)
+[19:08:36] cancel: waiting for status (20s / 900s)
+[19:08:46] cancel: waiting for status (30s / 900s)
+[19:08:56] cancel: waiting for status (40s / 900s)
+[19:09:06] cancel: waiting for status (50s / 900s)
+awk: fatal: cannot open file `/proc/3104515/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/3104565/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/3104606/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/3104637/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/3105388/status' for reading: No such file or directory
+[19:09:22] cancel: kill own rank 1 PID=3090696, round=1
+[19:09:32] cancel: waiting for status (10s / 180s)
+[19:09:32] FAIL: abort_request returned HTTP 503
+[2026-11-30 19:09:27] INFO:     127.0.0.1:50176 - "GET /fault_tolerance/status HTTP/1.1" 200 OK
+[2026-11-30 19:09:27] INFO:     127.0.0.1:50192 - "GET /fault_tolerance/status HTTP/1.1" 200 OK
+[2026-11-30 19:09:27] INFO:     127.0.0.1:50200 - "GET /fault_tolerance/status HTTP/1.1" 200 OK
+[2026-11-30 19:09:27] INFO:     127.0.0.1:50210 - "GET /fault_tolerance/status HTTP/1.1" 200 OK
+[2026-11-30 19:09:28] INFO:     127.0.0.1:50226 - "GET /fault_tolerance/status HTTP/1.1" 200 OK
+[2026-11-30 19:09:28] INFO:     127.0.0.1:50234 - "GET /fault_tolerance/status HTTP/1.1" 200 OK
+[2026-11-30 19:09:28] INFO:     127.0.0.1:50238 - "GET /fault_tolerance/status HTTP/1.1" 200 OK
+[2026-11-30 19:09:28] INFO:     127.0.0.1:50246 - "GET /fault_tolerance/status HTTP/1.1" 200 OK
+[2026-11-30 19:09:29] INFO:     127.0.0.1:50250 - "GET /fault_tolerance/status HTTP/1.1" 200 OK
+[2026-11-30 19:09:29] INFO:     127.0.0.1:50254 - "GET /fault_tolerance/status HTTP/1.1" 200 OK
+[2026-11-30 19:09:29] INFO:     127.0.0.1:50260 - "GET /fault_tolerance/status HTTP/1.1" 200 OK
+[2026-11-30 19:09:29] INFO:     127.0.0.1:50270 - "GET /fault_tolerance/status HTTP/1.1" 200 OK
+[2026-11-30 19:09:29] INFO:     127.0.0.1:50286 - "GET /fault_tolerance/status HTTP/1.1" 200 OK
+[2026-11-30 19:09:30] INFO:     127.0.0.1:50296 - "GET /fault_tolerance/status HTTP/1.1" 200 OK
+[2026-11-30 19:09:30] INFO:     127.0.0.1:50310 - "GET /fault_tolerance/status HTTP/1.1" 200 OK
+[2026-11-30 19:09:30] INFO:     127.0.0.1:34276 - "GET /fault_tolerance/status HTTP/1.1" 200 OK
+[2026-11-30 19:09:30] INFO:     127.0.0.1:34290 - "GET /fault_tolerance/status HTTP/1.1" 200 OK
+[2026-11-30 19:09:31] INFO:     127.0.0.1:34292 - "GET /fault_tolerance/status HTTP/1.1" 200 OK
+[2026-11-30 19:09:31] INFO:     127.0.0.1:34296 - "GET /fault_tolerance/status HTTP/1.1" 200 OK
+[2026-11-30 19:09:31] INFO:     127.0.0.1:34306 - "GET /fault_tolerance/status HTTP/1.1" 200 OK
+[2026-11-30 19:09:31] INFO:     127.0.0.1:34310 - "GET /fault_tolerance/status HTTP/1.1" 200 OK
+[2026-11-30 19:09:31] INFO:     127.0.0.1:34324 - "GET /fault_tolerance/status HTTP/1.1" 200 OK
+[2026-11-30 19:09:32] INFO:     127.0.0.1:34340 - "GET /fault_tolerance/status HTTP/1.1" 200 OK
+[2026-11-30 19:09:32] INFO:     127.0.0.1:34350 - "GET /fault_tolerance/status HTTP/1.1" 200 OK
+[2026-11-30 19:09:32 DP3 TP3 EP3] NPU FT scheduler iteration failed: dp_rank=3
+Traceback (most recent call last):
+  File "/home/hww/projects/sglang/python/sglang/srt/managers/scheduler.py", line 1566, in _run_event_loop_fault_tolerance
+    dispatch_event_loop(self)
+  File "/home/hww/projects/sglang/python/sglang/srt/managers/scheduler.py", line 4943, in dispatch_event_loop
+    scheduler.event_loop_normal()
+  File "/home/hww/miniconda3/envs/sglang-ft/lib/python3.11/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hww/projects/sglang/python/sglang/srt/managers/scheduler.py", line 1803, in event_loop_normal
+    result = self.run_batch(batch)
+             ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hww/projects/sglang/python/sglang/srt/utils/nvtx_utils.py", line 109, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hww/projects/sglang/python/sglang/srt/managers/scheduler.py", line 3758, in run_batch
+    batch_result = self.model_worker.forward_batch_generation(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hww/projects/sglang/python/sglang/srt/managers/tp_worker.py", line 564, in forward_batch_generation
+    out = self.model_runner.forward(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hww/projects/sglang/python/sglang/srt/model_executor/model_runner.py", line 1403, in forward
+    output = self._maybe_rebalance_after_rank_fault(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hww/projects/sglang/python/sglang/srt/model_executor/model_runner.py", line 1911, in _maybe_rebalance_after_rank_fault
+    and bool(
+        ^^^^^
+RuntimeError: operator():../torch_npu/csrc/aten/common/LocalScalarDenseNpu.cpp:23 NPU function error: c10_npu::acl::AclrtSynchronizeStreamWithTimeout(copy_stream), error code is 507046
+[ERROR] 2026-11-30-19:09:32 (PID:3090698, Device:3, RankID:-1) ERR00100 PTA call acl api failed
+[Error]: In the specified timeout waiting event, all tasks in the specified stream are not completed. 
+        Rectify the fault based on the error information in the ascend log.
+[PID: 3090698] 2026-11-30-19:09:32.445.719 Execution_Error_Stream_Synchronize_Timeout(EE1002): Stream synchronize timeout. rtStreamSynchronizeWithTimeout execution failed.
+        Possible Cause: 1. The timeout interval may be improperly set.
+        Solution: 1. Check whether the timeout interval is properly set. 2. Check whether the network is normal.
+        TraceBack (most recent call last):
+        synchronize stream timeout, timeout = 10000ms[FUNC:ReportCallError][FILE:log_inner.cpp][LINE:148]
+
+[2026-11-30 19:09:32 DP3 TP3 EP3] FT discarded 1 in-flight request(s); KV release deferred until device recovery: operator():../torch_npu/csrc/aten/common/LocalScalarDenseNpu.cpp:23 NPU function error: c10_npu::acl::AclrtSynchronizeStreamWithTimeout(copy_stream), error code is 507046
+[ERROR] 2026-11-30-19:09:32 (PID:3090698, Device:3, RankID:-1) ERR00100 PTA call acl api failed
+[Error]: In the specified timeout waiting event, all tasks in the specified stream are not completed. 
+        Rectify the fault based on the error information in the ascend log.
+[PID: 3090698] 2026-11-30-19:09:32.445.719 Execution_Error_Stream_Synchronize_Timeout(EE1002): Stream synchronize timeout. rtStreamSynchronizeWithTimeout execution failed.
+        Possible Cause: 1. The timeout interval may be improperly set.
+        Solution: 1. Check whether the timeout interval is properly set. 2. Check whether the network is normal.
+        TraceBack (most recent call last):
+        synchronize stream timeout, timeout = 10000ms[FUNC:ReportCallError][FILE:log_inner.cpp][LINE:148]
+
+[2026-11-30 19:09:32] FT observed scheduler exception on rank 3: operator():../torch_npu/csrc/aten/common/LocalScalarDenseNpu.cpp:23 NPU function error: c10_npu::acl::AclrtSynchronizeStreamWithTimeout(copy_stream), error code is 507046
+[ERROR] 2026-11-30-19:09:32 (PID:3090698, Device:3, RankID:-1) ERR00100 PTA call acl api failed
+[Error]: In the specified timeout waiting event, all tasks in the specified stream are not completed. 
+        Rectify the fault based on the error information in the ascend log.
+[PID: 3090698] 2026-11-30-19:09:32.445.719 Execution_Error_Stream_Synchronize_Timeout(EE1002): Stream synchronize timeout. rtStreamSynchronizeWithTimeout execution failed.
+        Possible Cause: 1. The timeout interval may be improperly set.
+        Solution: 1. Check whether the timeout interval is properly set. 2. Check whether the network is normal.
+        TraceBack (most recent call last):
+        synchronize stream timeout, timeout = 10000ms[FUNC:ReportCallError][FILE:log_inner.cpp][LINE:148]
+
+[2026-11-30 19:09:32 DP0 TP0 EP0] NPU FT scheduler iteration failed: dp_rank=0
+Traceback (most recent call last):
+  File "/home/hww/projects/sglang/python/sglang/srt/managers/scheduler.py", line 1566, in _run_event_loop_fault_tolerance
+    dispatch_event_loop(self)
+  File "/home/hww/projects/sglang/python/sglang/srt/managers/scheduler.py", line 4943, in dispatch_event_loop
+    scheduler.event_loop_normal()
+  File "/home/hww/miniconda3/envs/sglang-ft/lib/python3.11/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hww/projects/sglang/python/sglang/srt/managers/scheduler.py", line 1803, in event_loop_normal
+    result = self.run_batch(batch)
+             ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hww/projects/sglang/python/sglang/srt/utils/nvtx_utils.py", line 109, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hww/projects/sglang/python/sglang/srt/managers/scheduler.py", line 3758, in run_batch
+    batch_result = self.model_worker.forward_batch_generation(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hww/projects/sglang/python/sglang/srt/managers/tp_worker.py", line 564, in forward_batch_generation
+    out = self.model_runner.forward(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hww/projects/sglang/python/sglang/srt/model_executor/model_runner.py", line 1403, in forward
+    output = self._maybe_rebalance_after_rank_fault(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hww/projects/sglang/python/sglang/srt/model_executor/model_runner.py", line 1911, in _maybe_rebalance_after_rank_fault
+    and bool(
+        ^^^^^
+RuntimeError: operator():../torch_npu/csrc/aten/common/LocalScalarDenseNpu.cpp:23 NPU function error: c10_npu::acl::AclrtSynchronizeStreamWithTimeout(copy_stream), error code is 507046
+[ERROR] 2026-11-30-19:09:32 (PID:3090605, Device:0, RankID:-1) ERR00100 PTA call acl api failed
+[Error]: In the specified timeout waiting event, all tasks in the specified stream are not completed. 
+        Rectify the fault based on the error information in the ascend log.
+[PID: 3090605] 2026-11-30-19:09:32.439.675 Execution_Error_Stream_Synchronize_Timeout(EE1002): Stream synchronize timeout. rtStreamSynchronizeWithTimeout execution failed.
+        Possible Cause: 1. The timeout interval may be improperly set.
+        Solution: 1. Check whether the timeout interval is properly set. 2. Check whether the network is normal.
+        TraceBack (most recent call last):
+        synchronize stream timeout, timeout = 10000ms[FUNC:ReportCallError][FILE:log_inner.cpp][LINE:148]
+
+[2026-11-30 19:09:32] FT observed scheduler exception on rank 0: operator():../torch_npu/csrc/aten/common/LocalScalarDenseNpu.cpp:23 NPU function error: c10_npu::acl::AclrtSynchronizeStreamWithTimeout(copy_stream), error code is 507046
+[ERROR] 2026-11-30-19:09:32 (PID:3090605, Device:0, RankID:-1) ERR00100 PTA call acl api failed
+[Error]: In the specified timeout waiting event, all tasks in the specified stream are not completed. 
+        Rectify the fault based on the error information in the ascend log.
+[PID: 3090605] 2026-11-30-19:09:32.439.675 Execution_Error_Stream_Synchronize_Timeout(EE1002): Stream synchronize timeout. rtStreamSynchronizeWithTimeout execution failed.
+        Possible Cause: 1. The timeout interval may be improperly set.
+        Solution: 1. Check whether the timeout interval is properly set. 2. Check whether the network is normal.
+        TraceBack (most recent call last):
+        synchronize stream timeout, timeout = 10000ms[FUNC:ReportCallError][FILE:log_inner.cpp][LINE:148]
+
+[2026-11-30 19:09:32 DP0 TP0 EP0] FT discarded 1 in-flight request(s); KV release deferred until device recovery: operator():../torch_npu/csrc/aten/common/LocalScalarDenseNpu.cpp:23 NPU function error: c10_npu::acl::AclrtSynchronizeStreamWithTimeout(copy_stream), error code is 507046
+[ERROR] 2026-11-30-19:09:32 (PID:3090605, Device:0, RankID:-1) ERR00100 PTA call acl api failed
+[Error]: In the specified timeout waiting event, all tasks in the specified stream are not completed. 
+        Rectify the fault based on the error information in the ascend log.
+[PID: 3090605] 2026-11-30-19:09:32.439.675 Execution_Error_Stream_Synchronize_Timeout(EE1002): Stream synchronize timeout. rtStreamSynchronizeWithTimeout execution failed.
+        Possible Cause: 1. The timeout interval may be improperly set.
+        Solution: 1. Check whether the timeout interval is properly set. 2. Check whether the network is normal.
+        TraceBack (most recent call last):
+        synchronize stream timeout, timeout = 10000ms[FUNC:ReportCallError][FILE:log_inner.cpp][LINE:148]
+
+[2026-11-30 19:09:32 DP2 TP2 EP2] NPU FT scheduler iteration failed: dp_rank=2
+Traceback (most recent call last):
+  File "/home/hww/projects/sglang/python/sglang/srt/managers/scheduler.py", line 1566, in _run_event_loop_fault_tolerance
+    dispatch_event_loop(self)
+  File "/home/hww/projects/sglang/python/sglang/srt/managers/scheduler.py", line 4943, in dispatch_event_loop
+    scheduler.event_loop_normal()
+  File "/home/hww/miniconda3/envs/sglang-ft/lib/python3.11/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hww/projects/sglang/python/sglang/srt/managers/scheduler.py", line 1803, in event_loop_normal
+    result = self.run_batch(batch)
+             ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hww/projects/sglang/python/sglang/srt/utils/nvtx_utils.py", line 109, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hww/projects/sglang/python/sglang/srt/managers/scheduler.py", line 3758, in run_batch
+    batch_result = self.model_worker.forward_batch_generation(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hww/projects/sglang/python/sglang/srt/managers/tp_worker.py", line 564, in forward_batch_generation
+    out = self.model_runner.forward(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hww/projects/sglang/python/sglang/srt/model_executor/model_runner.py", line 1403, in forward
+    output = self._maybe_rebalance_after_rank_fault(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hww/projects/sglang/python/sglang/srt/model_executor/model_runner.py", line 1911, in _maybe_rebalance_after_rank_fault
+    and bool(
+        ^^^^^
+RuntimeError: operator():../torch_npu/csrc/aten/common/LocalScalarDenseNpu.cpp:23 NPU function error: c10_npu::acl::AclrtSynchronizeStreamWithTimeout(copy_stream), error code is 507046
+[ERROR] 2026-11-30-19:09:32 (PID:3090697, Device:2, RankID:-1) ERR00100 PTA call acl api failed
+[Error]: In the specified timeout waiting event, all tasks in the specified stream are not completed. 
+        Rectify the fault based on the error information in the ascend log.
+[PID: 3090697] 2026-11-30-19:09:32.446.924 Execution_Error_Stream_Synchronize_Timeout(EE1002): Stream synchronize timeout. rtStreamSynchronizeWithTimeout execution failed.
+        Possible Cause: 1. The timeout interval may be improperly set.
+        Solution: 1. Check whether the timeout interval is properly set. 2. Check whether the network is normal.
+        TraceBack (most recent call last):
+        synchronize stream timeout, timeout = 10000ms[FUNC:ReportCallError][FILE:log_inner.cpp][LINE:148]
+
+[2026-11-30 19:09:32] FT observed scheduler exception on rank 2: operator():../torch_npu/csrc/aten/common/LocalScalarDenseNpu.cpp:23 NPU function error: c10_npu::acl::AclrtSynchronizeStreamWithTimeout(copy_stream), error code is 507046
+[ERROR] 2026-11-30-19:09:32 (PID:3090697, Device:2, RankID:-1) ERR00100 PTA call acl api failed
+[Error]: In the specified timeout waiting event, all tasks in the specified stream are not completed. 
+        Rectify the fault based on the error information in the ascend log.
+[PID: 3090697] 2026-11-30-19:09:32.446.924 Execution_Error_Stream_Synchronize_Timeout(EE1002): Stream synchronize timeout. rtStreamSynchronizeWithTimeout execution failed.
+        Possible Cause: 1. The timeout interval may be improperly set.
+        Solution: 1. Check whether the timeout interval is properly set. 2. Check whether the network is normal.
+        TraceBack (most recent call last):
+        synchronize stream timeout, timeout = 10000ms[FUNC:ReportCallError][FILE:log_inner.cpp][LINE:148]
+
+[2026-11-30 19:09:32 DP2 TP2 EP2] FT discarded 1 in-flight request(s); KV release deferred until device recovery: operator():../torch_npu/csrc/aten/common/LocalScalarDenseNpu.cpp:23 NPU function error: c10_npu::acl::AclrtSynchronizeStreamWithTimeout(copy_stream), error code is 507046
+[ERROR] 2026-11-30-19:09:32 (PID:3090697, Device:2, RankID:-1) ERR00100 PTA call acl api failed
+[Error]: In the specified timeout waiting event, all tasks in the specified stream are not completed. 
+        Rectify the fault based on the error information in the ascend log.
+[PID: 3090697] 2026-11-30-19:09:32.446.924 Execution_Error_Stream_Synchronize_Timeout(EE1002): Stream synchronize timeout. rtStreamSynchronizeWithTimeout execution failed.
+        Possible Cause: 1. The timeout interval may be improperly set.
+        Solution: 1. Check whether the timeout interval is properly set. 2. Check whether the network is normal.
+        TraceBack (most recent call last):
+        synchronize stream timeout, timeout = 10000ms[FUNC:ReportCallError][FILE:log_inner.cpp][LINE:148]
+
+[2026-11-30 19:09:32] INFO:     127.0.0.1:34356 - "GET /fault_tolerance/status HTTP/1.1" 200 OK
+/home/hww/miniconda3/envs/sglang-ft/lib/python3.11/site-packages/starlette/middleware/base.py:193: FastAPIDeprecationWarning: ORJSONResponse is deprecated, FastAPI now serializes data directly to JSON bytes via Pydantic when a return type or response model is set, which is faster and doesn't need a custom response class. Read more in the FastAPI docs: https://fastapi.tiangolo.com/advanced/custom-response/#orjson-or-response-model and https://fastapi.tiangolo.com/tutorial/response-model/
+  response = await self.dispatch_func(request, call_next)
+[2026-11-30 19:09:32] INFO:     127.0.0.1:34364 - "POST /generate HTTP/1.1" 503 Service Unavailable
+[2026-11-30 19:09:32] INFO:     127.0.0.1:34374 - "POST /abort_request HTTP/1.1" 503 Service Unavailable
+[19:09:32] Artifacts: /home/hww/projects/sglang/artifacts/ft_request_recovery/run-20261130-185947-2935331; own server PID=3084414 retained for diagnosis.
