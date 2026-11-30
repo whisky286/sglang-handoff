@@ -1,0 +1,1 @@
+{"ranks":[{"rank":0,"state":"healthy"},{"rank":1,"state":"dead"},{"rank":2,"state":"dead"},{"rank":3,"state":"healthy"}],"success":true,"message":"fault_tolerance_scale_down_committed","removed_ranks":[2],"membership_epoch":2}

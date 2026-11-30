@@ -1,13 +1,19 @@
-# SGLang FT request-recovery 验证状态（2026-11-30，第二轮）
+# SGLang FT request-recovery 验证状态（2026-11-30，最终）
+
+## 结论: 5/5 PASS
+代码: npu-0908-request-continuity @ 1046dba98
+命令: bash test/manual/ep/run_ft_request_recovery.sh --device npu --case all
+结果: nonstream / stream / before-first / cancel / repeat 全部 PASS
 
 ## 代码版本
 - 仓库: /home/hww/projects/sglang
 - 分支: npu-0908-request-continuity
-- HEAD: df4c4e78a (fix(ft): allow cancellation while request recovery is paused)
+- HEAD: 1046dba98 (fix(ft): keep paused cancellations off dead scheduler sockets)
 - 与远端 flurway/npu-0908-request-continuity 一致，线性历史
 - 相关提交:
-  - 1826c4bb7 fix(ft): resync control-plane fan-out on route mask change（本次主改动）
-  - df4c4e78a fix(ft): allow cancellation while request recovery is paused（外部 agent 修复）
+  - 1826c4bb7 fix(ft): resync control-plane fan-out on route mask change（主改动）
+  - df4c4e78a fix(ft): allow cancellation while request recovery is paused
+  - 1046dba98 fix(ft): keep paused cancellations off dead scheduler sockets
 
 ## 运行环境
 - 服务器: sg144 (node73-144), CANN 9.0.0, driver 26.1.1
@@ -15,48 +21,32 @@
 - Python: /home/hww/miniconda3/envs/sglang-ft/bin/python (3.11.15, torch_npu 2.10.0.post2)
   - 注意: /usr/bin/python 与 envs/sglang 为 3.9 / torch_npu 2.8.0，会失败，不能用于 FT
 - 模型: /mnt/share/weights/DeepSeek-V2-Lite-Chat
-- 命令: bash test/manual/ep/run_ft_request_recovery.sh --device npu --case all
-  以及单独 --case repeat
 
-## 结果: 4 PASS / 1 FAIL
-| case | 结果 | 说明 |
+## 第三轮结果（最终）
+| case | 结果 | 关键证据 |
 |---|---|---|
-| nonstream | PASS | |
-| stream | PASS | |
-| before-first | PASS | |
-| repeat | PASS | 两轮故障（kill rank1, rank2），两次 scale-down success，membership_epoch 1->2 |
-| cancel | FAIL | abort 已 200，但后续 scale_down 等待 ACK 600s 超时 |
+| nonstream | PASS | 非流式重放结果精确 |
+| stream | PASS | 流式前缀保留、恢复续接 |
+| before-first | PASS | 首 token 前故障恢复 |
+| cancel | PASS | abort 200；scale_down success epoch1；resumed_requests=3, active=0 |
+| repeat | PASS | 两轮 scale_down success epoch1/2；resumed_requests=8, active=0 |
 
-### repeat 关键证据
-- run: artifacts/ft_request_recovery/run-20261130-202507-411997
-- scale-down-1: {"success":true,"membership_epoch":1}
-- scale-down-2: {"success":true,"membership_epoch":2}
-- result.json: success true
-结论: on_route_changed -> fan-out 重同步在多次 route mask 变化下工作正常。
+- 单测: test/registered/unit/fault_tolerance/test_request_recovery.py -> 37 passed
+- cancel 耗时约 2.5 分钟（上一轮在 scale_down ACK 处 600s 超时）
+- repeat 连续 kill rank1/rank2，两次 route mask 变化均正常
 
-## cancel 失败分析（新问题，位于 abort 修复之后）
-日志: artifacts/ft_request_recovery/run-20261130-200023-4092837/cancel/server.log
-时间线:
-- 20:10:24 rank2/rank3 NPU stream synchronize timeout (507046)，KV release deferred until device recovery
-- 20:10:24 POST /generate -> 503（符合预期）
-- 20:10:24 POST /abort_request -> 200 OK（df4c4e78a 生效）
-- 20:20:24 fault tolerance apply scale_down failed:  （空消息 = asyncio.TimeoutError）
-- 20:20:24 kill_process_tree，server 保留诊断
-
-分析:
-- _send_command_collect 等待存活 rank 0,2,3 的 ACK，600s 内未收齐
-- 最可能 rank2 在 stream timeout 后卡住，无法处理 FT 控制命令
-- 与 fan-out 改动无关: FT 命令 ACK 走 send_to_scheduler 原始 ZMQ + PendingFTCommand，
-  不是 on_route_changed 重设的 FanOutCommunicator
-- 其他 4 个 case 也出现 stream timeout 但均恢复；cancel 中 rank2 未恢复
-
-## 待外部 agent 分析
-1. 为什么 cancel 场景 abort 之后 rank2 的 FT 控制命令 ACK 超时（设备恢复是否卡住）
-2. abort 一个位于已 kill rank 上的请求，是否影响存活 rank 的控制面/设备恢复
-3. 是否需要让 scale_down 对已故障 rank 的 ACK 更宽容，或先完成设备恢复再下发命令
+## 修复演进
+1. 第一轮（1826c4bb7）: nonstream/stream/before-first PASS；cancel 因 /abort_request
+   不在 FT_ADMISSION_BYPASS_PATHS 返回 503；repeat 未跑
+2. 第二轮（df4c4e78a）: abort 放行成功，但后续 scale_down 等存活 rank ACK 600s 超时；
+   rank2 在 NPU stream timeout 后疑似卡死；repeat PASS
+3. 第三轮（1046dba98）: 暂停期取消不再向仍连着死 rank 的 DPC socket 广播 abort，
+   scale_down 正常下发；5/5 PASS
 
 ## 产物
-- 第一轮（3 PASS / cancel 503）: validation/2026-11-30/logs/（旧）
-- 第二轮:
-  - repeat: validation/2026-11-30/logs/repeat/
-  - cancel: validation/2026-11-30/logs/cancel-v2/
+- 第一轮: logs/（旧）
+- 第二轮: logs/repeat/, logs/cancel-v2/
+- 第三轮: logs/round3/
+  - console.log, result.json
+  - cancel: scale-down-1.json, cancel.json.http, final-status.json, server.log.gz
+  - repeat: scale-down-1/2.json, final-status.json, server.log.gz

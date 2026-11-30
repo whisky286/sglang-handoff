@@ -1,0 +1,97 @@
+[22:53:11] nonstream: starting npu server PID=1060068
+[22:53:21] nonstream: waiting for status (10s / 900s)
+[22:53:31] nonstream: waiting for status (20s / 900s)
+[22:53:41] nonstream: waiting for status (30s / 900s)
+[22:53:51] nonstream: waiting for status (40s / 900s)
+[22:54:01] nonstream: waiting for status (50s / 900s)
+[22:54:11] nonstream: waiting for status (60s / 900s)
+[22:54:21] nonstream: waiting for status (70s / 900s)
+awk: fatal: cannot open file `/proc/1085403/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/1085419/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/1085438/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/1085446/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/1087144/status' for reading: No such file or directory
+[22:54:32] nonstream: kill own rank 1 PID=1069660, round=1
+[22:54:42] nonstream: waiting for status (10s / 180s)
+awk: fatal: cannot open file `/proc/1090627/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/1090683/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/1090794/status' for reading: No such file or directory
+[22:55:59] nonstream: PASS (original clients finished; recovery records released)
+test/manual/ep/run_ft_request_recovery.sh: line 194: 1060068 Killed                  DEEP_USE_MODE=ops SGLANG_USE_MESSAGE_QUEUE_BROADCASTER=0 SGLANG_ONE_VISIBLE_DEVICE_PER_PROCESS=0 SGLANG_FORCE_STREAM_INTERVAL=1 python -m sglang.launch_server "${args[@]}" > "$CASE_DIR/server.log" 2>&1
+[22:56:13] stream: starting npu server PID=1115004
+[22:56:23] stream: waiting for status (10s / 900s)
+[22:56:33] stream: waiting for status (20s / 900s)
+[22:56:43] stream: waiting for status (30s / 900s)
+[22:56:53] stream: waiting for status (40s / 900s)
+[22:57:03] stream: waiting for status (50s / 900s)
+awk: fatal: cannot open file `/proc/1135863/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/1135896/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/1136026/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/1136050/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/1137578/status' for reading: No such file or directory
+[22:57:18] stream: kill own rank 1 PID=1121554, round=1
+[22:57:29] stream: waiting for status (10s / 180s)
+awk: fatal: cannot open file `/proc/1140512/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/1140533/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/1140543/status' for reading: No such file or directory
+[22:58:49] stream: PASS (original clients finished; recovery records released)
+test/manual/ep/run_ft_request_recovery.sh: line 194: 1115004 Killed                  DEEP_USE_MODE=ops SGLANG_USE_MESSAGE_QUEUE_BROADCASTER=0 SGLANG_ONE_VISIBLE_DEVICE_PER_PROCESS=0 SGLANG_FORCE_STREAM_INTERVAL=1 python -m sglang.launch_server "${args[@]}" > "$CASE_DIR/server.log" 2>&1
+[22:59:03] before-first: starting npu server PID=1158840
+[22:59:13] before-first: waiting for status (10s / 900s)
+[22:59:23] before-first: waiting for status (20s / 900s)
+[22:59:33] before-first: waiting for status (30s / 900s)
+[22:59:43] before-first: waiting for status (40s / 900s)
+[22:59:53] before-first: waiting for status (50s / 900s)
+awk: fatal: cannot open file `/proc/1178027/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/1178131/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/1178230/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/1178995/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/1179722/status' for reading: No such file or directory
+[23:00:06] before-first: kill own rank 1 PID=1165217, round=1
+awk: fatal: cannot open file `/proc/1182819/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/1182875/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/1182885/status' for reading: No such file or directory
+[23:01:36] before-first: PASS (original clients finished; recovery records released)
+test/manual/ep/run_ft_request_recovery.sh: line 194: 1158840 Killed                  DEEP_USE_MODE=ops SGLANG_USE_MESSAGE_QUEUE_BROADCASTER=0 SGLANG_ONE_VISIBLE_DEVICE_PER_PROCESS=0 SGLANG_FORCE_STREAM_INTERVAL=1 python -m sglang.launch_server "${args[@]}" > "$CASE_DIR/server.log" 2>&1
+[23:01:51] cancel: starting npu server PID=1207778
+[23:02:01] cancel: waiting for status (10s / 900s)
+[23:02:11] cancel: waiting for status (20s / 900s)
+[23:02:21] cancel: waiting for status (30s / 900s)
+[23:02:31] cancel: waiting for status (40s / 900s)
+[23:02:41] cancel: waiting for status (50s / 900s)
+awk: fatal: cannot open file `/proc/1227785/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/1227882/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/1227972/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/1228056/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/1228894/status' for reading: No such file or directory
+[23:02:55] cancel: kill own rank 1 PID=1214219, round=1
+[23:03:06] cancel: waiting for status (10s / 180s)
+awk: fatal: cannot open file `/proc/1232574/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/1233774/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/1234632/status' for reading: No such file or directory
+[23:04:23] cancel: PASS (original clients finished; recovery records released)
+test/manual/ep/run_ft_request_recovery.sh: line 194: 1207778 Killed                  DEEP_USE_MODE=ops SGLANG_USE_MESSAGE_QUEUE_BROADCASTER=0 SGLANG_ONE_VISIBLE_DEVICE_PER_PROCESS=0 SGLANG_FORCE_STREAM_INTERVAL=1 python -m sglang.launch_server "${args[@]}" > "$CASE_DIR/server.log" 2>&1
+[23:04:35] repeat: starting npu server PID=1336351
+[23:04:45] repeat: waiting for status (10s / 900s)
+[23:04:55] repeat: waiting for status (20s / 900s)
+[23:05:05] repeat: waiting for status (30s / 900s)
+[23:05:15] repeat: waiting for status (40s / 900s)
+[23:05:25] repeat: waiting for status (50s / 900s)
+awk: fatal: cannot open file `/proc/1356466/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/1356480/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/1356510/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/1356551/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/1358168/status' for reading: No such file or directory
+[23:05:39] repeat: kill own rank 1 PID=1344102, round=1
+[23:05:49] repeat: waiting for status (10s / 180s)
+awk: fatal: cannot open file `/proc/1361222/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/1361330/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/1361435/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/1361548/status' for reading: No such file or directory
+[23:05:51] repeat: kill own rank 2 PID=1344103, round=2
+[23:06:02] repeat: waiting for status (10s / 180s)
+awk: fatal: cannot open file `/proc/1364581/status' for reading: No such file or directory
+awk: fatal: cannot open file `/proc/1364626/status' for reading: No such file or directory
+[23:07:19] repeat: PASS (original clients finished; recovery records released)
+test/manual/ep/run_ft_request_recovery.sh: line 194: 1336351 Killed                  DEEP_USE_MODE=ops SGLANG_USE_MESSAGE_QUEUE_BROADCASTER=0 SGLANG_ONE_VISIBLE_DEVICE_PER_PROCESS=0 SGLANG_FORCE_STREAM_INTERVAL=1 python -m sglang.launch_server "${args[@]}" > "$CASE_DIR/server.log" 2>&1
+[23:07:29] PASS: /home/hww/projects/sglang/artifacts/ft_request_recovery/run-20261130-225310-1059618/result.json
