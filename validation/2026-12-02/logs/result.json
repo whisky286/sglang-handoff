@@ -1,0 +1,25 @@
+{
+  "success": true,
+  "cases": [
+    {
+      "success": true,
+      "case": "before-first"
+    },
+    {
+      "success": true,
+      "case": "cancel"
+    },
+    {
+      "success": true,
+      "case": "nonstream"
+    },
+    {
+      "success": true,
+      "case": "repeat"
+    },
+    {
+      "success": true,
+      "case": "stream"
+    }
+  ]
+}

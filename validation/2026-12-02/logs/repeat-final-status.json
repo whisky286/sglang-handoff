@@ -1,0 +1,1 @@
+{"ranks":[{"rank":0,"state":"healthy"},{"rank":1,"state":"dead"},{"rank":2,"state":"dead"},{"rank":3,"state":"healthy"}],"membership_epoch":2,"request_recovery":{"active_requests":0,"reserved_tokens":0,"paused_requests":0,"resumed_requests":8,"recomputed_tokens":384,"stale_messages_dropped":5,"active":[]}}
