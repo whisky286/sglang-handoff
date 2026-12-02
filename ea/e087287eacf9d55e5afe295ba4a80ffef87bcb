@@ -1,0 +1,24 @@
+validation/2026-12-02-reliability/logs/survivor-fault/attempt.http
+  h_179f5bc4606ebb 1
+validation/2026-12-02-reliability/logs/survivor-fault/attempt.json
+  h_179f5bc4606ebb 1
+validation/2026-12-02-reliability/logs/survivor-fault/events.jsonl
+  h_179f5bc4606ebb 1-210
+validation/2026-12-02-reliability/logs/survivor-fault/second-scale-down-request.json
+  h_179f5bc4606ebb 1
+validation/2026-12-02-reliability/logs/survivor-fault/second-scale-down.http
+  h_179f5bc4606ebb 1
+validation/2026-12-02-reliability/logs/survivor-fault/second-scale-down.stderr
+  h_179f5bc4606ebb 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6+huawei.5",
+  "base_commit_sha": "eae087287eacf9d55e5afe295ba4a80ffef87bcb",
+  "prompts": {},
+  "humans": {
+    "h_179f5bc4606ebb": {
+      "author": "whisky286 <1258543135@qq.com>"
+    }
+  }
+}
