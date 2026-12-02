@@ -1,0 +1,92 @@
+{
+  "success": true,
+  "scenario": "joiner-exit",
+  "aborted_epoch": 2,
+  "resources": {
+    "ranks": [
+      {
+        "rank": 0,
+        "state": "healthy"
+      },
+      {
+        "rank": 1,
+        "state": "healthy"
+      },
+      {
+        "rank": 2,
+        "state": "healthy"
+      },
+      {
+        "rank": 3,
+        "state": "healthy"
+      }
+    ],
+    "membership_epoch": 3,
+    "serving_membership_epoch": 3,
+    "recovery": {
+      "epoch": null,
+      "phase": null,
+      "operation_in_progress": false,
+      "admission_open": true
+    },
+    "success": true,
+    "schedulers": {
+      "3": {
+        "rank": 3,
+        "generation": 3,
+        "candidate_epoch": null,
+        "candidate_state": "none",
+        "cleanup_error": null,
+        "candidate_groups": 0,
+        "retired_objects": 8,
+        "memory_allocated_bytes": 24604840960,
+        "memory_reserved_bytes": 25639780352,
+        "running": 0,
+        "waiting": 0,
+        "paused": false
+      },
+      "2": {
+        "rank": 2,
+        "generation": 3,
+        "candidate_epoch": null,
+        "candidate_state": "none",
+        "cleanup_error": null,
+        "candidate_groups": 0,
+        "retired_objects": 8,
+        "memory_allocated_bytes": 24604840960,
+        "memory_reserved_bytes": 25639780352,
+        "running": 0,
+        "waiting": 0,
+        "paused": false
+      },
+      "0": {
+        "rank": 0,
+        "generation": 3,
+        "candidate_epoch": null,
+        "candidate_state": "none",
+        "cleanup_error": null,
+        "candidate_groups": 0,
+        "retired_objects": 8,
+        "memory_allocated_bytes": 24604845056,
+        "memory_reserved_bytes": 25641877504,
+        "running": 0,
+        "waiting": 0,
+        "paused": false
+      },
+      "1": {
+        "rank": 1,
+        "generation": 3,
+        "candidate_epoch": null,
+        "candidate_state": "none",
+        "cleanup_error": null,
+        "candidate_groups": 0,
+        "retired_objects": 0,
+        "memory_allocated_bytes": 24602587648,
+        "memory_reserved_bytes": 24989663232,
+        "running": 0,
+        "waiting": 0,
+        "paused": false
+      }
+    }
+  }
+}

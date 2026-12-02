@@ -1,0 +1,398 @@
+{
+  "success": true,
+  "cycles": [
+    {
+      "success": true,
+      "cycle": 1,
+      "recover": {
+        "ranks": [
+          {
+            "rank": 0,
+            "state": "healthy"
+          },
+          {
+            "rank": 1,
+            "state": "healthy"
+          },
+          {
+            "rank": 2,
+            "state": "healthy"
+          },
+          {
+            "rank": 3,
+            "state": "healthy"
+          }
+        ],
+        "success": true,
+        "message": "fault_tolerance_recover_committed",
+        "recovered_ranks": [
+          1
+        ],
+        "membership_epoch": 2,
+        "recovery_timings": {
+          "prepare_sec": 40.14041520000319,
+          "switch_sec": 4.842404039984103,
+          "total_sec": 44.98281923998729
+        }
+      },
+      "resources": {
+        "ranks": [
+          {
+            "rank": 0,
+            "state": "healthy"
+          },
+          {
+            "rank": 1,
+            "state": "healthy"
+          },
+          {
+            "rank": 2,
+            "state": "healthy"
+          },
+          {
+            "rank": 3,
+            "state": "healthy"
+          }
+        ],
+        "membership_epoch": 2,
+        "serving_membership_epoch": 2,
+        "recovery": {
+          "epoch": null,
+          "phase": null,
+          "operation_in_progress": false,
+          "admission_open": true
+        },
+        "success": true,
+        "schedulers": {
+          "2": {
+            "rank": 2,
+            "generation": 2,
+            "candidate_epoch": null,
+            "candidate_state": "none",
+            "cleanup_error": null,
+            "candidate_groups": 0,
+            "retired_objects": 8,
+            "memory_allocated_bytes": 24604840960,
+            "memory_reserved_bytes": 25639780352,
+            "running": 0,
+            "waiting": 0,
+            "paused": false
+          },
+          "3": {
+            "rank": 3,
+            "generation": 2,
+            "candidate_epoch": null,
+            "candidate_state": "none",
+            "cleanup_error": null,
+            "candidate_groups": 0,
+            "retired_objects": 8,
+            "memory_allocated_bytes": 24604840960,
+            "memory_reserved_bytes": 25639780352,
+            "running": 0,
+            "waiting": 0,
+            "paused": false
+          },
+          "0": {
+            "rank": 0,
+            "generation": 2,
+            "candidate_epoch": null,
+            "candidate_state": "none",
+            "cleanup_error": null,
+            "candidate_groups": 0,
+            "retired_objects": 8,
+            "memory_allocated_bytes": 24605256704,
+            "memory_reserved_bytes": 25641877504,
+            "running": 0,
+            "waiting": 0,
+            "paused": false
+          },
+          "1": {
+            "rank": 1,
+            "generation": 2,
+            "candidate_epoch": null,
+            "candidate_state": "none",
+            "cleanup_error": null,
+            "candidate_groups": 0,
+            "retired_objects": 0,
+            "memory_allocated_bytes": 24602176000,
+            "memory_reserved_bytes": 24989663232,
+            "running": 0,
+            "waiting": 0,
+            "paused": false
+          }
+        }
+      }
+    },
+    {
+      "success": true,
+      "cycle": 2,
+      "recover": {
+        "ranks": [
+          {
+            "rank": 0,
+            "state": "healthy"
+          },
+          {
+            "rank": 1,
+            "state": "healthy"
+          },
+          {
+            "rank": 2,
+            "state": "healthy"
+          },
+          {
+            "rank": 3,
+            "state": "healthy"
+          }
+        ],
+        "success": true,
+        "message": "fault_tolerance_recover_committed",
+        "recovered_ranks": [
+          1
+        ],
+        "membership_epoch": 4,
+        "recovery_timings": {
+          "prepare_sec": 31.594037970004138,
+          "switch_sec": 5.155650080007035,
+          "total_sec": 36.74968805001117
+        }
+      },
+      "resources": {
+        "ranks": [
+          {
+            "rank": 0,
+            "state": "healthy"
+          },
+          {
+            "rank": 1,
+            "state": "healthy"
+          },
+          {
+            "rank": 2,
+            "state": "healthy"
+          },
+          {
+            "rank": 3,
+            "state": "healthy"
+          }
+        ],
+        "membership_epoch": 4,
+        "serving_membership_epoch": 4,
+        "recovery": {
+          "epoch": null,
+          "phase": null,
+          "operation_in_progress": false,
+          "admission_open": true
+        },
+        "success": true,
+        "schedulers": {
+          "3": {
+            "rank": 3,
+            "generation": 4,
+            "candidate_epoch": null,
+            "candidate_state": "none",
+            "cleanup_error": null,
+            "candidate_groups": 0,
+            "retired_objects": 16,
+            "memory_allocated_bytes": 24604840960,
+            "memory_reserved_bytes": 25639780352,
+            "running": 0,
+            "waiting": 0,
+            "paused": false
+          },
+          "2": {
+            "rank": 2,
+            "generation": 4,
+            "candidate_epoch": null,
+            "candidate_state": "none",
+            "cleanup_error": null,
+            "candidate_groups": 0,
+            "retired_objects": 16,
+            "memory_allocated_bytes": 24604840960,
+            "memory_reserved_bytes": 25639780352,
+            "running": 0,
+            "waiting": 0,
+            "paused": false
+          },
+          "0": {
+            "rank": 0,
+            "generation": 4,
+            "candidate_epoch": null,
+            "candidate_state": "none",
+            "cleanup_error": null,
+            "candidate_groups": 0,
+            "retired_objects": 16,
+            "memory_allocated_bytes": 24605256704,
+            "memory_reserved_bytes": 25641877504,
+            "running": 0,
+            "waiting": 0,
+            "paused": false
+          },
+          "1": {
+            "rank": 1,
+            "generation": 4,
+            "candidate_epoch": null,
+            "candidate_state": "none",
+            "cleanup_error": null,
+            "candidate_groups": 0,
+            "retired_objects": 0,
+            "memory_allocated_bytes": 24602176000,
+            "memory_reserved_bytes": 24989663232,
+            "running": 0,
+            "waiting": 0,
+            "paused": false
+          }
+        }
+      }
+    },
+    {
+      "success": true,
+      "cycle": 3,
+      "recover": {
+        "ranks": [
+          {
+            "rank": 0,
+            "state": "healthy"
+          },
+          {
+            "rank": 1,
+            "state": "healthy"
+          },
+          {
+            "rank": 2,
+            "state": "healthy"
+          },
+          {
+            "rank": 3,
+            "state": "healthy"
+          }
+        ],
+        "success": true,
+        "message": "fault_tolerance_recover_committed",
+        "recovered_ranks": [
+          1
+        ],
+        "membership_epoch": 6,
+        "recovery_timings": {
+          "prepare_sec": 32.41766182001447,
+          "switch_sec": 4.533530999993673,
+          "total_sec": 36.951192820008146
+        }
+      },
+      "resources": {
+        "ranks": [
+          {
+            "rank": 0,
+            "state": "healthy"
+          },
+          {
+            "rank": 1,
+            "state": "healthy"
+          },
+          {
+            "rank": 2,
+            "state": "healthy"
+          },
+          {
+            "rank": 3,
+            "state": "healthy"
+          }
+        ],
+        "membership_epoch": 6,
+        "serving_membership_epoch": 6,
+        "recovery": {
+          "epoch": null,
+          "phase": null,
+          "operation_in_progress": false,
+          "admission_open": true
+        },
+        "success": true,
+        "schedulers": {
+          "2": {
+            "rank": 2,
+            "generation": 6,
+            "candidate_epoch": null,
+            "candidate_state": "none",
+            "cleanup_error": null,
+            "candidate_groups": 0,
+            "retired_objects": 24,
+            "memory_allocated_bytes": 24604840960,
+            "memory_reserved_bytes": 25639780352,
+            "running": 0,
+            "waiting": 0,
+            "paused": false
+          },
+          "3": {
+            "rank": 3,
+            "generation": 6,
+            "candidate_epoch": null,
+            "candidate_state": "none",
+            "cleanup_error": null,
+            "candidate_groups": 0,
+            "retired_objects": 24,
+            "memory_allocated_bytes": 24604840960,
+            "memory_reserved_bytes": 25639780352,
+            "running": 0,
+            "waiting": 0,
+            "paused": false
+          },
+          "0": {
+            "rank": 0,
+            "generation": 6,
+            "candidate_epoch": null,
+            "candidate_state": "none",
+            "cleanup_error": null,
+            "candidate_groups": 0,
+            "retired_objects": 24,
+            "memory_allocated_bytes": 24605256704,
+            "memory_reserved_bytes": 25641877504,
+            "running": 0,
+            "waiting": 0,
+            "paused": false
+          },
+          "1": {
+            "rank": 1,
+            "generation": 6,
+            "candidate_epoch": null,
+            "candidate_state": "none",
+            "cleanup_error": null,
+            "candidate_groups": 0,
+            "retired_objects": 0,
+            "memory_allocated_bytes": 24602176000,
+            "memory_reserved_bytes": 24989663232,
+            "running": 0,
+            "waiting": 0,
+            "paused": false
+          }
+        }
+      }
+    }
+  ],
+  "resource_growth": [
+    {
+      "rank": 0,
+      "allocated_growth_bytes": 0,
+      "reserved_growth_bytes": 0,
+      "retired_objects_growth": 16
+    },
+    {
+      "rank": 1,
+      "allocated_growth_bytes": 0,
+      "reserved_growth_bytes": 0,
+      "retired_objects_growth": 0
+    },
+    {
+      "rank": 2,
+      "allocated_growth_bytes": 0,
+      "reserved_growth_bytes": 0,
+      "retired_objects_growth": 16
+    },
+    {
+      "rank": 3,
+      "allocated_growth_bytes": 0,
+      "reserved_growth_bytes": 0,
+      "retired_objects_growth": 16
+    }
+  ],
+  "note": "记录首轮到末轮增量；未设置内存增长门槛，不把通过写成无资源增长。"
+}

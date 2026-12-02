@@ -1,0 +1,24 @@
+{
+  "phase_observations_complete": true,
+  "prepare_observed_start": 174498.01,
+  "switch_observed_start": 174527.28,
+  "commit_observed": 174532.09,
+  "new_requests_completed_during_prepare": 25,
+  "new_requests_started_during_prepare": 27,
+  "output_tokens_during_prepare": 472,
+  "output_tokens_per_second_during_prepare": 16.12572599932248,
+  "overlap_pass": true,
+  "long_spans_switch": true,
+  "timings": {
+    "prepare_sec": 29.272461860004114,
+    "switch_sec": 4.807956350006862,
+    "total_sec": 34.080418210010976
+  },
+  "long_request": {
+    "outcome": "normal",
+    "output_tokens": 1536,
+    "max_output_gap": 4.7999999999883585,
+    "http": 200
+  },
+  "prepare_probe_p95_latency": 0.2600000000093132
+}
