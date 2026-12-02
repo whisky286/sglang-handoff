@@ -1,0 +1,16 @@
+README.md
+  h_179f5bc4606ebb 25-29
+validation/2026-12-02-reliability/REPORT.md
+  h_179f5bc4606ebb 1-143
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6+huawei.5",
+  "base_commit_sha": "907b626bbb2d317f56405b95bcaddaa84364c67a",
+  "prompts": {},
+  "humans": {
+    "h_179f5bc4606ebb": {
+      "author": "whisky286 <1258543135@qq.com>"
+    }
+  }
+}
