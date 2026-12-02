@@ -1,0 +1,16 @@
+validation/2026-12-02-parallel-success/logs/admission.json
+  h_179f5bc4606ebb 1-1123
+validation/2026-12-02-parallel-success/logs/npu-smi.txt
+  h_179f5bc4606ebb 1-78
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6+huawei.5",
+  "base_commit_sha": "ca013590810a9fefa7aa278b9c4824aab1fbdfdb",
+  "prompts": {},
+  "humans": {
+    "h_179f5bc4606ebb": {
+      "author": "whisky286 <1258543135@qq.com>"
+    }
+  }
+}
