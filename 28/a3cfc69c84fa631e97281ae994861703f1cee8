@@ -1,0 +1,36 @@
+validation/2026-12-02-reliability/logs/cancel-summary.json
+  h_179f5bc4606ebb 1-92
+validation/2026-12-02-reliability/logs/commit.txt
+  h_179f5bc4606ebb 1
+validation/2026-12-02-reliability/logs/joiner-exit-summary.json
+  h_179f5bc4606ebb 1-92
+validation/2026-12-02-reliability/logs/manifest.json
+  h_179f5bc4606ebb 1-45
+validation/2026-12-02-reliability/logs/normal-summary-key.json
+  h_179f5bc4606ebb 1-24
+validation/2026-12-02-reliability/logs/npu-smi.txt
+  h_179f5bc4606ebb 1-76
+validation/2026-12-02-reliability/logs/repeat-cycle-1-summary.json
+  h_179f5bc4606ebb 1-122
+validation/2026-12-02-reliability/logs/repeat-cycle-2-summary.json
+  h_179f5bc4606ebb 1-122
+validation/2026-12-02-reliability/logs/repeat-cycle-3-summary.json
+  h_179f5bc4606ebb 1-122
+validation/2026-12-02-reliability/logs/repeat-summary.json
+  h_179f5bc4606ebb 1-398
+validation/2026-12-02-reliability/logs/runtime-env.txt
+  h_179f5bc4606ebb 1-17
+validation/2026-12-02-reliability/logs/timeout-summary.json
+  h_179f5bc4606ebb 1-92
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6+huawei.5",
+  "base_commit_sha": "28a3cfc69c84fa631e97281ae994861703f1cee8",
+  "prompts": {},
+  "humans": {
+    "h_179f5bc4606ebb": {
+      "author": "whisky286 <1258543135@qq.com>"
+    }
+  }
+}
