@@ -22,3 +22,8 @@ SGLang NPU 故障容错（FT）验证交接仓库。
   - 结果: overlap_pass=true，准备期间 27 个新请求完成，prepare 30.4s / switch 4.8s，四卡 healthy
   - 对比: 上一轮 validation/2026-12-02-parallel 为探针排队不可结论
   - 日志: validation/2026-12-02-parallel-success/logs/
+- [2026-12-02 扩容并行准备可靠性验收（5/6 PASS）](validation/2026-12-02-reliability/REPORT.md)
+  - 代码: parallel-capacity-recovery @ a3313f28a（reliability 六场景）
+  - 结果: normal/repeat/joiner-exit/timeout/cancel PASS；survivor-fault FAIL（两次复现）
+  - 失败: 准备中杀 rank2 后 rank0/3 出现 stream 同步超时 507046 → pause 600s → scale_down ranks=[2] 无响应（HTTP 000）
+  - 日志: validation/2026-12-02-reliability/logs/
