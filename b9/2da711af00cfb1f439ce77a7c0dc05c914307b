@@ -1,0 +1,36 @@
+README.md
+  h_179f5bc4606ebb 20-24
+validation/2026-12-02-parallel-success/REPORT.md
+  h_179f5bc4606ebb 1-103
+validation/2026-12-02-parallel-success/logs/commit.txt
+  h_179f5bc4606ebb 1
+validation/2026-12-02-parallel-success/logs/console.log
+  h_179f5bc4606ebb 1-2
+validation/2026-12-02-parallel-success/logs/events.jsonl
+  h_179f5bc4606ebb 1-13
+validation/2026-12-02-parallel-success/logs/key-lines.txt
+  h_179f5bc4606ebb 1-6
+validation/2026-12-02-parallel-success/logs/launch-command.txt
+  h_179f5bc4606ebb 1
+validation/2026-12-02-parallel-success/logs/manifest.json
+  h_179f5bc4606ebb 1-37
+validation/2026-12-02-parallel-success/logs/recover.json
+  h_179f5bc4606ebb 1
+validation/2026-12-02-parallel-success/logs/runtime-env.txt
+  h_179f5bc4606ebb 1-16
+validation/2026-12-02-parallel-success/logs/scale-down.json
+  h_179f5bc4606ebb 1
+validation/2026-12-02-parallel-success/logs/summary-scalars.json
+  h_179f5bc4606ebb 1-47
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6+huawei.5",
+  "base_commit_sha": "b92da711af00cfb1f439ce77a7c0dc05c914307b",
+  "prompts": {},
+  "humans": {
+    "h_179f5bc4606ebb": {
+      "author": "whisky286 <1258543135@qq.com>"
+    }
+  }
+}
