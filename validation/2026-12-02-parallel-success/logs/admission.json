@@ -1,0 +1,1123 @@
+[
+  {
+    "id": "probe-0",
+    "sent": 158640.12,
+    "ended": 158640.42,
+    "planned": 158640.11,
+    "expected": 1,
+    "http": 200,
+    "curl_exit": 0,
+    "collector_exit": 0,
+    "input_tokens": 256,
+    "outcome": "normal",
+    "output_tokens": 1,
+    "ttft": 0.2900000000081491,
+    "tpot": null,
+    "max_output_gap": 0,
+    "duration": 0.3000000000174623,
+    "send_lag": 0.010000000009313226,
+    "increments": [
+      {
+        "at": 158640.41,
+        "count": 1
+      }
+    ],
+    "terminal": {
+      "at": 158640.41,
+      "count": 1,
+      "finish": "length",
+      "prompt": 256,
+      "error": false
+    }
+  },
+  {
+    "id": "probe-10",
+    "sent": 158650.14,
+    "ended": 158650.31,
+    "planned": 158650.13,
+    "expected": 1,
+    "http": 200,
+    "curl_exit": 0,
+    "collector_exit": 0,
+    "input_tokens": 256,
+    "outcome": "normal",
+    "output_tokens": 1,
+    "ttft": 0.16999999998370185,
+    "tpot": null,
+    "max_output_gap": 0,
+    "duration": 0.16999999998370185,
+    "send_lag": 0.010000000009313226,
+    "increments": [
+      {
+        "at": 158650.31,
+        "count": 1
+      }
+    ],
+    "terminal": {
+      "at": 158650.31,
+      "count": 1,
+      "finish": "length",
+      "prompt": 256,
+      "error": false
+    }
+  },
+  {
+    "id": "probe-11",
+    "sent": 158651.14,
+    "ended": 158651.40,
+    "planned": 158651.13,
+    "expected": 1,
+    "http": 200,
+    "curl_exit": 0,
+    "collector_exit": 0,
+    "input_tokens": 256,
+    "outcome": "normal",
+    "output_tokens": 1,
+    "ttft": 0.2599999999802094,
+    "tpot": null,
+    "max_output_gap": 0,
+    "duration": 0.2599999999802094,
+    "send_lag": 0.010000000009313226,
+    "increments": [
+      {
+        "at": 158651.40,
+        "count": 1
+      }
+    ],
+    "terminal": {
+      "at": 158651.40,
+      "count": 1,
+      "finish": "length",
+      "prompt": 256,
+      "error": false
+    }
+  },
+  {
+    "id": "probe-12",
+    "sent": 158652.14,
+    "ended": 158652.38,
+    "planned": 158652.14,
+    "expected": 1,
+    "http": 200,
+    "curl_exit": 0,
+    "collector_exit": 0,
+    "input_tokens": 256,
+    "outcome": "normal",
+    "output_tokens": 1,
+    "ttft": 0.23999999999068677,
+    "tpot": null,
+    "max_output_gap": 0,
+    "duration": 0.23999999999068677,
+    "send_lag": 0,
+    "increments": [
+      {
+        "at": 158652.38,
+        "count": 1
+      }
+    ],
+    "terminal": {
+      "at": 158652.38,
+      "count": 1,
+      "finish": "length",
+      "prompt": 256,
+      "error": false
+    }
+  },
+  {
+    "id": "probe-13",
+    "sent": 158653.14,
+    "ended": 158653.38,
+    "planned": 158653.14,
+    "expected": 1,
+    "http": 200,
+    "curl_exit": 0,
+    "collector_exit": 0,
+    "input_tokens": 256,
+    "outcome": "normal",
+    "output_tokens": 1,
+    "ttft": 0.23999999999068677,
+    "tpot": null,
+    "max_output_gap": 0,
+    "duration": 0.23999999999068677,
+    "send_lag": 0,
+    "increments": [
+      {
+        "at": 158653.38,
+        "count": 1
+      }
+    ],
+    "terminal": {
+      "at": 158653.38,
+      "count": 1,
+      "finish": "length",
+      "prompt": 256,
+      "error": false
+    }
+  },
+  {
+    "id": "probe-14",
+    "sent": 158654.15,
+    "ended": 158654.35,
+    "planned": 158654.14,
+    "expected": 1,
+    "http": 200,
+    "curl_exit": 0,
+    "collector_exit": 0,
+    "input_tokens": 256,
+    "outcome": "normal",
+    "output_tokens": 1,
+    "ttft": 0.20000000001164153,
+    "tpot": null,
+    "max_output_gap": 0,
+    "duration": 0.20000000001164153,
+    "send_lag": 0.009999999980209395,
+    "increments": [
+      {
+        "at": 158654.35,
+        "count": 1
+      }
+    ],
+    "terminal": {
+      "at": 158654.35,
+      "count": 1,
+      "finish": "length",
+      "prompt": 256,
+      "error": false
+    }
+  },
+  {
+    "id": "probe-15",
+    "sent": 158655.15,
+    "ended": 158655.43,
+    "planned": 158655.14,
+    "expected": 1,
+    "http": 200,
+    "curl_exit": 0,
+    "collector_exit": 0,
+    "input_tokens": 256,
+    "outcome": "normal",
+    "output_tokens": 1,
+    "ttft": 0.27000000001862645,
+    "tpot": null,
+    "max_output_gap": 0,
+    "duration": 0.27999999999883585,
+    "send_lag": 0.009999999980209395,
+    "increments": [
+      {
+        "at": 158655.42,
+        "count": 1
+      }
+    ],
+    "terminal": {
+      "at": 158655.42,
+      "count": 1,
+      "finish": "length",
+      "prompt": 256,
+      "error": false
+    }
+  },
+  {
+    "id": "probe-16",
+    "sent": 158656.15,
+    "ended": 158656.36,
+    "planned": 158656.14,
+    "expected": 1,
+    "http": 200,
+    "curl_exit": 0,
+    "collector_exit": 0,
+    "input_tokens": 256,
+    "outcome": "normal",
+    "output_tokens": 1,
+    "ttft": 0.20999999999185093,
+    "tpot": null,
+    "max_output_gap": 0,
+    "duration": 0.20999999999185093,
+    "send_lag": 0.009999999980209395,
+    "increments": [
+      {
+        "at": 158656.36,
+        "count": 1
+      }
+    ],
+    "terminal": {
+      "at": 158656.36,
+      "count": 1,
+      "finish": "length",
+      "prompt": 256,
+      "error": false
+    }
+  },
+  {
+    "id": "probe-17",
+    "sent": 158657.15,
+    "ended": 158657.30,
+    "planned": 158657.15,
+    "expected": 1,
+    "http": 200,
+    "curl_exit": 0,
+    "collector_exit": 0,
+    "input_tokens": 256,
+    "outcome": "normal",
+    "output_tokens": 1,
+    "ttft": 0.14999999999417923,
+    "tpot": null,
+    "max_output_gap": 0,
+    "duration": 0.14999999999417923,
+    "send_lag": 0,
+    "increments": [
+      {
+        "at": 158657.30,
+        "count": 1
+      }
+    ],
+    "terminal": {
+      "at": 158657.30,
+      "count": 1,
+      "finish": "length",
+      "prompt": 256,
+      "error": false
+    }
+  },
+  {
+    "id": "probe-18",
+    "sent": 158658.15,
+    "ended": 158658.37,
+    "planned": 158658.15,
+    "expected": 1,
+    "http": 200,
+    "curl_exit": 0,
+    "collector_exit": 0,
+    "input_tokens": 256,
+    "outcome": "normal",
+    "output_tokens": 1,
+    "ttft": 0.20999999999185093,
+    "tpot": null,
+    "max_output_gap": 0,
+    "duration": 0.22000000000116415,
+    "send_lag": 0,
+    "increments": [
+      {
+        "at": 158658.36,
+        "count": 1
+      }
+    ],
+    "terminal": {
+      "at": 158658.36,
+      "count": 1,
+      "finish": "length",
+      "prompt": 256,
+      "error": false
+    }
+  },
+  {
+    "id": "probe-19",
+    "sent": 158659.16,
+    "ended": 158659.42,
+    "planned": 158659.15,
+    "expected": 1,
+    "http": 200,
+    "curl_exit": 0,
+    "collector_exit": 0,
+    "input_tokens": 256,
+    "outcome": "normal",
+    "output_tokens": 1,
+    "ttft": 0.2600000000093132,
+    "tpot": null,
+    "max_output_gap": 0,
+    "duration": 0.2600000000093132,
+    "send_lag": 0.010000000009313226,
+    "increments": [
+      {
+        "at": 158659.42,
+        "count": 1
+      }
+    ],
+    "terminal": {
+      "at": 158659.42,
+      "count": 1,
+      "finish": "length",
+      "prompt": 256,
+      "error": false
+    }
+  },
+  {
+    "id": "probe-1",
+    "sent": 158641.12,
+    "ended": 158641.36,
+    "planned": 158641.12,
+    "expected": 1,
+    "http": 200,
+    "curl_exit": 0,
+    "collector_exit": 0,
+    "input_tokens": 256,
+    "outcome": "normal",
+    "output_tokens": 1,
+    "ttft": 0.23000000001047738,
+    "tpot": null,
+    "max_output_gap": 0,
+    "duration": 0.23999999999068677,
+    "send_lag": 0,
+    "increments": [
+      {
+        "at": 158641.35,
+        "count": 1
+      }
+    ],
+    "terminal": {
+      "at": 158641.35,
+      "count": 1,
+      "finish": "length",
+      "prompt": 256,
+      "error": false
+    }
+  },
+  {
+    "id": "probe-20",
+    "sent": 158660.16,
+    "ended": 158660.39,
+    "planned": 158660.15,
+    "expected": 1,
+    "http": 200,
+    "curl_exit": 0,
+    "collector_exit": 0,
+    "input_tokens": 256,
+    "outcome": "normal",
+    "output_tokens": 1,
+    "ttft": 0.23000000001047738,
+    "tpot": null,
+    "max_output_gap": 0,
+    "duration": 0.23000000001047738,
+    "send_lag": 0.010000000009313226,
+    "increments": [
+      {
+        "at": 158660.39,
+        "count": 1
+      }
+    ],
+    "terminal": {
+      "at": 158660.39,
+      "count": 1,
+      "finish": "length",
+      "prompt": 256,
+      "error": false
+    }
+  },
+  {
+    "id": "probe-21",
+    "sent": 158661.16,
+    "ended": 158661.32,
+    "planned": 158661.15,
+    "expected": 1,
+    "http": 200,
+    "curl_exit": 0,
+    "collector_exit": 0,
+    "input_tokens": 256,
+    "outcome": "normal",
+    "output_tokens": 1,
+    "ttft": 0.16000000000349246,
+    "tpot": null,
+    "max_output_gap": 0,
+    "duration": 0.16000000000349246,
+    "send_lag": 0.010000000009313226,
+    "increments": [
+      {
+        "at": 158661.32,
+        "count": 1
+      }
+    ],
+    "terminal": {
+      "at": 158661.32,
+      "count": 1,
+      "finish": "length",
+      "prompt": 256,
+      "error": false
+    }
+  },
+  {
+    "id": "probe-22",
+    "sent": 158662.16,
+    "ended": 158692.17,
+    "planned": 158662.16,
+    "expected": 1,
+    "http": 200,
+    "curl_exit": 28,
+    "collector_exit": 0,
+    "input_tokens": 256,
+    "outcome": "timeout",
+    "output_tokens": 0,
+    "ttft": null,
+    "tpot": null,
+    "max_output_gap": 0,
+    "duration": 30.010000000009313,
+    "send_lag": 0,
+    "increments": [],
+    "terminal": null
+  },
+  {
+    "id": "probe-23",
+    "sent": 158663.16,
+    "ended": 158663.33,
+    "planned": 158663.16,
+    "expected": 1,
+    "http": 200,
+    "curl_exit": 0,
+    "collector_exit": 0,
+    "input_tokens": 256,
+    "outcome": "normal",
+    "output_tokens": 1,
+    "ttft": 0.16999999998370185,
+    "tpot": null,
+    "max_output_gap": 0,
+    "duration": 0.16999999998370185,
+    "send_lag": 0,
+    "increments": [
+      {
+        "at": 158663.33,
+        "count": 1
+      }
+    ],
+    "terminal": {
+      "at": 158663.33,
+      "count": 1,
+      "finish": "length",
+      "prompt": 256,
+      "error": false
+    }
+  },
+  {
+    "id": "probe-24",
+    "sent": 158664.16,
+    "ended": 158664.44,
+    "planned": 158664.16,
+    "expected": 1,
+    "http": 200,
+    "curl_exit": 0,
+    "collector_exit": 0,
+    "input_tokens": 256,
+    "outcome": "normal",
+    "output_tokens": 1,
+    "ttft": 0.2699999999895226,
+    "tpot": null,
+    "max_output_gap": 0,
+    "duration": 0.27999999999883585,
+    "send_lag": 0,
+    "increments": [
+      {
+        "at": 158664.43,
+        "count": 1
+      }
+    ],
+    "terminal": {
+      "at": 158664.43,
+      "count": 1,
+      "finish": "length",
+      "prompt": 256,
+      "error": false
+    }
+  },
+  {
+    "id": "probe-25",
+    "sent": 158665.17,
+    "ended": 158695.18,
+    "planned": 158665.16,
+    "expected": 1,
+    "http": 200,
+    "curl_exit": 28,
+    "collector_exit": 0,
+    "input_tokens": 256,
+    "outcome": "timeout",
+    "output_tokens": 0,
+    "ttft": null,
+    "tpot": null,
+    "max_output_gap": 0,
+    "duration": 30.00999999998021,
+    "send_lag": 0.010000000009313226,
+    "increments": [],
+    "terminal": null
+  },
+  {
+    "id": "probe-26",
+    "sent": 158666.17,
+    "ended": 158666.35,
+    "planned": 158666.16,
+    "expected": 1,
+    "http": 200,
+    "curl_exit": 0,
+    "collector_exit": 0,
+    "input_tokens": 256,
+    "outcome": "normal",
+    "output_tokens": 1,
+    "ttft": 0.17999999999301508,
+    "tpot": null,
+    "max_output_gap": 0,
+    "duration": 0.17999999999301508,
+    "send_lag": 0.010000000009313226,
+    "increments": [
+      {
+        "at": 158666.35,
+        "count": 1
+      }
+    ],
+    "terminal": {
+      "at": 158666.35,
+      "count": 1,
+      "finish": "length",
+      "prompt": 256,
+      "error": false
+    }
+  },
+  {
+    "id": "probe-27",
+    "sent": 158667.17,
+    "ended": 158667.45,
+    "planned": 158667.17,
+    "expected": 1,
+    "http": 200,
+    "curl_exit": 0,
+    "collector_exit": 0,
+    "input_tokens": 256,
+    "outcome": "normal",
+    "output_tokens": 1,
+    "ttft": 0.27999999999883585,
+    "tpot": null,
+    "max_output_gap": 0,
+    "duration": 0.27999999999883585,
+    "send_lag": 0,
+    "increments": [
+      {
+        "at": 158667.45,
+        "count": 1
+      }
+    ],
+    "terminal": {
+      "at": 158667.45,
+      "count": 1,
+      "finish": "length",
+      "prompt": 256,
+      "error": false
+    }
+  },
+  {
+    "id": "probe-28",
+    "sent": 158668.17,
+    "ended": 158698.18,
+    "planned": 158668.17,
+    "expected": 1,
+    "http": 200,
+    "curl_exit": 28,
+    "collector_exit": 0,
+    "input_tokens": 256,
+    "outcome": "timeout",
+    "output_tokens": 0,
+    "ttft": null,
+    "tpot": null,
+    "max_output_gap": 0,
+    "duration": 30.00999999998021,
+    "send_lag": 0,
+    "increments": [],
+    "terminal": null
+  },
+  {
+    "id": "probe-29",
+    "sent": 158669.17,
+    "ended": 158669.35,
+    "planned": 158669.17,
+    "expected": 1,
+    "http": 200,
+    "curl_exit": 0,
+    "collector_exit": 0,
+    "input_tokens": 256,
+    "outcome": "normal",
+    "output_tokens": 1,
+    "ttft": 0.17999999999301508,
+    "tpot": null,
+    "max_output_gap": 0,
+    "duration": 0.17999999999301508,
+    "send_lag": 0,
+    "increments": [
+      {
+        "at": 158669.35,
+        "count": 1
+      }
+    ],
+    "terminal": {
+      "at": 158669.35,
+      "count": 1,
+      "finish": "length",
+      "prompt": 256,
+      "error": false
+    }
+  },
+  {
+    "id": "probe-2",
+    "sent": 158642.12,
+    "ended": 158642.31,
+    "planned": 158642.12,
+    "expected": 1,
+    "http": 200,
+    "curl_exit": 0,
+    "collector_exit": 0,
+    "input_tokens": 256,
+    "outcome": "normal",
+    "output_tokens": 1,
+    "ttft": 0.1900000000023283,
+    "tpot": null,
+    "max_output_gap": 0,
+    "duration": 0.1900000000023283,
+    "send_lag": 0,
+    "increments": [
+      {
+        "at": 158642.31,
+        "count": 1
+      }
+    ],
+    "terminal": {
+      "at": 158642.31,
+      "count": 1,
+      "finish": "length",
+      "prompt": 256,
+      "error": false
+    }
+  },
+  {
+    "id": "probe-30",
+    "sent": 158670.18,
+    "ended": 158670.44,
+    "planned": 158670.17,
+    "expected": 1,
+    "http": 200,
+    "curl_exit": 0,
+    "collector_exit": 0,
+    "input_tokens": 256,
+    "outcome": "normal",
+    "output_tokens": 1,
+    "ttft": 0.25,
+    "tpot": null,
+    "max_output_gap": 0,
+    "duration": 0.2600000000093132,
+    "send_lag": 0.009999999980209395,
+    "increments": [
+      {
+        "at": 158670.43,
+        "count": 1
+      }
+    ],
+    "terminal": {
+      "at": 158670.43,
+      "count": 1,
+      "finish": "length",
+      "prompt": 256,
+      "error": false
+    }
+  },
+  {
+    "id": "probe-31",
+    "sent": 158671.18,
+    "ended": 158671.19,
+    "planned": 158671.17,
+    "expected": 1,
+    "http": 503,
+    "curl_exit": 0,
+    "collector_exit": 0,
+    "input_tokens": 256,
+    "outcome": "rejected",
+    "output_tokens": 0,
+    "ttft": null,
+    "tpot": null,
+    "max_output_gap": 0,
+    "duration": 0.010000000009313226,
+    "send_lag": 0.009999999980209395,
+    "increments": [],
+    "terminal": null
+  },
+  {
+    "id": "probe-32",
+    "sent": 158672.18,
+    "ended": 158672.19,
+    "planned": 158672.18,
+    "expected": 1,
+    "http": 503,
+    "curl_exit": 0,
+    "collector_exit": 0,
+    "input_tokens": 256,
+    "outcome": "rejected",
+    "output_tokens": 0,
+    "ttft": null,
+    "tpot": null,
+    "max_output_gap": 0,
+    "duration": 0.010000000009313226,
+    "send_lag": 0,
+    "increments": [],
+    "terminal": null
+  },
+  {
+    "id": "probe-33",
+    "sent": 158673.18,
+    "ended": 158673.19,
+    "planned": 158673.18,
+    "expected": 1,
+    "http": 503,
+    "curl_exit": 0,
+    "collector_exit": 0,
+    "input_tokens": 256,
+    "outcome": "rejected",
+    "output_tokens": 0,
+    "ttft": null,
+    "tpot": null,
+    "max_output_gap": 0,
+    "duration": 0.010000000009313226,
+    "send_lag": 0,
+    "increments": [],
+    "terminal": null
+  },
+  {
+    "id": "probe-34",
+    "sent": 158674.19,
+    "ended": 158674.20,
+    "planned": 158674.18,
+    "expected": 1,
+    "http": 503,
+    "curl_exit": 0,
+    "collector_exit": 0,
+    "input_tokens": 256,
+    "outcome": "rejected",
+    "output_tokens": 0,
+    "ttft": null,
+    "tpot": null,
+    "max_output_gap": 0,
+    "duration": 0.010000000009313226,
+    "send_lag": 0.010000000009313226,
+    "increments": [],
+    "terminal": null
+  },
+  {
+    "id": "probe-35",
+    "sent": 158675.19,
+    "ended": 158675.20,
+    "planned": 158675.18,
+    "expected": 1,
+    "http": 503,
+    "curl_exit": 0,
+    "collector_exit": 0,
+    "input_tokens": 256,
+    "outcome": "rejected",
+    "output_tokens": 0,
+    "ttft": null,
+    "tpot": null,
+    "max_output_gap": 0,
+    "duration": 0.010000000009313226,
+    "send_lag": 0.010000000009313226,
+    "increments": [],
+    "terminal": null
+  },
+  {
+    "id": "probe-36",
+    "sent": 158676.19,
+    "ended": 158700.21,
+    "planned": 158676.18,
+    "expected": 1,
+    "http": 200,
+    "curl_exit": 0,
+    "collector_exit": 0,
+    "input_tokens": 256,
+    "outcome": "normal",
+    "output_tokens": 1,
+    "ttft": 24.019999999989523,
+    "tpot": null,
+    "max_output_gap": 0,
+    "duration": 24.019999999989523,
+    "send_lag": 0.010000000009313226,
+    "increments": [
+      {
+        "at": 158700.21,
+        "count": 1
+      }
+    ],
+    "terminal": {
+      "at": 158700.21,
+      "count": 1,
+      "finish": "length",
+      "prompt": 256,
+      "error": false
+    }
+  },
+  {
+    "id": "probe-37",
+    "sent": 158677.19,
+    "ended": 158677.39,
+    "planned": 158677.19,
+    "expected": 1,
+    "http": 200,
+    "curl_exit": 0,
+    "collector_exit": 0,
+    "input_tokens": 256,
+    "outcome": "normal",
+    "output_tokens": 1,
+    "ttft": 0.1900000000023283,
+    "tpot": null,
+    "max_output_gap": 0,
+    "duration": 0.20000000001164153,
+    "send_lag": 0,
+    "increments": [
+      {
+        "at": 158677.38,
+        "count": 1
+      }
+    ],
+    "terminal": {
+      "at": 158677.38,
+      "count": 1,
+      "finish": "length",
+      "prompt": 256,
+      "error": false
+    }
+  },
+  {
+    "id": "probe-38",
+    "sent": 158678.19,
+    "ended": 158678.36,
+    "planned": 158678.19,
+    "expected": 1,
+    "http": 200,
+    "curl_exit": 0,
+    "collector_exit": 0,
+    "input_tokens": 256,
+    "outcome": "normal",
+    "output_tokens": 1,
+    "ttft": 0.16000000000349246,
+    "tpot": null,
+    "max_output_gap": 0,
+    "duration": 0.16999999998370185,
+    "send_lag": 0,
+    "increments": [
+      {
+        "at": 158678.35,
+        "count": 1
+      }
+    ],
+    "terminal": {
+      "at": 158678.35,
+      "count": 1,
+      "finish": "length",
+      "prompt": 256,
+      "error": false
+    }
+  },
+  {
+    "id": "probe-3",
+    "sent": 158643.12,
+    "ended": 158643.28,
+    "planned": 158643.12,
+    "expected": 1,
+    "http": 200,
+    "curl_exit": 0,
+    "collector_exit": 0,
+    "input_tokens": 256,
+    "outcome": "normal",
+    "output_tokens": 1,
+    "ttft": 0.16000000000349246,
+    "tpot": null,
+    "max_output_gap": 0,
+    "duration": 0.16000000000349246,
+    "send_lag": 0,
+    "increments": [
+      {
+        "at": 158643.28,
+        "count": 1
+      }
+    ],
+    "terminal": {
+      "at": 158643.28,
+      "count": 1,
+      "finish": "length",
+      "prompt": 256,
+      "error": false
+    }
+  },
+  {
+    "id": "probe-4",
+    "sent": 158644.13,
+    "ended": 158644.36,
+    "planned": 158644.12,
+    "expected": 1,
+    "http": 200,
+    "curl_exit": 0,
+    "collector_exit": 0,
+    "input_tokens": 256,
+    "outcome": "normal",
+    "output_tokens": 1,
+    "ttft": 0.22999999998137355,
+    "tpot": null,
+    "max_output_gap": 0,
+    "duration": 0.22999999998137355,
+    "send_lag": 0.010000000009313226,
+    "increments": [
+      {
+        "at": 158644.36,
+        "count": 1
+      }
+    ],
+    "terminal": {
+      "at": 158644.36,
+      "count": 1,
+      "finish": "length",
+      "prompt": 256,
+      "error": false
+    }
+  },
+  {
+    "id": "probe-5",
+    "sent": 158645.13,
+    "ended": 158645.31,
+    "planned": 158645.12,
+    "expected": 1,
+    "http": 200,
+    "curl_exit": 0,
+    "collector_exit": 0,
+    "input_tokens": 256,
+    "outcome": "normal",
+    "output_tokens": 1,
+    "ttft": 0.17999999999301508,
+    "tpot": null,
+    "max_output_gap": 0,
+    "duration": 0.17999999999301508,
+    "send_lag": 0.010000000009313226,
+    "increments": [
+      {
+        "at": 158645.31,
+        "count": 1
+      }
+    ],
+    "terminal": {
+      "at": 158645.31,
+      "count": 1,
+      "finish": "length",
+      "prompt": 256,
+      "error": false
+    }
+  },
+  {
+    "id": "probe-6",
+    "sent": 158646.13,
+    "ended": 158646.39,
+    "planned": 158646.12,
+    "expected": 1,
+    "http": 200,
+    "curl_exit": 0,
+    "collector_exit": 0,
+    "input_tokens": 256,
+    "outcome": "normal",
+    "output_tokens": 1,
+    "ttft": 0.2600000000093132,
+    "tpot": null,
+    "max_output_gap": 0,
+    "duration": 0.2600000000093132,
+    "send_lag": 0.010000000009313226,
+    "increments": [
+      {
+        "at": 158646.39,
+        "count": 1
+      }
+    ],
+    "terminal": {
+      "at": 158646.39,
+      "count": 1,
+      "finish": "length",
+      "prompt": 256,
+      "error": false
+    }
+  },
+  {
+    "id": "probe-7",
+    "sent": 158647.13,
+    "ended": 158647.35,
+    "planned": 158647.13,
+    "expected": 1,
+    "http": 200,
+    "curl_exit": 0,
+    "collector_exit": 0,
+    "input_tokens": 256,
+    "outcome": "normal",
+    "output_tokens": 1,
+    "ttft": 0.22000000000116415,
+    "tpot": null,
+    "max_output_gap": 0,
+    "duration": 0.22000000000116415,
+    "send_lag": 0,
+    "increments": [
+      {
+        "at": 158647.35,
+        "count": 1
+      }
+    ],
+    "terminal": {
+      "at": 158647.35,
+      "count": 1,
+      "finish": "length",
+      "prompt": 256,
+      "error": false
+    }
+  },
+  {
+    "id": "probe-8",
+    "sent": 158648.13,
+    "ended": 158648.28,
+    "planned": 158648.13,
+    "expected": 1,
+    "http": 200,
+    "curl_exit": 0,
+    "collector_exit": 0,
+    "input_tokens": 256,
+    "outcome": "normal",
+    "output_tokens": 1,
+    "ttft": 0.14999999999417923,
+    "tpot": null,
+    "max_output_gap": 0,
+    "duration": 0.14999999999417923,
+    "send_lag": 0,
+    "increments": [
+      {
+        "at": 158648.28,
+        "count": 1
+      }
+    ],
+    "terminal": {
+      "at": 158648.28,
+      "count": 1,
+      "finish": "length",
+      "prompt": 256,
+      "error": false
+    }
+  },
+  {
+    "id": "probe-9",
+    "sent": 158649.14,
+    "ended": 158649.36,
+    "planned": 158649.13,
+    "expected": 1,
+    "http": 200,
+    "curl_exit": 0,
+    "collector_exit": 0,
+    "input_tokens": 256,
+    "outcome": "normal",
+    "output_tokens": 1,
+    "ttft": 0.20999999999185093,
+    "tpot": null,
+    "max_output_gap": 0,
+    "duration": 0.21999999997206032,
+    "send_lag": 0.010000000009313226,
+    "increments": [
+      {
+        "at": 158649.35,
+        "count": 1
+      }
+    ],
+    "terminal": {
+      "at": 158649.35,
+      "count": 1,
+      "finish": "length",
+      "prompt": 256,
+      "error": false
+    }
+  }
+]
