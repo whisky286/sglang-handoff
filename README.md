@@ -12,3 +12,8 @@ SGLang NPU 故障容错（FT）验证交接仓库。
   - 结果: 5/5 PASS（nonstream/stream/before-first/cancel/repeat）
   - 设备: NPU 0,1,2,3（默认 12–15 被其他训练任务占用）
   - 日志: validation/2026-12-02/logs/
+- [2026-12-02 扩容并行准备 NPU 验证（不可结论）](validation/2026-12-02-parallel/REPORT.md)
+  - 代码: parallel-capacity-recovery @ bf10e41d6（关键提交 44fb6ed55）
+  - 恢复: 4→3→4 成功，prepare 30.3s / switch 4.6s，四卡 healthy
+  - 判定: overlap_pass=false，接入探针被队列饿死（rank0 waiting=14，每 rank running=2）；待外部 agent 分析
+  - 日志: validation/2026-12-02-parallel/logs/

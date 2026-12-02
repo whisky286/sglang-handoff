@@ -1,0 +1,48 @@
+{
+  "phase_observations_complete": true,
+  "prepare_observed_start": 156697.42,
+  "switch_observed_start": 156727.70,
+  "commit_observed": 156732.30,
+  "new_requests_completed_during_prepare": 0,
+  "output_tokens_during_prepare": 834,
+  "output_tokens_per_second_during_prepare": 27.542932628798944,
+  "overlap_pass": false,
+  "long_spans_switch": true,
+  "timings": {
+    "prepare_sec": 30.281147900008364,
+    "switch_sec": 4.601476929994533,
+    "total_sec": 34.8826248300029
+  },
+  "prepare_load": {
+    "start": 156697.42,
+    "end": 156727.70,
+    "duration": 30.279999999998836,
+    "sent": 7,
+    "normal": 7,
+    "success_rate": 1,
+    "failures": 0,
+    "outcomes": {
+      "normal": 7
+    },
+    "output_tokens_per_second": 20.574636723910963,
+    "p95_ttft": 45.52000000001863,
+    "p95_tpot": 0.15929411764704057,
+    "max_send_lag": 0.029999999998835847,
+    "enough_samples": true,
+    "qualified": true
+  },
+  "long_request": {
+    "id": "long",
+    "sent": 156663.91,
+    "ended": 156875.49,
+    "expected": 1536,
+    "http": 200,
+    "curl_exit": 0,
+    "outcome": "normal",
+    "output_tokens": 1536,
+    "ttft": 0.16000000000349246,
+    "tpot": 0.13773289902279068,
+    "max_output_gap": 4.620000000024447,
+    "duration": 211.5799999999872
+  }
+}

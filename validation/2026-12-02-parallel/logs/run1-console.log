@@ -1,0 +1,3 @@
+Running parallel-1 -> /home/hww/projects/sglang/artifacts/npu_ft/parallel-check-20261202-192216/parallel-1
+FAILED: artifacts retained at /home/hww/projects/sglang/artifacts/npu_ft/parallel-check-20261202-192216
+Server retained: PID=336702 log=/home/hww/projects/sglang/artifacts/npu_ft/parallel-check-20261202-192216/parallel-1/server/server.log

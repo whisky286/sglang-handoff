@@ -1,0 +1,13 @@
+{"event":"server_started","at":156588.83,"details":{"pid":473164,"start_ticks":"15658883"}}
+{"event":"server_ready","at":156644.79,"details":{}}
+{"event":"fault_injected","at":156650.96,"details":{"pid":484311,"start_ticks":"15661079","rank":1,"signal_at":156650.95,"observed_output_tokens":3}}
+{"event":"incident_observed","at":156651.97,"details":{"ranks":[{"rank":0,"state":"healthy"},{"rank":1,"state":"dead"},{"rank":2,"state":"healthy"},{"rank":3,"state":"healthy"}]}}
+{"event":"status_incident","at":156661.09,"details":{"ranks":[{"rank":0,"state":"unhealthy"},{"rank":1,"state":"dead"},{"rank":2,"state":"unhealthy"},{"rank":3,"state":"unhealthy"}]}}
+{"event":"status_incident","at":156661.11,"details":{"ranks":[{"rank":0,"state":"unhealthy"},{"rank":1,"state":"dead"},{"rank":2,"state":"unhealthy"},{"rank":3,"state":"unhealthy"}]}}
+{"event":"scale-down_started","at":156661.12,"details":{}}
+{"event":"scale-down_returned","at":156661.59,"details":{"http":"200","curl_exit":0}}
+{"event":"status_three","at":156661.61,"details":{"ranks":[{"rank":0,"state":"healthy"},{"rank":1,"state":"dead"},{"rank":2,"state":"healthy"},{"rank":3,"state":"healthy"}]}}
+{"event":"recover_started","at":156697.40,"details":{}}
+{"event":"recover_returned","at":156732.31,"details":{"http":"200","curl_exit":0}}
+{"event":"status_four","at":156732.34,"details":{"ranks":[{"rank":0,"state":"healthy"},{"rank":1,"state":"healthy"},{"rank":2,"state":"healthy"},{"rank":3,"state":"healthy"}]}}
+{"event":"recovered_rank_generated","at":156734.95,"details":{}}

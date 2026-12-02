@@ -1,0 +1,4 @@
+Running parallel-1 -> /home/hww/projects/sglang/artifacts/npu_ft/parallel-check-20261202-192657/parallel-1
+STOP: 重叠或跨切换请求证据不足，保留全部原始结果
+FAILED: artifacts retained at /home/hww/projects/sglang/artifacts/npu_ft/parallel-check-20261202-192657
+Server retained: PID=473164 log=/home/hww/projects/sglang/artifacts/npu_ft/parallel-check-20261202-192657/parallel-1/server/server.log
