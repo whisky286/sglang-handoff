@@ -1,0 +1,1 @@
+{"ranks":[{"rank":0,"state":"healthy"},{"rank":1,"state":"healthy"},{"rank":2,"state":"healthy"},{"rank":3,"state":"healthy"}],"success":true,"message":"fault_tolerance_recover_committed","recovered_ranks":[1],"membership_epoch":2,"recovery_timings":{"prepare_sec":30.43914391999715,"switch_sec":4.783048789977329,"total_sec":35.22219270997448}}

@@ -17,3 +17,8 @@ SGLang NPU 故障容错（FT）验证交接仓库。
   - 恢复: 4→3→4 成功，prepare 30.3s / switch 4.6s，四卡 healthy
   - 判定: overlap_pass=false，接入探针被队列饿死（rank0 waiting=14，每 rank running=2）；待外部 agent 分析
   - 日志: validation/2026-12-02-parallel/logs/
+- [2026-12-02 扩容并行准备 NPU 复验（PASS）](validation/2026-12-02-parallel-success/REPORT.md)
+  - 代码: parallel-capacity-recovery @ 7994851d4（探针修正提交）
+  - 结果: overlap_pass=true，准备期间 27 个新请求完成，prepare 30.4s / switch 4.8s，四卡 healthy
+  - 对比: 上一轮 validation/2026-12-02-parallel 为探针排队不可结论
+  - 日志: validation/2026-12-02-parallel-success/logs/

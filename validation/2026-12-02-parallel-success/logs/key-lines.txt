@@ -1,0 +1,6 @@
+[2026-12-02 20:01:09] NPU FT prepare started epoch=2 survivors=[0, 2, 3]; admission open
+[2026-12-02 20:01:40] NPU FT switch started epoch=2 prepare_sec=30.439; admission closed
+[2026-12-02 20:01:40 DP0 TP0 EP0] NPU FT switch boundary epoch=2 rank=0; requests and KV retained; running=2 waiting=3
+[2026-12-02 20:01:40 DP2 TP2 EP2] NPU FT switch boundary epoch=2 rank=2; requests and KV retained; running=1 waiting=0
+[2026-12-02 20:01:40 DP3 TP3 EP3] NPU FT switch boundary epoch=2 rank=3; requests and KV retained; running=0 waiting=0
+[2026-12-02 20:01:44] NPU FT recovery committed epoch=2 timings={'prepare_sec': 30.43914391999715, 'switch_sec': 4.783048789977329, 'total_sec': 35.22219270997448}

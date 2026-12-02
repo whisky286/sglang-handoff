@@ -1,0 +1,16 @@
+ASCEND_AICPU_PATH=/usr/local/Ascend/cann-9.0.0
+ASCEND_HOME_PATH=/usr/local/Ascend/cann-9.0.0
+ASCEND_OPP_PATH=/usr/local/Ascend/cann-9.0.0/opp
+ASCEND_RT_VISIBLE_DEVICES=0,1,2,3
+ASCEND_TOOLKIT_HOME=/usr/local/Ascend/cann-9.0.0
+DEEP_USE_MODE=ops
+HCCL_BUFFSIZE=1000
+HCCL_EVENT_TIMEOUT=3
+HCCL_EXEC_TIMEOUT=2
+HCCL_OP_EXPANSION_MODE=AIV
+HCCL_SOCKET_IFNAME=lo
+LD_LIBRARY_PATH=/usr/local/Ascend/nnal/atb/latest/atb/cxx_abi_1/lib:/usr/local/Ascend/nnal/atb/latest/atb/cxx_abi_1/examples:/usr/local/Ascend/nnal/atb/latest/atb/cxx_abi_1/tests/atbopstest:/usr/local/Ascend/cann-9.0.0/lib64:/usr/local/Ascend/cann-9.0.0/lib64/plugin/opskernel:/usr/local/Ascend/cann-9.0.0/lib64/plugin/nnengine:/usr/local/Ascend/cann-9.0.0/opp/built-in/op_impl/ai_core/tbe/op_tiling/lib/linux/aarch64:/usr/local/Ascend/driver/lib64:/usr/local/Ascend/driver/lib64/common:/usr/local/Ascend/driver/lib64/driver
+PYTHONPATH=/usr/local/Ascend/cann-9.0.0/python/site-packages:/usr/local/Ascend/cann-9.0.0/opp/built-in/op_impl/ai_core/tbe:
+SGLANG_DEEPEP_NUM_MAX_DISPATCH_TOKENS_PER_RANK=512
+SGLANG_HOST_IP=127.0.0.1
+SGLANG_SET_CPU_AFFINITY=1
