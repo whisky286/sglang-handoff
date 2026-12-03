@@ -1,0 +1,44 @@
+validation/2026-12-03-reliability-fix/logs/all-fix2/cancel-summary.json
+  h_179f5bc4606ebb 1-92
+validation/2026-12-03-reliability-fix/logs/all-fix2/joiner-exit-summary.json
+  h_179f5bc4606ebb 1-92
+validation/2026-12-03-reliability-fix/logs/all-fix2/normal-summary-key.json
+  h_179f5bc4606ebb 1-24
+validation/2026-12-03-reliability-fix/logs/all-fix2/repeat-cycle-1-summary.json
+  h_179f5bc4606ebb 1-122
+validation/2026-12-03-reliability-fix/logs/all-fix2/repeat-cycle-2-summary.json
+  h_179f5bc4606ebb 1-122
+validation/2026-12-03-reliability-fix/logs/all-fix2/repeat-cycle-3-summary.json
+  h_179f5bc4606ebb 1-122
+validation/2026-12-03-reliability-fix/logs/all-fix2/repeat-summary.json
+  h_179f5bc4606ebb 1-398
+validation/2026-12-03-reliability-fix/logs/all-fix2/summary-key.json
+  h_179f5bc4606ebb 1-55
+validation/2026-12-03-reliability-fix/logs/all-fix2/survivor-fault-summary.json
+  h_179f5bc4606ebb 1-64
+validation/2026-12-03-reliability-fix/logs/all-fix2/timeout-summary.json
+  h_179f5bc4606ebb 1-92
+validation/2026-12-03-reliability-fix/logs/cancel-retry/summary.json
+  h_179f5bc4606ebb 1-106
+validation/2026-12-03-reliability-fix/logs/commit.txt
+  h_179f5bc4606ebb 1
+validation/2026-12-03-reliability-fix/logs/manifest.json
+  h_179f5bc4606ebb 1-45
+validation/2026-12-03-reliability-fix/logs/npu-smi.txt
+  h_179f5bc4606ebb 1-77
+validation/2026-12-03-reliability-fix/logs/runtime-env.txt
+  h_179f5bc4606ebb 1-17
+validation/2026-12-03-reliability-fix/logs/survivor-fix/summary.json
+  h_179f5bc4606ebb 1-143
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6+huawei.5",
+  "base_commit_sha": "33425e4d6f212498554d9a80062962149f3d83f5",
+  "prompts": {},
+  "humans": {
+    "h_179f5bc4606ebb": {
+      "author": "whisky286 <1258543135@qq.com>"
+    }
+  }
+}
