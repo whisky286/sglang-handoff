@@ -1,0 +1,32 @@
+validation/2026-12-03-reliability-fix/logs/survivor-fix/round-1/attempt.http
+  h_179f5bc4606ebb 1
+validation/2026-12-03-reliability-fix/logs/survivor-fix/round-1/attempt.json
+  h_179f5bc4606ebb 1
+validation/2026-12-03-reliability-fix/logs/survivor-fix/round-1/events.jsonl
+  h_179f5bc4606ebb 1-206
+validation/2026-12-03-reliability-fix/logs/survivor-fix/round-1/second-scale-down.http
+  h_179f5bc4606ebb 1
+validation/2026-12-03-reliability-fix/logs/survivor-fix/round-1/summary.json
+  h_179f5bc4606ebb 1-64
+validation/2026-12-03-reliability-fix/logs/survivor-fix/round-2/attempt.http
+  h_179f5bc4606ebb 1
+validation/2026-12-03-reliability-fix/logs/survivor-fix/round-2/attempt.json
+  h_179f5bc4606ebb 1
+validation/2026-12-03-reliability-fix/logs/survivor-fix/round-2/events.jsonl
+  h_179f5bc4606ebb 1-194
+validation/2026-12-03-reliability-fix/logs/survivor-fix/round-2/second-scale-down.http
+  h_179f5bc4606ebb 1
+validation/2026-12-03-reliability-fix/logs/survivor-fix/round-2/summary.json
+  h_179f5bc4606ebb 1-64
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6+huawei.5",
+  "base_commit_sha": "f8b79bd150dc6e3718f3e26a9b037824ed0a212f",
+  "prompts": {},
+  "humans": {
+    "h_179f5bc4606ebb": {
+      "author": "whisky286 <1258543135@qq.com>"
+    }
+  }
+}
