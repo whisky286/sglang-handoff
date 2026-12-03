@@ -27,3 +27,9 @@ SGLang NPU 故障容错（FT）验证交接仓库。
   - 结果: normal/repeat/joiner-exit/timeout/cancel PASS；survivor-fault FAIL（两次复现）
   - 失败: 准备中杀 rank2 后 rank0/3 出现 stream 同步超时 507046 → pause 600s → scale_down ranks=[2] 无响应（HTTP 000）
   - 日志: validation/2026-12-02-reliability/logs/
+- [2026-12-03 扩容并行准备可靠性修复复验（PASS）](validation/2026-12-03-reliability-fix/REPORT.md)
+  - 代码: parallel-capacity-recovery @ e0035fc79（避免向失联成员阻塞发送 FT 控制消息）
+  - 结果: survivor-fault 2/2 PASS（second-scale-down 200，约 0.3s；rank0/3 继续服务）；全场景 6/6 PASS
+  - 对比: validation/2026-12-02-reliability 中 survivor-fault 连续两次失败（scale_down 620s 超时）
+  - 备注: 首轮全场景在 cancel 启动 warmup 遇 MC2 collective 超时偶发失败，单独重跑 cancel 1/1 PASS，第二轮 6/6
+  - 日志: validation/2026-12-03-reliability-fix/logs/
