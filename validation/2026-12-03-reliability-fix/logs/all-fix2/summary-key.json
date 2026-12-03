@@ -1,0 +1,55 @@
+{
+  "success": true,
+  "passed": 6,
+  "expected": 6,
+  "cases": [
+    {
+      "scenario": "normal",
+      "success": null,
+      "overlap_pass": true,
+      "long_spans_switch": true,
+      "aborted_epoch": null,
+      "cycles": null
+    },
+    {
+      "scenario": "cancel",
+      "success": true,
+      "overlap_pass": null,
+      "long_spans_switch": null,
+      "aborted_epoch": 2,
+      "cycles": null
+    },
+    {
+      "scenario": "joiner-exit",
+      "success": true,
+      "overlap_pass": null,
+      "long_spans_switch": null,
+      "aborted_epoch": 2,
+      "cycles": null
+    },
+    {
+      "scenario": "normal",
+      "success": true,
+      "overlap_pass": null,
+      "long_spans_switch": null,
+      "aborted_epoch": null,
+      "cycles": 3
+    },
+    {
+      "scenario": "survivor-fault",
+      "success": true,
+      "overlap_pass": null,
+      "long_spans_switch": null,
+      "aborted_epoch": 2,
+      "cycles": null
+    },
+    {
+      "scenario": "timeout",
+      "success": true,
+      "overlap_pass": null,
+      "long_spans_switch": null,
+      "aborted_epoch": 2,
+      "cycles": null
+    }
+  ]
+}
