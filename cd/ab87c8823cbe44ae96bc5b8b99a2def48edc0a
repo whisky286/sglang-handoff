@@ -1,0 +1,20 @@
+validation/2026-12-03-reliability-fix/logs/all-fix2/cancel-events.jsonl
+  h_179f5bc4606ebb 1-211
+validation/2026-12-03-reliability-fix/logs/all-fix2/joiner-exit-events.jsonl
+  h_179f5bc4606ebb 1-216
+validation/2026-12-03-reliability-fix/logs/all-fix2/survivor-fault-events.jsonl
+  h_179f5bc4606ebb 1-214
+validation/2026-12-03-reliability-fix/logs/all-fix2/timeout-events.jsonl
+  h_179f5bc4606ebb 1-23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6+huawei.5",
+  "base_commit_sha": "cdab87c8823cbe44ae96bc5b8b99a2def48edc0a",
+  "prompts": {},
+  "humans": {
+    "h_179f5bc4606ebb": {
+      "author": "whisky286 <1258543135@qq.com>"
+    }
+  }
+}
