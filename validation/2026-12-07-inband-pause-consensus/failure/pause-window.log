@@ -1,0 +1,35 @@
+=== pause window (server.log lines 820-840) ===
+[2026-12-07 17:44:51 DP1 TP1 EP1] Disable prefill CUDA graph because cuda_graph_config resolved prefill.backend='disabled' (e.g. via --cuda-graph-backend-prefill=disabled or auto-disable rules).
+[2026-12-07 17:44:51 DP1 TP1 EP1] Tree cache initialized: source=default impl=ChunkCache hybrid_swa=False hybrid_ssm=False hierarchical=False streaming_wrapped=False
+[2026-12-07 17:44:52] INFO:     127.0.0.1:35238 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-07 17:44:52 DP2 TP2 EP2] NPU FT request {"event": "queued", "rid": "ftbench:/home/hww/projects/sglang/artifacts/npu_ft/chips891011-normal-20261207-1745/parallel-reliability-1-normal/admission/probe-29", "rank": 2, "at": 145192.39341568, "waiting": 1, "running": 1, "output_tokens": 0}
+[2026-12-07 17:44:52 DP2 TP2 EP2] NPU FT request {"event": "scheduled", "rid": "ftbench:/home/hww/projects/sglang/artifacts/npu_ft/chips891011-normal-20261207-1745/parallel-reliability-1-normal/admission/probe-29", "rank": 2, "at": 145192.39655577, "waiting": 0, "running": 1, "output_tokens": 0}
+[2026-12-07 17:44:52 DP2 TP2 EP2] Prefill batch, #new-seq: 1, #new-token: 256, #cached-token: 0, token usage: 0.12, #running-req: 1, #queue-req: 0, #pending-token: 0, npu graph: False, input throughput (token/s): 87.12
+[2026-12-07 17:44:52 DP2 TP2 EP2] NPU FT request {"event": "first_output", "rid": "ftbench:/home/hww/projects/sglang/artifacts/npu_ft/chips891011-normal-20261207-1745/parallel-reliability-1-normal/admission/probe-29", "rank": 2, "at": 145192.52832065, "waiting": 0, "running": 1, "output_tokens": 1}
+[2026-12-07 17:44:52] NPU FT switch started epoch=2 prepare_sec=29.342; admission open
+[2026-12-07 17:44:52] FT command sent: command=recover_pause epoch=2 targets=[0, 2, 3] request_id=6dee0953221f43b186d8853009ab2962
+[2026-12-07 17:44:52 DP3 TP3 EP3] FT command received: command=recover_pause epoch=2 rank=3 paused=False request_id=6dee0953221f43b186d8853009ab2962
+[2026-12-07 17:44:52 DP3 TP3 EP3] NPU FT pause requested epoch=2 rank=3
+[2026-12-07 17:44:52 DP2 TP2 EP2] FT command received: command=recover_pause epoch=2 rank=2 paused=False request_id=6dee0953221f43b186d8853009ab2962
+[2026-12-07 17:44:52 DP0 TP0 EP0] FT command received: command=recover_pause epoch=2 rank=0 paused=False request_id=6dee0953221f43b186d8853009ab2962
+[2026-12-07 17:44:52 DP2 TP2 EP2] NPU FT pause requested epoch=2 rank=2
+[2026-12-07 17:44:52 DP0 TP0 EP0] NPU FT pause requested epoch=2 rank=0
+[2026-12-07 17:44:53] INFO:     127.0.0.1:35240 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-07 17:44:53 DP3 TP3 EP3] NPU FT request {"event": "queued", "rid": "ftbench:/home/hww/projects/sglang/artifacts/npu_ft/chips891011-normal-20261207-1745/parallel-reliability-1-normal/admission/probe-30", "rank": 3, "at": 145193.3719808, "waiting": 1, "running": 0, "output_tokens": 0}
+[2026-12-07 17:44:54] INFO:     127.0.0.1:35244 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-07 17:44:54 DP0 TP0 EP0] NPU FT request {"event": "queued", "rid": "ftbench:/home/hww/projects/sglang/artifacts/npu_ft/chips891011-normal-20261207-1745/parallel-reliability-1-normal/admission/probe-31", "rank": 0, "at": 145194.37385808, "waiting": 4, "running": 2, "output_tokens": 0}
+[2026-12-07 17:44:55] INFO:     127.0.0.1:35256 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-07 17:44:55 DP2 TP2 EP2] NPU FT request {"event": "queued", "rid": "ftbench:/home/hww/projects/sglang/artifacts/npu_ft/chips891011-normal-20261207-1745/parallel-reliability-1-normal/admission/probe-32", "rank": 2, "at": 145195.37412658, "waiting": 1, "running": 1, "output_tokens": 0}
+
+=== timeout (server.log lines 2650-2660) ===
+[2026-12-07 17:54:50 DP0 TP0 EP0] NPU FT request {"event": "aborted_waiting", "rid": "ftbench:/home/hww/projects/sglang/artifacts/npu_ft/chips891011-normal-20261207-1745/parallel-reliability-1-normal/admission/probe-594", "rank": 0, "at": 145790.38200064, "waiting": 36, "running": 2, "output_tokens": 0}
+[2026-12-07 17:54:50] INFO:     127.0.0.1:52052 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-07 17:54:50 DP3 TP3 EP3] NPU FT request {"event": "queued", "rid": "ftbench:/home/hww/projects/sglang/artifacts/npu_ft/chips891011-normal-20261207-1745/parallel-reliability-1-normal/admission/probe-626", "rank": 3, "at": 145790.43073284, "waiting": 13, "running": 0, "output_tokens": 0}
+[2026-12-07 17:54:51 DP2 TP2 EP2] NPU FT request {"event": "aborted_waiting", "rid": "ftbench:/home/hww/projects/sglang/artifacts/npu_ft/chips891011-normal-20261207-1745/parallel-reliability-1-normal/admission/probe-595", "rank": 2, "at": 145791.38613644, "waiting": 10, "running": 1, "output_tokens": 0}
+[2026-12-07 17:54:51] INFO:     127.0.0.1:46522 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-07 17:54:51 DP0 TP0 EP0] NPU FT request {"event": "queued", "rid": "ftbench:/home/hww/projects/sglang/artifacts/npu_ft/chips891011-normal-20261207-1745/parallel-reliability-1-normal/admission/probe-627", "rank": 0, "at": 145791.43258272, "waiting": 37, "running": 2, "output_tokens": 0}
+[2026-12-07 17:54:52 DP3 TP3 EP3] NPU FT request {"event": "aborted_waiting", "rid": "ftbench:/home/hww/projects/sglang/artifacts/npu_ft/chips891011-normal-20261207-1745/parallel-reliability-1-normal/admission/probe-596", "rank": 3, "at": 145792.38541353, "waiting": 12, "running": 0, "output_tokens": 0}
+[2026-12-07 17:54:52] INFO:     127.0.0.1:46526 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-07 17:54:52 DP2 TP2 EP2] NPU FT request {"event": "queued", "rid": "ftbench:/home/hww/projects/sglang/artifacts/npu_ft/chips891011-normal-20261207-1745/parallel-reliability-1-normal/admission/probe-628", "rank": 2, "at": 145792.43449955, "waiting": 11, "running": 1, "output_tokens": 0}
+[2026-12-07 17:54:52] fault tolerance apply recover failed: 
+[2026-12-07 17:54:52] kill_process_tree called: parent_pid=1043702, include_parent=True, pid=1043702
