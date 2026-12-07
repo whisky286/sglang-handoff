@@ -1,0 +1,7 @@
+repo: /home/hww/projects/sglang
+branch: parallel-capacity-recovery
+HEAD: 05830c2672d64e78683d406f747661cd55314319
+subject: 复用 MLP 同步实现全员暂停和恢复屏障
+ab_repo: /home/hww/projects/sglang-e0035fc79
+ab_HEAD: e0035fc79e51c952e682325db912ddfeeba9e5f2
+ab_subject: Avoid blocking FT control delivery to disconnected schedulers
