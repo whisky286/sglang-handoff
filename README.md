@@ -39,3 +39,9 @@ SGLang NPU 故障容错（FT）验证交接仓库。
   - A/B: 同机同卡 e0035fc79 normal 1/1 PASS，确认 05830c267 回归
   - 根因: dp_attn.py recovery_pause_consensus 用 16 槽 tp_info 但 active mask 仅 4 项，fallback ones(16) 使 torch.all(...==pause_epoch) 永假；单测仅覆盖 4 行 mask
   - 证据: validation/2026-12-07-inband-pause-consensus/{failure,ab,provenance}/
+- [2026-12-07 两阶段暂停共识修复复验（PASS，12/12）](validation/2026-12-07-inband-pause-consensus-fix/REPORT.md)
+  - 代码: parallel-capacity-recovery @ 12740d8aa（关键修复 0e9e7ea89 按实际通信成员判断暂停共识）
+  - 结果: reliability --case all --repeat-cycles 3 --rounds 2 → 12/12 PASS（root summary success=true）
+  - 核心证据: 所有恢复 pause_coord_sec≈0.13s（失败版本为 630s 超时）；normal overlap_pass=true；survivor-fault rank0/3 healthy、rank1/2 dead
+  - 对比: validation/2026-12-07-inband-pause-consensus 中 05830c267 normal 确定性失败
+  - 证据: validation/2026-12-07-inband-pause-consensus-fix/{REPORT.md,summary.json,summaries,provenance}/
