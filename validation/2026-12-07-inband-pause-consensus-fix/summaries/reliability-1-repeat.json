@@ -1,0 +1,455 @@
+{
+  "success": true,
+  "cycles": [
+    {
+      "success": true,
+      "cycle": 1,
+      "recover": {
+        "ranks": [
+          {
+            "rank": 0,
+            "state": "healthy"
+          },
+          {
+            "rank": 1,
+            "state": "healthy"
+          },
+          {
+            "rank": 2,
+            "state": "healthy"
+          },
+          {
+            "rank": 3,
+            "state": "healthy"
+          }
+        ],
+        "success": true,
+        "message": "fault_tolerance_recover_committed",
+        "recovered_ranks": [
+          1
+        ],
+        "membership_epoch": 2,
+        "recovery_timings": {
+          "prepare_sec": 30.216233919985825,
+          "switch_sec": 4.865365120000206,
+          "total_sec": 35.08159903998603,
+          "pause_coord_sec": 0.1262943500187248,
+          "commit_sec": 4.736628679995192,
+          "resume_sec": 0.00244208998628892
+        }
+      },
+      "resources": {
+        "ranks": [
+          {
+            "rank": 0,
+            "state": "healthy"
+          },
+          {
+            "rank": 1,
+            "state": "healthy"
+          },
+          {
+            "rank": 2,
+            "state": "healthy"
+          },
+          {
+            "rank": 3,
+            "state": "healthy"
+          }
+        ],
+        "membership_epoch": 2,
+        "serving_membership_epoch": 2,
+        "recovery": {
+          "epoch": null,
+          "phase": null,
+          "operation_in_progress": false,
+          "admission_open": true
+        },
+        "success": true,
+        "schedulers": {
+          "2": {
+            "rank": 2,
+            "generation": 2,
+            "candidate_epoch": null,
+            "candidate_state": "none",
+            "cleanup_error": null,
+            "candidate_groups": 0,
+            "retired_objects": 8,
+            "memory_allocated_bytes": 24604840960,
+            "memory_reserved_bytes": 25639780352,
+            "running": 0,
+            "waiting": 0,
+            "paused": false,
+            "pause_pending": false,
+            "recovery_epoch": 2,
+            "recovery_validated": true,
+            "resumed_epoch": 2
+          },
+          "1": {
+            "rank": 1,
+            "generation": 2,
+            "candidate_epoch": null,
+            "candidate_state": "none",
+            "cleanup_error": null,
+            "candidate_groups": 0,
+            "retired_objects": 0,
+            "memory_allocated_bytes": 24602176000,
+            "memory_reserved_bytes": 24989663232,
+            "running": 0,
+            "waiting": 0,
+            "paused": false,
+            "pause_pending": false,
+            "recovery_epoch": 2,
+            "recovery_validated": true,
+            "resumed_epoch": 2
+          },
+          "0": {
+            "rank": 0,
+            "generation": 2,
+            "candidate_epoch": null,
+            "candidate_state": "none",
+            "cleanup_error": null,
+            "candidate_groups": 0,
+            "retired_objects": 8,
+            "memory_allocated_bytes": 24605256704,
+            "memory_reserved_bytes": 25641877504,
+            "running": 0,
+            "waiting": 0,
+            "paused": false,
+            "pause_pending": false,
+            "recovery_epoch": 2,
+            "recovery_validated": true,
+            "resumed_epoch": 2
+          },
+          "3": {
+            "rank": 3,
+            "generation": 2,
+            "candidate_epoch": null,
+            "candidate_state": "none",
+            "cleanup_error": null,
+            "candidate_groups": 0,
+            "retired_objects": 8,
+            "memory_allocated_bytes": 24604840960,
+            "memory_reserved_bytes": 25639780352,
+            "running": 0,
+            "waiting": 0,
+            "paused": false,
+            "pause_pending": false,
+            "recovery_epoch": 2,
+            "recovery_validated": true,
+            "resumed_epoch": 2
+          }
+        }
+      }
+    },
+    {
+      "success": true,
+      "cycle": 2,
+      "recover": {
+        "ranks": [
+          {
+            "rank": 0,
+            "state": "healthy"
+          },
+          {
+            "rank": 1,
+            "state": "healthy"
+          },
+          {
+            "rank": 2,
+            "state": "healthy"
+          },
+          {
+            "rank": 3,
+            "state": "healthy"
+          }
+        ],
+        "success": true,
+        "message": "fault_tolerance_recover_committed",
+        "recovered_ranks": [
+          1
+        ],
+        "membership_epoch": 4,
+        "recovery_timings": {
+          "prepare_sec": 31.190719630016247,
+          "switch_sec": 4.478515900002094,
+          "total_sec": 35.66923553001834,
+          "pause_coord_sec": 0.12727624998660758,
+          "commit_sec": 4.348460260021966,
+          "resume_sec": 0.0027793899935204536
+        }
+      },
+      "resources": {
+        "ranks": [
+          {
+            "rank": 0,
+            "state": "healthy"
+          },
+          {
+            "rank": 1,
+            "state": "healthy"
+          },
+          {
+            "rank": 2,
+            "state": "healthy"
+          },
+          {
+            "rank": 3,
+            "state": "healthy"
+          }
+        ],
+        "membership_epoch": 4,
+        "serving_membership_epoch": 4,
+        "recovery": {
+          "epoch": null,
+          "phase": null,
+          "operation_in_progress": false,
+          "admission_open": true
+        },
+        "success": true,
+        "schedulers": {
+          "0": {
+            "rank": 0,
+            "generation": 4,
+            "candidate_epoch": null,
+            "candidate_state": "none",
+            "cleanup_error": null,
+            "candidate_groups": 0,
+            "retired_objects": 16,
+            "memory_allocated_bytes": 24605256704,
+            "memory_reserved_bytes": 25641877504,
+            "running": 0,
+            "waiting": 0,
+            "paused": false,
+            "pause_pending": false,
+            "recovery_epoch": 4,
+            "recovery_validated": true,
+            "resumed_epoch": 4
+          },
+          "2": {
+            "rank": 2,
+            "generation": 4,
+            "candidate_epoch": null,
+            "candidate_state": "none",
+            "cleanup_error": null,
+            "candidate_groups": 0,
+            "retired_objects": 16,
+            "memory_allocated_bytes": 24604840960,
+            "memory_reserved_bytes": 25639780352,
+            "running": 0,
+            "waiting": 0,
+            "paused": false,
+            "pause_pending": false,
+            "recovery_epoch": 4,
+            "recovery_validated": true,
+            "resumed_epoch": 4
+          },
+          "3": {
+            "rank": 3,
+            "generation": 4,
+            "candidate_epoch": null,
+            "candidate_state": "none",
+            "cleanup_error": null,
+            "candidate_groups": 0,
+            "retired_objects": 16,
+            "memory_allocated_bytes": 24604840960,
+            "memory_reserved_bytes": 25639780352,
+            "running": 0,
+            "waiting": 0,
+            "paused": false,
+            "pause_pending": false,
+            "recovery_epoch": 4,
+            "recovery_validated": true,
+            "resumed_epoch": 4
+          },
+          "1": {
+            "rank": 1,
+            "generation": 4,
+            "candidate_epoch": null,
+            "candidate_state": "none",
+            "cleanup_error": null,
+            "candidate_groups": 0,
+            "retired_objects": 0,
+            "memory_allocated_bytes": 24602176000,
+            "memory_reserved_bytes": 24989663232,
+            "running": 0,
+            "waiting": 0,
+            "paused": false,
+            "pause_pending": false,
+            "recovery_epoch": 4,
+            "recovery_validated": true,
+            "resumed_epoch": 4
+          }
+        }
+      }
+    },
+    {
+      "success": true,
+      "cycle": 3,
+      "recover": {
+        "ranks": [
+          {
+            "rank": 0,
+            "state": "healthy"
+          },
+          {
+            "rank": 1,
+            "state": "healthy"
+          },
+          {
+            "rank": 2,
+            "state": "healthy"
+          },
+          {
+            "rank": 3,
+            "state": "healthy"
+          }
+        ],
+        "success": true,
+        "message": "fault_tolerance_recover_committed",
+        "recovered_ranks": [
+          1
+        ],
+        "membership_epoch": 6,
+        "recovery_timings": {
+          "prepare_sec": 31.5805030100164,
+          "switch_sec": 4.385333979997085,
+          "total_sec": 35.965836990013486,
+          "pause_coord_sec": 0.12923369999043643,
+          "commit_sec": 4.253658309986349,
+          "resume_sec": 0.0024419700202997774
+        }
+      },
+      "resources": {
+        "ranks": [
+          {
+            "rank": 0,
+            "state": "healthy"
+          },
+          {
+            "rank": 1,
+            "state": "healthy"
+          },
+          {
+            "rank": 2,
+            "state": "healthy"
+          },
+          {
+            "rank": 3,
+            "state": "healthy"
+          }
+        ],
+        "membership_epoch": 6,
+        "serving_membership_epoch": 6,
+        "recovery": {
+          "epoch": null,
+          "phase": null,
+          "operation_in_progress": false,
+          "admission_open": true
+        },
+        "success": true,
+        "schedulers": {
+          "0": {
+            "rank": 0,
+            "generation": 6,
+            "candidate_epoch": null,
+            "candidate_state": "none",
+            "cleanup_error": null,
+            "candidate_groups": 0,
+            "retired_objects": 24,
+            "memory_allocated_bytes": 24605256704,
+            "memory_reserved_bytes": 25641877504,
+            "running": 0,
+            "waiting": 0,
+            "paused": false,
+            "pause_pending": false,
+            "recovery_epoch": 6,
+            "recovery_validated": true,
+            "resumed_epoch": 6
+          },
+          "2": {
+            "rank": 2,
+            "generation": 6,
+            "candidate_epoch": null,
+            "candidate_state": "none",
+            "cleanup_error": null,
+            "candidate_groups": 0,
+            "retired_objects": 24,
+            "memory_allocated_bytes": 24604840960,
+            "memory_reserved_bytes": 25639780352,
+            "running": 0,
+            "waiting": 0,
+            "paused": false,
+            "pause_pending": false,
+            "recovery_epoch": 6,
+            "recovery_validated": true,
+            "resumed_epoch": 6
+          },
+          "3": {
+            "rank": 3,
+            "generation": 6,
+            "candidate_epoch": null,
+            "candidate_state": "none",
+            "cleanup_error": null,
+            "candidate_groups": 0,
+            "retired_objects": 24,
+            "memory_allocated_bytes": 24604840960,
+            "memory_reserved_bytes": 25639780352,
+            "running": 0,
+            "waiting": 0,
+            "paused": false,
+            "pause_pending": false,
+            "recovery_epoch": 6,
+            "recovery_validated": true,
+            "resumed_epoch": 6
+          },
+          "1": {
+            "rank": 1,
+            "generation": 6,
+            "candidate_epoch": null,
+            "candidate_state": "none",
+            "cleanup_error": null,
+            "candidate_groups": 0,
+            "retired_objects": 0,
+            "memory_allocated_bytes": 24602176000,
+            "memory_reserved_bytes": 24989663232,
+            "running": 0,
+            "waiting": 0,
+            "paused": false,
+            "pause_pending": false,
+            "recovery_epoch": 6,
+            "recovery_validated": true,
+            "resumed_epoch": 6
+          }
+        }
+      }
+    }
+  ],
+  "resource_growth": [
+    {
+      "rank": 0,
+      "allocated_growth_bytes": 0,
+      "reserved_growth_bytes": 0,
+      "retired_objects_growth": 16
+    },
+    {
+      "rank": 1,
+      "allocated_growth_bytes": 0,
+      "reserved_growth_bytes": 0,
+      "retired_objects_growth": 0
+    },
+    {
+      "rank": 2,
+      "allocated_growth_bytes": 0,
+      "reserved_growth_bytes": 0,
+      "retired_objects_growth": 16
+    },
+    {
+      "rank": 3,
+      "allocated_growth_bytes": 0,
+      "reserved_growth_bytes": 0,
+      "retired_objects_growth": 16
+    }
+  ],
+  "note": "记录首轮到末轮增量；未设置内存增长门槛，不把通过写成无资源增长。"
+}
