@@ -1,0 +1,13 @@
+{"event":"server_started","at":145978.41,"details":{"pid":1274344,"start_ticks":"14597841"}}
+{"event":"server_ready","at":146034.26,"details":{}}
+{"event":"fault_injected","at":146039.99,"details":{"pid":1278493,"start_ticks":"14600088","rank":1,"signal_at":146039.98,"observed_output_tokens":3}}
+{"event":"incident_observed","at":146040.64,"details":{"ranks":[{"rank":0,"state":"healthy"},{"rank":1,"state":"dead"},{"rank":2,"state":"healthy"},{"rank":3,"state":"healthy"}],"membership_epoch":0,"serving_membership_epoch":0,"recovery":{"epoch":null,"phase":null,"operation_in_progress":false,"admission_open":false}}}
+{"event":"status_incident","at":146050.04,"details":{"ranks":[{"rank":0,"state":"unhealthy"},{"rank":1,"state":"dead"},{"rank":2,"state":"unhealthy"},{"rank":3,"state":"unhealthy"}],"membership_epoch":0,"serving_membership_epoch":0,"recovery":{"epoch":null,"phase":null,"operation_in_progress":false,"admission_open":false}}}
+{"event":"status_incident","at":146050.07,"details":{"ranks":[{"rank":0,"state":"unhealthy"},{"rank":1,"state":"dead"},{"rank":2,"state":"unhealthy"},{"rank":3,"state":"unhealthy"}],"membership_epoch":0,"serving_membership_epoch":0,"recovery":{"epoch":null,"phase":null,"operation_in_progress":false,"admission_open":false}}}
+{"event":"scale-down_started","at":146050.07,"details":{}}
+{"event":"scale-down_returned","at":146050.50,"details":{"http":"200","curl_exit":0}}
+{"event":"status_three","at":146050.53,"details":{"ranks":[{"rank":0,"state":"healthy"},{"rank":1,"state":"dead"},{"rank":2,"state":"healthy"},{"rank":3,"state":"healthy"}],"membership_epoch":1,"serving_membership_epoch":1,"recovery":{"epoch":null,"phase":null,"operation_in_progress":false,"admission_open":true}}}
+{"event":"recover_started","at":146084.97,"details":{}}
+{"event":"recover_returned","at":146120.34,"details":{"http":"200","curl_exit":0}}
+{"event":"status_four","at":146120.37,"details":{"ranks":[{"rank":0,"state":"healthy"},{"rank":1,"state":"healthy"},{"rank":2,"state":"healthy"},{"rank":3,"state":"healthy"}],"membership_epoch":2,"serving_membership_epoch":2,"recovery":{"epoch":null,"phase":null,"operation_in_progress":false,"admission_open":true}}}
+{"event":"recovered_rank_generated","at":146123.07,"details":{}}
