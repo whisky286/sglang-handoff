@@ -33,3 +33,9 @@ SGLang NPU 故障容错（FT）验证交接仓库。
   - 对比: validation/2026-12-02-reliability 中 survivor-fault 连续两次失败（scale_down 620s 超时）
   - 备注: 首轮全场景在 cancel 启动 warmup 遇 MC2 collective 超时偶发失败，单独重跑 cancel 1/1 PASS，第二轮 6/6
   - 日志: validation/2026-12-03-reliability-fix/logs/
+- [2026-12-07 两阶段暂停共识回归（FAIL，待修）](validation/2026-12-07-inband-pause-consensus/REPORT.md)
+  - 代码: parallel-capacity-recovery @ 05830c267（复用 MLP 同步实现全员暂停/恢复屏障）
+  - 结果: normal FAIL——recover_pause 发到存活成员且均打印 pause requested，但 630s 内无 pause consensus reached，recover HTTP 000 超时
+  - A/B: 同机同卡 e0035fc79 normal 1/1 PASS，确认 05830c267 回归
+  - 根因: dp_attn.py recovery_pause_consensus 用 16 槽 tp_info 但 active mask 仅 4 项，fallback ones(16) 使 torch.all(...==pause_epoch) 永假；单测仅覆盖 4 行 mask
+  - 证据: validation/2026-12-07-inband-pause-consensus/{failure,ab,provenance}/
