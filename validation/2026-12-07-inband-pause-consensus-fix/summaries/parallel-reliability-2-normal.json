@@ -1,0 +1,19 @@
+{
+ "overlap_pass": true,
+ "switch_admission_pass": true,
+ "switch_admission_observed": true,
+ "new_requests_completed_during_prepare": 26,
+ "new_probes_completed_during_prepare": 26,
+ "output_tokens_during_prepare": 496,
+ "prepare_probe_p95_latency": 0.27999999999883585,
+ "timings": {
+  "prepare_sec": 29.586016699991887,
+  "switch_sec": 4.800397520011757,
+  "total_sec": 34.386414220003644,
+  "pause_coord_sec": 0.13475011999253184,
+  "commit_sec": 4.66391444002511,
+  "resume_sec": 0.0017329599941149354
+ },
+ "long_spans_switch": true,
+ "control_elapsed": 34.40000000002328
+}

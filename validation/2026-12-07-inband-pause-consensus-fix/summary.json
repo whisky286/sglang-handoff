@@ -1,0 +1,6 @@
+{
+ "success": true,
+ "passed": 12,
+ "expected": 12,
+ "failed_rounds_note": "Any failed run stops immediately and retains failure.json; it is not silently retried."
+}
