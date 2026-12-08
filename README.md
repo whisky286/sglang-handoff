@@ -45,3 +45,10 @@ SGLang NPU 故障容错（FT）验证交接仓库。
   - 核心证据: 所有恢复 pause_coord_sec≈0.13s（失败版本为 630s 超时）；normal overlap_pass=true；survivor-fault rank0/3 healthy、rank1/2 dead
   - 对比: validation/2026-12-07-inband-pause-consensus 中 05830c267 normal 确定性失败
   - 证据: validation/2026-12-07-inband-pause-consensus-fix/{REPORT.md,summary.json,summaries,provenance}/
+
+- [2026-12-08 通信资源回收 survivor-fault 回归（FAIL，A/B 已定位）](validation/2026-12-08-resource-cleanup-survivor-fault/REPORT.md)
+  - 代码: parallel-capacity-recovery @ 3a701cd52（销毁退休 Gloo 组、释放 DeepEP buffer）
+  - 结果: normal/repeat/joiner-exit/timeout/cancel PASS 且 repeat 资源断言通过；survivor-fault 在 epoch-3 第二次缩容确定性 FAIL
+  - 错误: torch_npu.npu.stop_device 遍历 _pg_map 时 RuntimeError: dictionary changed size during iteration
+  - A/B: 同机同卡 ae3a577c3 survivor-fault 2/2 PASS，确认由 3a701cd52 的 dist.destroy_process_group 路径引入
+  - 证据: validation/2026-12-08-resource-cleanup-survivor-fault/{REPORT.md,logs/}

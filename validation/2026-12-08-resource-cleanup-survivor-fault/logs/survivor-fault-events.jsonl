@@ -1,0 +1,12 @@
+{"event":"preparing_started","at":62663.84,"details":{}}
+{"event":"preparing_returned","at":62663.89,"details":{"http":"200","curl_exit":0}}
+{"event":"preparing_started","at":62663.96,"details":{}}
+{"event":"preparing_returned","at":62664.02,"details":{"http":"200","curl_exit":0}}
+{"event":"preparing_started","at":62664.10,"details":{}}
+{"event":"preparing_returned","at":62664.14,"details":{"http":"200","curl_exit":0}}
+{"event":"preparing_started","at":62664.21,"details":{}}
+{"event":"preparing_returned","at":62664.26,"details":{"http":"200","curl_exit":0}}
+{"event":"survivor_killed","at":62664.56,"details":{"rank":2,"pid":2508348,"epoch":2}}
+{"event":"attempt_returned","at":62670.58,"details":{"http":"503","curl_exit":0}}
+{"event":"second-scale-down_started","at":62674.65,"details":{}}
+{"event":"second-scale-down_returned","at":62981.11,"details":{"http":"000","curl_exit":52}}

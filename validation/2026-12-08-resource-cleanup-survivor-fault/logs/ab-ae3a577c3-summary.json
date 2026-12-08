@@ -1,0 +1,51 @@
+{
+ "success": true,
+ "cases": [
+  {
+   "scenario": "survivor-fault",
+   "success": true,
+   "membership_epoch": 3,
+   "ranks": [
+    {
+     "rank": 0,
+     "state": "healthy"
+    },
+    {
+     "rank": 1,
+     "state": "dead"
+    },
+    {
+     "rank": 2,
+     "state": "dead"
+    },
+    {
+     "rank": 3,
+     "state": "healthy"
+    }
+   ]
+  },
+  {
+   "scenario": "survivor-fault",
+   "success": true,
+   "membership_epoch": 3,
+   "ranks": [
+    {
+     "rank": 0,
+     "state": "healthy"
+    },
+    {
+     "rank": 1,
+     "state": "dead"
+    },
+    {
+     "rank": 2,
+     "state": "dead"
+    },
+    {
+     "rank": 3,
+     "state": "healthy"
+    }
+   ]
+  }
+ ]
+}

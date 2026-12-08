@@ -1,0 +1,7 @@
+normal: overlap_pass=true (summary has no success key)
+repeat: success=True
+joiner-exit: success=True
+timeout: success=True
+cancel: success=True
+survivor-fault: FAIL (no summary.json; fail-fast at epoch-3 scale-down)
+A/B ae3a577c3 survivor-fault rounds: 2/2 PASS
