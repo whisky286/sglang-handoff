@@ -59,3 +59,11 @@ SGLang NPU 故障容错（FT）验证交接仓库。
   - 关键: 所有 survivor-fault 日志不再出现 dictionary changed size during iteration；锁等待最大 46 微秒
   - 资源: repeat 恢复后 retired Gloo/Buffer=0、HCCL 保留；process HBM 已可读，rank2/3 约 +12.9GB，未宣称物理显存零增长
   - 证据: validation/2026-12-09-resource-cleanup-lock-fix/{REPORT.md,logs/}
+
+- [2026-12-09 旧 HCCL 保留／销毁对照（repeat 三轮）](validation/2026-12-09-hccl-retain-destroy-compare/REPORT.md)
+  - 代码: parallel-capacity-recovery @ 0405deed9（docs-only，代码同 2c9c328d0）
+  - 结果: 保留组与销毁组各 1/1 PASS，epoch 2/4/6，四卡全 healthy；请求均 200/512 token
+  - 显存: 保留组存活 rank2/3 逐轮 27.3→34.6→41.1→最终 47.6 GB；销毁组 27.3→30.4→24.2→最终 17.7 GB
+  - 退休 HCCL: 保留 retained=4/8/12；销毁 destroyed=4/8/12、retained=0、无清理错误
+  - 限制: 每组单轮观测；销毁组低于初始基线的精确记账未解释；销毁仍为试验性，默认保留
+  - 证据: validation/2026-12-09-hccl-retain-destroy-compare/{REPORT.md,summary-hccl-*.json,logs/hccl_compare.tgz}
