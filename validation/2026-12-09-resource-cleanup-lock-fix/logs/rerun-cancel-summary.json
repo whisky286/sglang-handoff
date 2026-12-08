@@ -1,0 +1,23 @@
+{
+ "success": true,
+ "aborted_epoch": 2,
+ "membership_epoch": 3,
+ "ranks": [
+  {
+   "rank": 0,
+   "state": "healthy"
+  },
+  {
+   "rank": 1,
+   "state": "healthy"
+  },
+  {
+   "rank": 2,
+   "state": "healthy"
+  },
+  {
+   "rank": 3,
+   "state": "healthy"
+  }
+ ]
+}

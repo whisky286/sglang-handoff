@@ -1,0 +1,4 @@
+[2026-12-09 00:58:40 DP1 TP1 EP1] NPU FT retired resource cleanup completed: epoch=6 rank=1 gloo_destroyed=0 hccl_destroyed=0 buffers_released=0 retained_hccl=0
+[2026-12-09 00:58:40 DP0 TP0 EP0] NPU FT retired resource cleanup completed: epoch=6 rank=0 gloo_destroyed=12 hccl_destroyed=0 buffers_released=3 retained_hccl=12
+[2026-12-09 00:58:40 DP2 TP2 EP2] NPU FT retired resource cleanup completed: epoch=6 rank=2 gloo_destroyed=12 hccl_destroyed=0 buffers_released=3 retained_hccl=12
+[2026-12-09 00:58:40 DP3 TP3 EP3] NPU FT retired resource cleanup completed: epoch=6 rank=3 gloo_destroyed=12 hccl_destroyed=0 buffers_released=3 retained_hccl=12

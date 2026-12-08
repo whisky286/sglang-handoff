@@ -1,0 +1,15 @@
+{
+ "overlap_pass": true,
+ "switch_admission_pass": true,
+ "long_spans_switch": true,
+ "new_requests_completed_during_prepare": 26,
+ "output_tokens_during_prepare": 491,
+ "timings": {
+  "prepare_sec": 29.73644374999276,
+  "switch_sec": 4.955088610004168,
+  "total_sec": 34.69153235999693,
+  "pause_coord_sec": 0.13639891000639182,
+  "commit_sec": 4.815921219997108,
+  "resume_sec": 0.0027684800006682053
+ }
+}

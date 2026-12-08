@@ -1,0 +1,13 @@
+round1 normal: overlap_pass=true
+round1 repeat: success=True
+round1 joiner-exit: success=True
+round1 timeout: success=True
+round2 normal: overlap_pass=true
+round2 repeat: success=True
+round2 joiner-exit: success=True
+round2 timeout: success=True
+round1 cancel: success=True
+round2 cancel: FAILED at server init: EADDRINUSE port 41023 (transient); rerun cancel 1/1 PASS
+round1 survivor-fault: success=True
+round2 survivor-fault: not reached in full run; rerun survivor-fault 1/1 PASS
+targeted survivor-fault --rounds 2: 2/2 PASS

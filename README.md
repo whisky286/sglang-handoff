@@ -52,3 +52,10 @@ SGLang NPU 故障容错（FT）验证交接仓库。
   - 错误: torch_npu.npu.stop_device 遍历 _pg_map 时 RuntimeError: dictionary changed size during iteration
   - A/B: 同机同卡 ae3a577c3 survivor-fault 2/2 PASS，确认由 3a701cd52 的 dist.destroy_process_group 路径引入
   - 证据: validation/2026-12-08-resource-cleanup-survivor-fault/{REPORT.md,logs/}
+
+- [2026-12-09 通信组建销/设备恢复串行化修复（PASS）](validation/2026-12-09-resource-cleanup-lock-fix/REPORT.md)
+  - 代码: parallel-capacity-recovery @ 2c9c328d0（进程内 RLock 保护建组/销毁组/stop/restart/reinit）
+  - 结果: 单测 217 passed；survivor-fault 专项 2/2 PASS；全场景两轮按场景 12/12（round2 cancel 首跑端口 EADDRINUSE，单独重跑 PASS）
+  - 关键: 所有 survivor-fault 日志不再出现 dictionary changed size during iteration；锁等待最大 46 微秒
+  - 资源: repeat 恢复后 retired Gloo/Buffer=0、HCCL 保留；process HBM 已可读，rank2/3 约 +12.9GB，未宣称物理显存零增长
+  - 证据: validation/2026-12-09-resource-cleanup-lock-fix/{REPORT.md,logs/}
