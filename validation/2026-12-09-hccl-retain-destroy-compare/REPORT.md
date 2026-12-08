@@ -34,7 +34,8 @@ done
 - 开始：2026-12-09 03:10:28（目录时间戳）
 - 结束：2026-12-09 03:21:40，脚本退出码 0
 - 结果目录：`artifacts/npu_ft/hccl-compare-20261209-031028-3372419/`（`hccl-0`、`hccl-1`、`resource-growth.jsonl`、`hccl-destroy-check.txt`）
-- 完整证据打包：`logs/hccl-compare-20261209-031028-3372419.tar.gz`（含原始 npu-smi、/proc、PID、server.log、SSE、各轮 summary、控制台记录）
+- 完整证据打包：`logs/hccl_compare.tgz.00.part` … `.06.part`（按 `logs/README.txt` 执行 `cat hccl_compare.tgz.*.part > hccl_compare.tgz` 还原；含原始 npu-smi、/proc、PID、server.log、SSE、各轮 summary、控制台记录）
+- 顶层另附：`summary-hccl-0.json`、`summary-hccl-1.json`、`resource-growth.jsonl`、`hccl-destroy-check.txt`、`console.log`、`code-head.txt`、`code-status.txt`
 
 ## 结果：两组均通过
 
