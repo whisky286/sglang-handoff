@@ -1,0 +1,1871 @@
+{
+  "success": true,
+  "cycles": [
+    {
+      "success": true,
+      "cycle": 1,
+      "recover": {
+        "ranks": [
+          {
+            "rank": 0,
+            "state": "healthy"
+          },
+          {
+            "rank": 1,
+            "state": "healthy"
+          },
+          {
+            "rank": 2,
+            "state": "healthy"
+          },
+          {
+            "rank": 3,
+            "state": "healthy"
+          }
+        ],
+        "success": true,
+        "message": "fault_tolerance_recover_committed",
+        "recovered_ranks": [
+          1
+        ],
+        "membership_epoch": 2,
+        "recovery_timings": {
+          "prepare_sec": 29.633614600024885,
+          "switch_sec": 4.924492239981191,
+          "total_sec": 34.558106840006076,
+          "pause_coord_sec": 0.1375049299967941,
+          "commit_sec": 4.784987859980902,
+          "resume_sec": 0.00199945000349544
+        }
+      },
+      "resources": {
+        "ranks": [
+          {
+            "rank": 0,
+            "state": "healthy"
+          },
+          {
+            "rank": 1,
+            "state": "healthy"
+          },
+          {
+            "rank": 2,
+            "state": "healthy"
+          },
+          {
+            "rank": 3,
+            "state": "healthy"
+          }
+        ],
+        "membership_epoch": 2,
+        "serving_membership_epoch": 2,
+        "recovery": {
+          "epoch": null,
+          "phase": null,
+          "operation_in_progress": false,
+          "admission_open": true
+        },
+        "success": true,
+        "schedulers": [
+          {
+            "rank": 0,
+            "generation": 2,
+            "candidate_epoch": null,
+            "candidate_state": "none",
+            "cleanup_error": null,
+            "candidate_groups": 0,
+            "retired_objects": 0,
+            "retired_gloo_groups": 0,
+            "retired_hccl_groups": 0,
+            "retired_buffers": 0,
+            "resource_cleanup": {
+              "destroyed_gloo_groups": 4,
+              "destroyed_hccl_groups": 4,
+              "released_buffers": 1,
+              "last_epoch": 2,
+              "last_error": null,
+              "retained_gloo_groups": 0,
+              "retained_hccl_groups": 0,
+              "retained_buffers": 0,
+              "pending_objects": 0,
+              "hccl_destroy_enabled": true
+            },
+            "resource_cleanup_error": null,
+            "memory_allocated_bytes": 24605256704,
+            "memory_reserved_bytes": 25641877504,
+            "running": 0,
+            "waiting": 0,
+            "paused": false,
+            "pause_pending": false,
+            "recovery_epoch": 2,
+            "recovery_validated": true,
+            "resumed_epoch": 2,
+            "process": {
+              "rank": 0,
+              "pid": 2774148,
+              "start_ticks": "13347829",
+              "rss_bytes": 3602644992,
+              "thread_count": 212,
+              "fd_count": 168,
+              "process_hbm_bytes": 30457987072
+            }
+          },
+          {
+            "rank": 3,
+            "generation": 2,
+            "candidate_epoch": null,
+            "candidate_state": "none",
+            "cleanup_error": null,
+            "candidate_groups": 0,
+            "retired_objects": 0,
+            "retired_gloo_groups": 0,
+            "retired_hccl_groups": 0,
+            "retired_buffers": 0,
+            "resource_cleanup": {
+              "destroyed_gloo_groups": 4,
+              "destroyed_hccl_groups": 4,
+              "released_buffers": 1,
+              "last_epoch": 2,
+              "last_error": null,
+              "retained_gloo_groups": 0,
+              "retained_hccl_groups": 0,
+              "retained_buffers": 0,
+              "pending_objects": 0,
+              "hccl_destroy_enabled": true
+            },
+            "resource_cleanup_error": null,
+            "memory_allocated_bytes": 24604840960,
+            "memory_reserved_bytes": 25639780352,
+            "running": 0,
+            "waiting": 0,
+            "paused": false,
+            "pause_pending": false,
+            "recovery_epoch": 2,
+            "recovery_validated": true,
+            "resumed_epoch": 2,
+            "process": {
+              "rank": 3,
+              "pid": 2774186,
+              "start_ticks": "13347837",
+              "rss_bytes": 3323637760,
+              "thread_count": 211,
+              "fd_count": 156,
+              "process_hbm_bytes": 30434918400
+            }
+          },
+          {
+            "rank": 2,
+            "generation": 2,
+            "candidate_epoch": null,
+            "candidate_state": "none",
+            "cleanup_error": null,
+            "candidate_groups": 0,
+            "retired_objects": 0,
+            "retired_gloo_groups": 0,
+            "retired_hccl_groups": 0,
+            "retired_buffers": 0,
+            "resource_cleanup": {
+              "destroyed_gloo_groups": 4,
+              "destroyed_hccl_groups": 4,
+              "released_buffers": 1,
+              "last_epoch": 2,
+              "last_error": null,
+              "retained_gloo_groups": 0,
+              "retained_hccl_groups": 0,
+              "retained_buffers": 0,
+              "pending_objects": 0,
+              "hccl_destroy_enabled": true
+            },
+            "resource_cleanup_error": null,
+            "memory_allocated_bytes": 24604840960,
+            "memory_reserved_bytes": 25639780352,
+            "running": 0,
+            "waiting": 0,
+            "paused": false,
+            "pause_pending": false,
+            "recovery_epoch": 2,
+            "recovery_validated": true,
+            "resumed_epoch": 2,
+            "process": {
+              "rank": 2,
+              "pid": 2774185,
+              "start_ticks": "13347837",
+              "rss_bytes": 3613798400,
+              "thread_count": 211,
+              "fd_count": 156,
+              "process_hbm_bytes": 30434918400
+            }
+          },
+          {
+            "rank": 1,
+            "generation": 2,
+            "candidate_epoch": null,
+            "candidate_state": "none",
+            "cleanup_error": null,
+            "candidate_groups": 0,
+            "retired_objects": 0,
+            "retired_gloo_groups": 0,
+            "retired_hccl_groups": 0,
+            "retired_buffers": 0,
+            "resource_cleanup": {
+              "destroyed_gloo_groups": 0,
+              "destroyed_hccl_groups": 0,
+              "released_buffers": 0,
+              "retained_gloo_groups": 0,
+              "retained_hccl_groups": 0,
+              "retained_buffers": 0,
+              "pending_objects": 0,
+              "hccl_destroy_enabled": true,
+              "last_epoch": 2,
+              "last_error": null
+            },
+            "resource_cleanup_error": null,
+            "memory_allocated_bytes": 24602176000,
+            "memory_reserved_bytes": 24989663232,
+            "running": 0,
+            "waiting": 0,
+            "paused": false,
+            "pause_pending": false,
+            "recovery_epoch": 2,
+            "recovery_validated": true,
+            "resumed_epoch": 2,
+            "process": {
+              "rank": 1,
+              "pid": 2788366,
+              "start_ticks": "13353392",
+              "rss_bytes": 3621359616,
+              "thread_count": 210,
+              "fd_count": 150,
+              "process_hbm_bytes": 31864127488
+            }
+          }
+        ]
+      },
+      "resource_phases": {
+        "four": {
+          "ranks": [
+            {
+              "rank": 0,
+              "state": "healthy"
+            },
+            {
+              "rank": 1,
+              "state": "healthy"
+            },
+            {
+              "rank": 2,
+              "state": "healthy"
+            },
+            {
+              "rank": 3,
+              "state": "healthy"
+            }
+          ],
+          "membership_epoch": 0,
+          "serving_membership_epoch": 0,
+          "recovery": {
+            "epoch": null,
+            "phase": null,
+            "operation_in_progress": false,
+            "admission_open": true
+          },
+          "success": true,
+          "schedulers": [
+            {
+              "rank": 0,
+              "generation": 0,
+              "candidate_epoch": null,
+              "candidate_state": "none",
+              "cleanup_error": null,
+              "candidate_groups": 0,
+              "retired_objects": 0,
+              "retired_gloo_groups": 0,
+              "retired_hccl_groups": 0,
+              "retired_buffers": 0,
+              "resource_cleanup": {
+                "destroyed_gloo_groups": 0,
+                "destroyed_hccl_groups": 0,
+                "released_buffers": 0,
+                "hccl_destroy_enabled": false,
+                "last_epoch": null,
+                "last_error": null,
+                "retained_gloo_groups": 0,
+                "retained_hccl_groups": 0,
+                "retained_buffers": 0,
+                "pending_objects": 0
+              },
+              "resource_cleanup_error": null,
+              "memory_allocated_bytes": 24602545664,
+              "memory_reserved_bytes": 24821891072,
+              "running": 0,
+              "waiting": 0,
+              "paused": false,
+              "pause_pending": false,
+              "recovery_epoch": null,
+              "recovery_validated": false,
+              "resumed_epoch": null,
+              "process": {
+                "rank": 0,
+                "pid": 2774148,
+                "start_ticks": "13347829",
+                "rss_bytes": 3554971648,
+                "thread_count": 204,
+                "fd_count": 163,
+                "process_hbm_bytes": 27323793408
+              }
+            },
+            {
+              "rank": 2,
+              "generation": 0,
+              "candidate_epoch": null,
+              "candidate_state": "none",
+              "cleanup_error": null,
+              "candidate_groups": 0,
+              "retired_objects": 0,
+              "retired_gloo_groups": 0,
+              "retired_hccl_groups": 0,
+              "retired_buffers": 0,
+              "resource_cleanup": {
+                "destroyed_gloo_groups": 0,
+                "destroyed_hccl_groups": 0,
+                "released_buffers": 0,
+                "hccl_destroy_enabled": false,
+                "last_epoch": null,
+                "last_error": null,
+                "retained_gloo_groups": 0,
+                "retained_hccl_groups": 0,
+                "retained_buffers": 0,
+                "pending_objects": 0
+              },
+              "resource_cleanup_error": null,
+              "memory_allocated_bytes": 24602134016,
+              "memory_reserved_bytes": 24819793920,
+              "running": 0,
+              "waiting": 0,
+              "paused": false,
+              "pause_pending": false,
+              "recovery_epoch": null,
+              "recovery_validated": false,
+              "resumed_epoch": null,
+              "process": {
+                "rank": 2,
+                "pid": 2774185,
+                "start_ticks": "13347837",
+                "rss_bytes": 3572703232,
+                "thread_count": 203,
+                "fd_count": 150,
+                "process_hbm_bytes": 27321696256
+              }
+            },
+            {
+              "rank": 1,
+              "generation": 0,
+              "candidate_epoch": null,
+              "candidate_state": "none",
+              "cleanup_error": null,
+              "candidate_groups": 0,
+              "retired_objects": 0,
+              "retired_gloo_groups": 0,
+              "retired_hccl_groups": 0,
+              "retired_buffers": 0,
+              "resource_cleanup": {
+                "destroyed_gloo_groups": 0,
+                "destroyed_hccl_groups": 0,
+                "released_buffers": 0,
+                "hccl_destroy_enabled": false,
+                "last_epoch": null,
+                "last_error": null,
+                "retained_gloo_groups": 0,
+                "retained_hccl_groups": 0,
+                "retained_buffers": 0,
+                "pending_objects": 0
+              },
+              "resource_cleanup_error": null,
+              "memory_allocated_bytes": 24602134016,
+              "memory_reserved_bytes": 24819793920,
+              "running": 0,
+              "waiting": 0,
+              "paused": false,
+              "pause_pending": false,
+              "recovery_epoch": null,
+              "recovery_validated": false,
+              "resumed_epoch": null,
+              "process": {
+                "rank": 1,
+                "pid": 2774184,
+                "start_ticks": "13347837",
+                "rss_bytes": 3588689920,
+                "thread_count": 203,
+                "fd_count": 150,
+                "process_hbm_bytes": 27321696256
+              }
+            },
+            {
+              "rank": 3,
+              "generation": 0,
+              "candidate_epoch": null,
+              "candidate_state": "none",
+              "cleanup_error": null,
+              "candidate_groups": 0,
+              "retired_objects": 0,
+              "retired_gloo_groups": 0,
+              "retired_hccl_groups": 0,
+              "retired_buffers": 0,
+              "resource_cleanup": {
+                "destroyed_gloo_groups": 0,
+                "destroyed_hccl_groups": 0,
+                "released_buffers": 0,
+                "hccl_destroy_enabled": false,
+                "last_epoch": null,
+                "last_error": null,
+                "retained_gloo_groups": 0,
+                "retained_hccl_groups": 0,
+                "retained_buffers": 0,
+                "pending_objects": 0
+              },
+              "resource_cleanup_error": null,
+              "memory_allocated_bytes": 24602134016,
+              "memory_reserved_bytes": 24819793920,
+              "running": 0,
+              "waiting": 0,
+              "paused": false,
+              "pause_pending": false,
+              "recovery_epoch": null,
+              "recovery_validated": false,
+              "resumed_epoch": null,
+              "process": {
+                "rank": 3,
+                "pid": 2774186,
+                "start_ticks": "13347837",
+                "rss_bytes": 3284692992,
+                "thread_count": 203,
+                "fd_count": 150,
+                "process_hbm_bytes": 27321696256
+              }
+            }
+          ]
+        },
+        "three": {
+          "ranks": [
+            {
+              "rank": 0,
+              "state": "healthy"
+            },
+            {
+              "rank": 1,
+              "state": "dead"
+            },
+            {
+              "rank": 2,
+              "state": "healthy"
+            },
+            {
+              "rank": 3,
+              "state": "healthy"
+            }
+          ],
+          "membership_epoch": 1,
+          "serving_membership_epoch": 1,
+          "recovery": {
+            "epoch": null,
+            "phase": null,
+            "operation_in_progress": false,
+            "admission_open": true
+          },
+          "success": true,
+          "schedulers": [
+            {
+              "rank": 0,
+              "generation": 1,
+              "candidate_epoch": null,
+              "candidate_state": "none",
+              "cleanup_error": null,
+              "candidate_groups": 0,
+              "retired_objects": 0,
+              "retired_gloo_groups": 0,
+              "retired_hccl_groups": 0,
+              "retired_buffers": 0,
+              "resource_cleanup": {
+                "destroyed_gloo_groups": 0,
+                "destroyed_hccl_groups": 0,
+                "released_buffers": 0,
+                "last_epoch": 1,
+                "last_error": null,
+                "retained_gloo_groups": 0,
+                "retained_hccl_groups": 0,
+                "retained_buffers": 0,
+                "pending_objects": 0
+              },
+              "resource_cleanup_error": null,
+              "memory_allocated_bytes": 24602545664,
+              "memory_reserved_bytes": 25639780352,
+              "running": 0,
+              "waiting": 0,
+              "paused": false,
+              "pause_pending": false,
+              "recovery_epoch": null,
+              "recovery_validated": false,
+              "resumed_epoch": null,
+              "process": {
+                "rank": 0,
+                "pid": 2774148,
+                "start_ticks": "13347829",
+                "rss_bytes": 3583098880,
+                "thread_count": 212,
+                "fd_count": 165,
+                "process_hbm_bytes": 26067599360
+              }
+            },
+            {
+              "rank": 3,
+              "generation": 1,
+              "candidate_epoch": null,
+              "candidate_state": "none",
+              "cleanup_error": null,
+              "candidate_groups": 0,
+              "retired_objects": 0,
+              "retired_gloo_groups": 0,
+              "retired_hccl_groups": 0,
+              "retired_buffers": 0,
+              "resource_cleanup": {
+                "destroyed_gloo_groups": 0,
+                "destroyed_hccl_groups": 0,
+                "released_buffers": 0,
+                "last_epoch": 1,
+                "last_error": null,
+                "retained_gloo_groups": 0,
+                "retained_hccl_groups": 0,
+                "retained_buffers": 0,
+                "pending_objects": 0
+              },
+              "resource_cleanup_error": null,
+              "memory_allocated_bytes": 24602129920,
+              "memory_reserved_bytes": 25639780352,
+              "running": 0,
+              "waiting": 0,
+              "paused": false,
+              "pause_pending": false,
+              "recovery_epoch": null,
+              "recovery_validated": false,
+              "resumed_epoch": null,
+              "process": {
+                "rank": 3,
+                "pid": 2774186,
+                "start_ticks": "13347837",
+                "rss_bytes": 3310166016,
+                "thread_count": 211,
+                "fd_count": 153,
+                "process_hbm_bytes": 28145876992
+              }
+            },
+            {
+              "rank": 2,
+              "generation": 1,
+              "candidate_epoch": null,
+              "candidate_state": "none",
+              "cleanup_error": null,
+              "candidate_groups": 0,
+              "retired_objects": 0,
+              "retired_gloo_groups": 0,
+              "retired_hccl_groups": 0,
+              "retired_buffers": 0,
+              "resource_cleanup": {
+                "destroyed_gloo_groups": 0,
+                "destroyed_hccl_groups": 0,
+                "released_buffers": 0,
+                "last_epoch": 1,
+                "last_error": null,
+                "retained_gloo_groups": 0,
+                "retained_hccl_groups": 0,
+                "retained_buffers": 0,
+                "pending_objects": 0
+              },
+              "resource_cleanup_error": null,
+              "memory_allocated_bytes": 24602129920,
+              "memory_reserved_bytes": 25639780352,
+              "running": 0,
+              "waiting": 0,
+              "paused": false,
+              "pause_pending": false,
+              "recovery_epoch": null,
+              "recovery_validated": false,
+              "resumed_epoch": null,
+              "process": {
+                "rank": 2,
+                "pid": 2774185,
+                "start_ticks": "13347837",
+                "rss_bytes": 3589697536,
+                "thread_count": 211,
+                "fd_count": 153,
+                "process_hbm_bytes": 28145876992
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "success": true,
+      "cycle": 2,
+      "recover": {
+        "ranks": [
+          {
+            "rank": 0,
+            "state": "healthy"
+          },
+          {
+            "rank": 1,
+            "state": "healthy"
+          },
+          {
+            "rank": 2,
+            "state": "healthy"
+          },
+          {
+            "rank": 3,
+            "state": "healthy"
+          }
+        ],
+        "success": true,
+        "message": "fault_tolerance_recover_committed",
+        "recovered_ranks": [
+          1
+        ],
+        "membership_epoch": 4,
+        "recovery_timings": {
+          "prepare_sec": 30.030784800008405,
+          "switch_sec": 4.921320930006914,
+          "total_sec": 34.95210573001532,
+          "pause_coord_sec": 0.13376045000040904,
+          "commit_sec": 4.785497809993103,
+          "resume_sec": 0.0020626700134016573
+        }
+      },
+      "resources": {
+        "ranks": [
+          {
+            "rank": 0,
+            "state": "healthy"
+          },
+          {
+            "rank": 1,
+            "state": "healthy"
+          },
+          {
+            "rank": 2,
+            "state": "healthy"
+          },
+          {
+            "rank": 3,
+            "state": "healthy"
+          }
+        ],
+        "membership_epoch": 4,
+        "serving_membership_epoch": 4,
+        "recovery": {
+          "epoch": null,
+          "phase": null,
+          "operation_in_progress": false,
+          "admission_open": true
+        },
+        "success": true,
+        "schedulers": [
+          {
+            "rank": 0,
+            "generation": 4,
+            "candidate_epoch": null,
+            "candidate_state": "none",
+            "cleanup_error": null,
+            "candidate_groups": 0,
+            "retired_objects": 0,
+            "retired_gloo_groups": 0,
+            "retired_hccl_groups": 0,
+            "retired_buffers": 0,
+            "resource_cleanup": {
+              "destroyed_gloo_groups": 8,
+              "destroyed_hccl_groups": 8,
+              "released_buffers": 2,
+              "last_epoch": 4,
+              "last_error": null,
+              "retained_gloo_groups": 0,
+              "retained_hccl_groups": 0,
+              "retained_buffers": 0,
+              "pending_objects": 0,
+              "hccl_destroy_enabled": true
+            },
+            "resource_cleanup_error": null,
+            "memory_allocated_bytes": 24605256704,
+            "memory_reserved_bytes": 25641877504,
+            "running": 0,
+            "waiting": 0,
+            "paused": false,
+            "pause_pending": false,
+            "recovery_epoch": 4,
+            "recovery_validated": true,
+            "resumed_epoch": 4,
+            "process": {
+              "rank": 0,
+              "pid": 2774148,
+              "start_ticks": "13347829",
+              "rss_bytes": 3638026240,
+              "thread_count": 212,
+              "fd_count": 168,
+              "process_hbm_bytes": 24173871104
+            }
+          },
+          {
+            "rank": 1,
+            "generation": 4,
+            "candidate_epoch": null,
+            "candidate_state": "none",
+            "cleanup_error": null,
+            "candidate_groups": 0,
+            "retired_objects": 0,
+            "retired_gloo_groups": 0,
+            "retired_hccl_groups": 0,
+            "retired_buffers": 0,
+            "resource_cleanup": {
+              "destroyed_gloo_groups": 0,
+              "destroyed_hccl_groups": 0,
+              "released_buffers": 0,
+              "retained_gloo_groups": 0,
+              "retained_hccl_groups": 0,
+              "retained_buffers": 0,
+              "pending_objects": 0,
+              "hccl_destroy_enabled": true,
+              "last_epoch": 4,
+              "last_error": null
+            },
+            "resource_cleanup_error": null,
+            "memory_allocated_bytes": 24602176000,
+            "memory_reserved_bytes": 24989663232,
+            "running": 0,
+            "waiting": 0,
+            "paused": false,
+            "pause_pending": false,
+            "recovery_epoch": 4,
+            "recovery_validated": true,
+            "resumed_epoch": 4,
+            "process": {
+              "rank": 1,
+              "pid": 2807294,
+              "start_ticks": "13362307",
+              "rss_bytes": 3636322304,
+              "thread_count": 210,
+              "fd_count": 150,
+              "process_hbm_bytes": 31864127488
+            }
+          },
+          {
+            "rank": 3,
+            "generation": 4,
+            "candidate_epoch": null,
+            "candidate_state": "none",
+            "cleanup_error": null,
+            "candidate_groups": 0,
+            "retired_objects": 0,
+            "retired_gloo_groups": 0,
+            "retired_hccl_groups": 0,
+            "retired_buffers": 0,
+            "resource_cleanup": {
+              "destroyed_gloo_groups": 8,
+              "destroyed_hccl_groups": 8,
+              "released_buffers": 2,
+              "last_epoch": 4,
+              "last_error": null,
+              "retained_gloo_groups": 0,
+              "retained_hccl_groups": 0,
+              "retained_buffers": 0,
+              "pending_objects": 0,
+              "hccl_destroy_enabled": true
+            },
+            "resource_cleanup_error": null,
+            "memory_allocated_bytes": 24604840960,
+            "memory_reserved_bytes": 25639780352,
+            "running": 0,
+            "waiting": 0,
+            "paused": false,
+            "pause_pending": false,
+            "recovery_epoch": 4,
+            "recovery_validated": true,
+            "resumed_epoch": 4,
+            "process": {
+              "rank": 3,
+              "pid": 2774186,
+              "start_ticks": "13347837",
+              "rss_bytes": 3353346048,
+              "thread_count": 211,
+              "fd_count": 156,
+              "process_hbm_bytes": 24150802432
+            }
+          },
+          {
+            "rank": 2,
+            "generation": 4,
+            "candidate_epoch": null,
+            "candidate_state": "none",
+            "cleanup_error": null,
+            "candidate_groups": 0,
+            "retired_objects": 0,
+            "retired_gloo_groups": 0,
+            "retired_hccl_groups": 0,
+            "retired_buffers": 0,
+            "resource_cleanup": {
+              "destroyed_gloo_groups": 8,
+              "destroyed_hccl_groups": 8,
+              "released_buffers": 2,
+              "last_epoch": 4,
+              "last_error": null,
+              "retained_gloo_groups": 0,
+              "retained_hccl_groups": 0,
+              "retained_buffers": 0,
+              "pending_objects": 0,
+              "hccl_destroy_enabled": true
+            },
+            "resource_cleanup_error": null,
+            "memory_allocated_bytes": 24604840960,
+            "memory_reserved_bytes": 25639780352,
+            "running": 0,
+            "waiting": 0,
+            "paused": false,
+            "pause_pending": false,
+            "recovery_epoch": 4,
+            "recovery_validated": true,
+            "resumed_epoch": 4,
+            "process": {
+              "rank": 2,
+              "pid": 2774185,
+              "start_ticks": "13347837",
+              "rss_bytes": 3645833216,
+              "thread_count": 211,
+              "fd_count": 156,
+              "process_hbm_bytes": 24150802432
+            }
+          }
+        ]
+      },
+      "resource_phases": {
+        "four": {
+          "ranks": [
+            {
+              "rank": 0,
+              "state": "healthy"
+            },
+            {
+              "rank": 1,
+              "state": "healthy"
+            },
+            {
+              "rank": 2,
+              "state": "healthy"
+            },
+            {
+              "rank": 3,
+              "state": "healthy"
+            }
+          ],
+          "membership_epoch": 2,
+          "serving_membership_epoch": 2,
+          "recovery": {
+            "epoch": null,
+            "phase": null,
+            "operation_in_progress": false,
+            "admission_open": true
+          },
+          "success": true,
+          "schedulers": [
+            {
+              "rank": 3,
+              "generation": 2,
+              "candidate_epoch": null,
+              "candidate_state": "none",
+              "cleanup_error": null,
+              "candidate_groups": 0,
+              "retired_objects": 0,
+              "retired_gloo_groups": 0,
+              "retired_hccl_groups": 0,
+              "retired_buffers": 0,
+              "resource_cleanup": {
+                "destroyed_gloo_groups": 4,
+                "destroyed_hccl_groups": 4,
+                "released_buffers": 1,
+                "last_epoch": 2,
+                "last_error": null,
+                "retained_gloo_groups": 0,
+                "retained_hccl_groups": 0,
+                "retained_buffers": 0,
+                "pending_objects": 0,
+                "hccl_destroy_enabled": true
+              },
+              "resource_cleanup_error": null,
+              "memory_allocated_bytes": 24604840960,
+              "memory_reserved_bytes": 25639780352,
+              "running": 0,
+              "waiting": 0,
+              "paused": false,
+              "pause_pending": false,
+              "recovery_epoch": 2,
+              "recovery_validated": true,
+              "resumed_epoch": 2,
+              "process": {
+                "rank": 3,
+                "pid": 2774186,
+                "start_ticks": "13347837",
+                "rss_bytes": 3323637760,
+                "thread_count": 211,
+                "fd_count": 156,
+                "process_hbm_bytes": 30434918400
+              }
+            },
+            {
+              "rank": 0,
+              "generation": 2,
+              "candidate_epoch": null,
+              "candidate_state": "none",
+              "cleanup_error": null,
+              "candidate_groups": 0,
+              "retired_objects": 0,
+              "retired_gloo_groups": 0,
+              "retired_hccl_groups": 0,
+              "retired_buffers": 0,
+              "resource_cleanup": {
+                "destroyed_gloo_groups": 4,
+                "destroyed_hccl_groups": 4,
+                "released_buffers": 1,
+                "last_epoch": 2,
+                "last_error": null,
+                "retained_gloo_groups": 0,
+                "retained_hccl_groups": 0,
+                "retained_buffers": 0,
+                "pending_objects": 0,
+                "hccl_destroy_enabled": true
+              },
+              "resource_cleanup_error": null,
+              "memory_allocated_bytes": 24605256704,
+              "memory_reserved_bytes": 25641877504,
+              "running": 0,
+              "waiting": 0,
+              "paused": false,
+              "pause_pending": false,
+              "recovery_epoch": 2,
+              "recovery_validated": true,
+              "resumed_epoch": 2,
+              "process": {
+                "rank": 0,
+                "pid": 2774148,
+                "start_ticks": "13347829",
+                "rss_bytes": 3602649088,
+                "thread_count": 212,
+                "fd_count": 168,
+                "process_hbm_bytes": 30457987072
+              }
+            },
+            {
+              "rank": 2,
+              "generation": 2,
+              "candidate_epoch": null,
+              "candidate_state": "none",
+              "cleanup_error": null,
+              "candidate_groups": 0,
+              "retired_objects": 0,
+              "retired_gloo_groups": 0,
+              "retired_hccl_groups": 0,
+              "retired_buffers": 0,
+              "resource_cleanup": {
+                "destroyed_gloo_groups": 4,
+                "destroyed_hccl_groups": 4,
+                "released_buffers": 1,
+                "last_epoch": 2,
+                "last_error": null,
+                "retained_gloo_groups": 0,
+                "retained_hccl_groups": 0,
+                "retained_buffers": 0,
+                "pending_objects": 0,
+                "hccl_destroy_enabled": true
+              },
+              "resource_cleanup_error": null,
+              "memory_allocated_bytes": 24604840960,
+              "memory_reserved_bytes": 25639780352,
+              "running": 0,
+              "waiting": 0,
+              "paused": false,
+              "pause_pending": false,
+              "recovery_epoch": 2,
+              "recovery_validated": true,
+              "resumed_epoch": 2,
+              "process": {
+                "rank": 2,
+                "pid": 2774185,
+                "start_ticks": "13347837",
+                "rss_bytes": 3613798400,
+                "thread_count": 211,
+                "fd_count": 156,
+                "process_hbm_bytes": 30434918400
+              }
+            },
+            {
+              "rank": 1,
+              "generation": 2,
+              "candidate_epoch": null,
+              "candidate_state": "none",
+              "cleanup_error": null,
+              "candidate_groups": 0,
+              "retired_objects": 0,
+              "retired_gloo_groups": 0,
+              "retired_hccl_groups": 0,
+              "retired_buffers": 0,
+              "resource_cleanup": {
+                "destroyed_gloo_groups": 0,
+                "destroyed_hccl_groups": 0,
+                "released_buffers": 0,
+                "retained_gloo_groups": 0,
+                "retained_hccl_groups": 0,
+                "retained_buffers": 0,
+                "pending_objects": 0,
+                "hccl_destroy_enabled": true,
+                "last_epoch": 2,
+                "last_error": null
+              },
+              "resource_cleanup_error": null,
+              "memory_allocated_bytes": 24602176000,
+              "memory_reserved_bytes": 24989663232,
+              "running": 0,
+              "waiting": 0,
+              "paused": false,
+              "pause_pending": false,
+              "recovery_epoch": 2,
+              "recovery_validated": true,
+              "resumed_epoch": 2,
+              "process": {
+                "rank": 1,
+                "pid": 2788366,
+                "start_ticks": "13353392",
+                "rss_bytes": 3621359616,
+                "thread_count": 210,
+                "fd_count": 150,
+                "process_hbm_bytes": 31864127488
+              }
+            }
+          ]
+        },
+        "three": {
+          "ranks": [
+            {
+              "rank": 0,
+              "state": "healthy"
+            },
+            {
+              "rank": 1,
+              "state": "dead"
+            },
+            {
+              "rank": 2,
+              "state": "healthy"
+            },
+            {
+              "rank": 3,
+              "state": "healthy"
+            }
+          ],
+          "membership_epoch": 3,
+          "serving_membership_epoch": 3,
+          "recovery": {
+            "epoch": null,
+            "phase": null,
+            "operation_in_progress": false,
+            "admission_open": true
+          },
+          "success": true,
+          "schedulers": [
+            {
+              "rank": 0,
+              "generation": 3,
+              "candidate_epoch": null,
+              "candidate_state": "none",
+              "cleanup_error": null,
+              "candidate_groups": 0,
+              "retired_objects": 0,
+              "retired_gloo_groups": 0,
+              "retired_hccl_groups": 0,
+              "retired_buffers": 0,
+              "resource_cleanup": {
+                "destroyed_gloo_groups": 4,
+                "destroyed_hccl_groups": 4,
+                "released_buffers": 1,
+                "last_epoch": 3,
+                "last_error": null,
+                "retained_gloo_groups": 0,
+                "retained_hccl_groups": 0,
+                "retained_buffers": 0,
+                "pending_objects": 0,
+                "hccl_destroy_enabled": true
+              },
+              "resource_cleanup_error": null,
+              "memory_allocated_bytes": 24605256704,
+              "memory_reserved_bytes": 25641877504,
+              "running": 0,
+              "waiting": 0,
+              "paused": false,
+              "pause_pending": false,
+              "recovery_epoch": 2,
+              "recovery_validated": true,
+              "resumed_epoch": 2,
+              "process": {
+                "rank": 0,
+                "pid": 2774148,
+                "start_ticks": "13347829",
+                "rss_bytes": 3613143040,
+                "thread_count": 215,
+                "fd_count": 171,
+                "process_hbm_bytes": 24034410496
+              }
+            },
+            {
+              "rank": 3,
+              "generation": 3,
+              "candidate_epoch": null,
+              "candidate_state": "none",
+              "cleanup_error": null,
+              "candidate_groups": 0,
+              "retired_objects": 0,
+              "retired_gloo_groups": 0,
+              "retired_hccl_groups": 0,
+              "retired_buffers": 0,
+              "resource_cleanup": {
+                "destroyed_gloo_groups": 4,
+                "destroyed_hccl_groups": 4,
+                "released_buffers": 1,
+                "last_epoch": 3,
+                "last_error": null,
+                "retained_gloo_groups": 0,
+                "retained_hccl_groups": 0,
+                "retained_buffers": 0,
+                "pending_objects": 0,
+                "hccl_destroy_enabled": true
+              },
+              "resource_cleanup_error": null,
+              "memory_allocated_bytes": 24604840960,
+              "memory_reserved_bytes": 25639780352,
+              "running": 0,
+              "waiting": 0,
+              "paused": false,
+              "pause_pending": false,
+              "recovery_epoch": 2,
+              "recovery_validated": true,
+              "resumed_epoch": 2,
+              "process": {
+                "rank": 3,
+                "pid": 2774186,
+                "start_ticks": "13347837",
+                "rss_bytes": 3334213632,
+                "thread_count": 214,
+                "fd_count": 159,
+                "process_hbm_bytes": 30434918400
+              }
+            },
+            {
+              "rank": 2,
+              "generation": 3,
+              "candidate_epoch": null,
+              "candidate_state": "none",
+              "cleanup_error": null,
+              "candidate_groups": 0,
+              "retired_objects": 0,
+              "retired_gloo_groups": 0,
+              "retired_hccl_groups": 0,
+              "retired_buffers": 0,
+              "resource_cleanup": {
+                "destroyed_gloo_groups": 4,
+                "destroyed_hccl_groups": 4,
+                "released_buffers": 1,
+                "last_epoch": 3,
+                "last_error": null,
+                "retained_gloo_groups": 0,
+                "retained_hccl_groups": 0,
+                "retained_buffers": 0,
+                "pending_objects": 0,
+                "hccl_destroy_enabled": true
+              },
+              "resource_cleanup_error": null,
+              "memory_allocated_bytes": 24604840960,
+              "memory_reserved_bytes": 25639780352,
+              "running": 0,
+              "waiting": 0,
+              "paused": false,
+              "pause_pending": false,
+              "recovery_epoch": 2,
+              "recovery_validated": true,
+              "resumed_epoch": 2,
+              "process": {
+                "rank": 2,
+                "pid": 2774185,
+                "start_ticks": "13347837",
+                "rss_bytes": 3624460288,
+                "thread_count": 214,
+                "fd_count": 159,
+                "process_hbm_bytes": 30434918400
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "success": true,
+      "cycle": 3,
+      "recover": {
+        "ranks": [
+          {
+            "rank": 0,
+            "state": "healthy"
+          },
+          {
+            "rank": 1,
+            "state": "healthy"
+          },
+          {
+            "rank": 2,
+            "state": "healthy"
+          },
+          {
+            "rank": 3,
+            "state": "healthy"
+          }
+        ],
+        "success": true,
+        "message": "fault_tolerance_recover_committed",
+        "recovered_ranks": [
+          1
+        ],
+        "membership_epoch": 6,
+        "recovery_timings": {
+          "prepare_sec": 30.73618592999992,
+          "switch_sec": 4.727805259986781,
+          "total_sec": 35.4639911899867,
+          "pause_coord_sec": 0.12485464999917895,
+          "commit_sec": 4.599184959981358,
+          "resume_sec": 0.003765650006243959
+        }
+      },
+      "resources": {
+        "ranks": [
+          {
+            "rank": 0,
+            "state": "healthy"
+          },
+          {
+            "rank": 1,
+            "state": "healthy"
+          },
+          {
+            "rank": 2,
+            "state": "healthy"
+          },
+          {
+            "rank": 3,
+            "state": "healthy"
+          }
+        ],
+        "membership_epoch": 6,
+        "serving_membership_epoch": 6,
+        "recovery": {
+          "epoch": null,
+          "phase": null,
+          "operation_in_progress": false,
+          "admission_open": true
+        },
+        "success": true,
+        "schedulers": [
+          {
+            "rank": 0,
+            "generation": 6,
+            "candidate_epoch": null,
+            "candidate_state": "none",
+            "cleanup_error": null,
+            "candidate_groups": 0,
+            "retired_objects": 0,
+            "retired_gloo_groups": 0,
+            "retired_hccl_groups": 0,
+            "retired_buffers": 0,
+            "resource_cleanup": {
+              "destroyed_gloo_groups": 12,
+              "destroyed_hccl_groups": 12,
+              "released_buffers": 3,
+              "last_epoch": 6,
+              "last_error": null,
+              "retained_gloo_groups": 0,
+              "retained_hccl_groups": 0,
+              "retained_buffers": 0,
+              "pending_objects": 0,
+              "hccl_destroy_enabled": true
+            },
+            "resource_cleanup_error": null,
+            "memory_allocated_bytes": 24605256704,
+            "memory_reserved_bytes": 25641877504,
+            "running": 0,
+            "waiting": 0,
+            "paused": false,
+            "pause_pending": false,
+            "recovery_epoch": 6,
+            "recovery_validated": true,
+            "resumed_epoch": 6,
+            "process": {
+              "rank": 0,
+              "pid": 2774148,
+              "start_ticks": "13347829",
+              "rss_bytes": 3620782080,
+              "thread_count": 212,
+              "fd_count": 168,
+              "process_hbm_bytes": 17756585984
+            }
+          },
+          {
+            "rank": 2,
+            "generation": 6,
+            "candidate_epoch": null,
+            "candidate_state": "none",
+            "cleanup_error": null,
+            "candidate_groups": 0,
+            "retired_objects": 0,
+            "retired_gloo_groups": 0,
+            "retired_hccl_groups": 0,
+            "retired_buffers": 0,
+            "resource_cleanup": {
+              "destroyed_gloo_groups": 12,
+              "destroyed_hccl_groups": 12,
+              "released_buffers": 3,
+              "last_epoch": 6,
+              "last_error": null,
+              "retained_gloo_groups": 0,
+              "retained_hccl_groups": 0,
+              "retained_buffers": 0,
+              "pending_objects": 0,
+              "hccl_destroy_enabled": true
+            },
+            "resource_cleanup_error": null,
+            "memory_allocated_bytes": 24604840960,
+            "memory_reserved_bytes": 25639780352,
+            "running": 0,
+            "waiting": 0,
+            "paused": false,
+            "pause_pending": false,
+            "recovery_epoch": 6,
+            "recovery_validated": true,
+            "resumed_epoch": 6,
+            "process": {
+              "rank": 2,
+              "pid": 2774185,
+              "start_ticks": "13347837",
+              "rss_bytes": 3604492288,
+              "thread_count": 211,
+              "fd_count": 156,
+              "process_hbm_bytes": 17732468736
+            }
+          },
+          {
+            "rank": 3,
+            "generation": 6,
+            "candidate_epoch": null,
+            "candidate_state": "none",
+            "cleanup_error": null,
+            "candidate_groups": 0,
+            "retired_objects": 0,
+            "retired_gloo_groups": 0,
+            "retired_hccl_groups": 0,
+            "retired_buffers": 0,
+            "resource_cleanup": {
+              "destroyed_gloo_groups": 12,
+              "destroyed_hccl_groups": 12,
+              "released_buffers": 3,
+              "last_epoch": 6,
+              "last_error": null,
+              "retained_gloo_groups": 0,
+              "retained_hccl_groups": 0,
+              "retained_buffers": 0,
+              "pending_objects": 0,
+              "hccl_destroy_enabled": true
+            },
+            "resource_cleanup_error": null,
+            "memory_allocated_bytes": 24604840960,
+            "memory_reserved_bytes": 25639780352,
+            "running": 0,
+            "waiting": 0,
+            "paused": false,
+            "pause_pending": false,
+            "recovery_epoch": 6,
+            "recovery_validated": true,
+            "resumed_epoch": 6,
+            "process": {
+              "rank": 3,
+              "pid": 2774186,
+              "start_ticks": "13347837",
+              "rss_bytes": 3314151424,
+              "thread_count": 211,
+              "fd_count": 156,
+              "process_hbm_bytes": 17732468736
+            }
+          },
+          {
+            "rank": 1,
+            "generation": 6,
+            "candidate_epoch": null,
+            "candidate_state": "none",
+            "cleanup_error": null,
+            "candidate_groups": 0,
+            "retired_objects": 0,
+            "retired_gloo_groups": 0,
+            "retired_hccl_groups": 0,
+            "retired_buffers": 0,
+            "resource_cleanup": {
+              "destroyed_gloo_groups": 0,
+              "destroyed_hccl_groups": 0,
+              "released_buffers": 0,
+              "retained_gloo_groups": 0,
+              "retained_hccl_groups": 0,
+              "retained_buffers": 0,
+              "pending_objects": 0,
+              "hccl_destroy_enabled": true,
+              "last_epoch": 6,
+              "last_error": null
+            },
+            "resource_cleanup_error": null,
+            "memory_allocated_bytes": 24602176000,
+            "memory_reserved_bytes": 24989663232,
+            "running": 0,
+            "waiting": 0,
+            "paused": false,
+            "pause_pending": false,
+            "recovery_epoch": 6,
+            "recovery_validated": true,
+            "resumed_epoch": 6,
+            "process": {
+              "rank": 1,
+              "pid": 2837358,
+              "start_ticks": "13371410",
+              "rss_bytes": 3633332224,
+              "thread_count": 210,
+              "fd_count": 150,
+              "process_hbm_bytes": 31864127488
+            }
+          }
+        ]
+      },
+      "resource_phases": {
+        "four": {
+          "ranks": [
+            {
+              "rank": 0,
+              "state": "healthy"
+            },
+            {
+              "rank": 1,
+              "state": "healthy"
+            },
+            {
+              "rank": 2,
+              "state": "healthy"
+            },
+            {
+              "rank": 3,
+              "state": "healthy"
+            }
+          ],
+          "membership_epoch": 4,
+          "serving_membership_epoch": 4,
+          "recovery": {
+            "epoch": null,
+            "phase": null,
+            "operation_in_progress": false,
+            "admission_open": true
+          },
+          "success": true,
+          "schedulers": [
+            {
+              "rank": 0,
+              "generation": 4,
+              "candidate_epoch": null,
+              "candidate_state": "none",
+              "cleanup_error": null,
+              "candidate_groups": 0,
+              "retired_objects": 0,
+              "retired_gloo_groups": 0,
+              "retired_hccl_groups": 0,
+              "retired_buffers": 0,
+              "resource_cleanup": {
+                "destroyed_gloo_groups": 8,
+                "destroyed_hccl_groups": 8,
+                "released_buffers": 2,
+                "last_epoch": 4,
+                "last_error": null,
+                "retained_gloo_groups": 0,
+                "retained_hccl_groups": 0,
+                "retained_buffers": 0,
+                "pending_objects": 0,
+                "hccl_destroy_enabled": true
+              },
+              "resource_cleanup_error": null,
+              "memory_allocated_bytes": 24605256704,
+              "memory_reserved_bytes": 25641877504,
+              "running": 0,
+              "waiting": 0,
+              "paused": false,
+              "pause_pending": false,
+              "recovery_epoch": 4,
+              "recovery_validated": true,
+              "resumed_epoch": 4,
+              "process": {
+                "rank": 0,
+                "pid": 2774148,
+                "start_ticks": "13347829",
+                "rss_bytes": 3638026240,
+                "thread_count": 212,
+                "fd_count": 168,
+                "process_hbm_bytes": 24173871104
+              }
+            },
+            {
+              "rank": 3,
+              "generation": 4,
+              "candidate_epoch": null,
+              "candidate_state": "none",
+              "cleanup_error": null,
+              "candidate_groups": 0,
+              "retired_objects": 0,
+              "retired_gloo_groups": 0,
+              "retired_hccl_groups": 0,
+              "retired_buffers": 0,
+              "resource_cleanup": {
+                "destroyed_gloo_groups": 8,
+                "destroyed_hccl_groups": 8,
+                "released_buffers": 2,
+                "last_epoch": 4,
+                "last_error": null,
+                "retained_gloo_groups": 0,
+                "retained_hccl_groups": 0,
+                "retained_buffers": 0,
+                "pending_objects": 0,
+                "hccl_destroy_enabled": true
+              },
+              "resource_cleanup_error": null,
+              "memory_allocated_bytes": 24604840960,
+              "memory_reserved_bytes": 25639780352,
+              "running": 0,
+              "waiting": 0,
+              "paused": false,
+              "pause_pending": false,
+              "recovery_epoch": 4,
+              "recovery_validated": true,
+              "resumed_epoch": 4,
+              "process": {
+                "rank": 3,
+                "pid": 2774186,
+                "start_ticks": "13347837",
+                "rss_bytes": 3353346048,
+                "thread_count": 211,
+                "fd_count": 156,
+                "process_hbm_bytes": 24150802432
+              }
+            },
+            {
+              "rank": 1,
+              "generation": 4,
+              "candidate_epoch": null,
+              "candidate_state": "none",
+              "cleanup_error": null,
+              "candidate_groups": 0,
+              "retired_objects": 0,
+              "retired_gloo_groups": 0,
+              "retired_hccl_groups": 0,
+              "retired_buffers": 0,
+              "resource_cleanup": {
+                "destroyed_gloo_groups": 0,
+                "destroyed_hccl_groups": 0,
+                "released_buffers": 0,
+                "retained_gloo_groups": 0,
+                "retained_hccl_groups": 0,
+                "retained_buffers": 0,
+                "pending_objects": 0,
+                "hccl_destroy_enabled": true,
+                "last_epoch": 4,
+                "last_error": null
+              },
+              "resource_cleanup_error": null,
+              "memory_allocated_bytes": 24602176000,
+              "memory_reserved_bytes": 24989663232,
+              "running": 0,
+              "waiting": 0,
+              "paused": false,
+              "pause_pending": false,
+              "recovery_epoch": 4,
+              "recovery_validated": true,
+              "resumed_epoch": 4,
+              "process": {
+                "rank": 1,
+                "pid": 2807294,
+                "start_ticks": "13362307",
+                "rss_bytes": 3636322304,
+                "thread_count": 210,
+                "fd_count": 150,
+                "process_hbm_bytes": 31864127488
+              }
+            },
+            {
+              "rank": 2,
+              "generation": 4,
+              "candidate_epoch": null,
+              "candidate_state": "none",
+              "cleanup_error": null,
+              "candidate_groups": 0,
+              "retired_objects": 0,
+              "retired_gloo_groups": 0,
+              "retired_hccl_groups": 0,
+              "retired_buffers": 0,
+              "resource_cleanup": {
+                "destroyed_gloo_groups": 8,
+                "destroyed_hccl_groups": 8,
+                "released_buffers": 2,
+                "last_epoch": 4,
+                "last_error": null,
+                "retained_gloo_groups": 0,
+                "retained_hccl_groups": 0,
+                "retained_buffers": 0,
+                "pending_objects": 0,
+                "hccl_destroy_enabled": true
+              },
+              "resource_cleanup_error": null,
+              "memory_allocated_bytes": 24604840960,
+              "memory_reserved_bytes": 25639780352,
+              "running": 0,
+              "waiting": 0,
+              "paused": false,
+              "pause_pending": false,
+              "recovery_epoch": 4,
+              "recovery_validated": true,
+              "resumed_epoch": 4,
+              "process": {
+                "rank": 2,
+                "pid": 2774185,
+                "start_ticks": "13347837",
+                "rss_bytes": 3645833216,
+                "thread_count": 211,
+                "fd_count": 156,
+                "process_hbm_bytes": 24150802432
+              }
+            }
+          ]
+        },
+        "three": {
+          "ranks": [
+            {
+              "rank": 0,
+              "state": "healthy"
+            },
+            {
+              "rank": 1,
+              "state": "dead"
+            },
+            {
+              "rank": 2,
+              "state": "healthy"
+            },
+            {
+              "rank": 3,
+              "state": "healthy"
+            }
+          ],
+          "membership_epoch": 5,
+          "serving_membership_epoch": 5,
+          "recovery": {
+            "epoch": null,
+            "phase": null,
+            "operation_in_progress": false,
+            "admission_open": true
+          },
+          "success": true,
+          "schedulers": [
+            {
+              "rank": 0,
+              "generation": 5,
+              "candidate_epoch": null,
+              "candidate_state": "none",
+              "cleanup_error": null,
+              "candidate_groups": 0,
+              "retired_objects": 0,
+              "retired_gloo_groups": 0,
+              "retired_hccl_groups": 0,
+              "retired_buffers": 0,
+              "resource_cleanup": {
+                "destroyed_gloo_groups": 8,
+                "destroyed_hccl_groups": 8,
+                "released_buffers": 2,
+                "last_epoch": 5,
+                "last_error": null,
+                "retained_gloo_groups": 0,
+                "retained_hccl_groups": 0,
+                "retained_buffers": 0,
+                "pending_objects": 0,
+                "hccl_destroy_enabled": true
+              },
+              "resource_cleanup_error": null,
+              "memory_allocated_bytes": 24605256704,
+              "memory_reserved_bytes": 25641877504,
+              "running": 0,
+              "waiting": 0,
+              "paused": false,
+              "pause_pending": false,
+              "recovery_epoch": 4,
+              "recovery_validated": true,
+              "resumed_epoch": 4,
+              "process": {
+                "rank": 0,
+                "pid": 2774148,
+                "start_ticks": "13347829",
+                "rss_bytes": 3649720320,
+                "thread_count": 215,
+                "fd_count": 171,
+                "process_hbm_bytes": 17751343104
+              }
+            },
+            {
+              "rank": 3,
+              "generation": 5,
+              "candidate_epoch": null,
+              "candidate_state": "none",
+              "cleanup_error": null,
+              "candidate_groups": 0,
+              "retired_objects": 0,
+              "retired_gloo_groups": 0,
+              "retired_hccl_groups": 0,
+              "retired_buffers": 0,
+              "resource_cleanup": {
+                "destroyed_gloo_groups": 8,
+                "destroyed_hccl_groups": 8,
+                "released_buffers": 2,
+                "last_epoch": 5,
+                "last_error": null,
+                "retained_gloo_groups": 0,
+                "retained_hccl_groups": 0,
+                "retained_buffers": 0,
+                "pending_objects": 0,
+                "hccl_destroy_enabled": true
+              },
+              "resource_cleanup_error": null,
+              "memory_allocated_bytes": 24604840960,
+              "memory_reserved_bytes": 25639780352,
+              "running": 0,
+              "waiting": 0,
+              "paused": false,
+              "pause_pending": false,
+              "recovery_epoch": 4,
+              "recovery_validated": true,
+              "resumed_epoch": 4,
+              "process": {
+                "rank": 3,
+                "pid": 2774186,
+                "start_ticks": "13347837",
+                "rss_bytes": 3355484160,
+                "thread_count": 214,
+                "fd_count": 159,
+                "process_hbm_bytes": 24150802432
+              }
+            },
+            {
+              "rank": 2,
+              "generation": 5,
+              "candidate_epoch": null,
+              "candidate_state": "none",
+              "cleanup_error": null,
+              "candidate_groups": 0,
+              "retired_objects": 0,
+              "retired_gloo_groups": 0,
+              "retired_hccl_groups": 0,
+              "retired_buffers": 0,
+              "resource_cleanup": {
+                "destroyed_gloo_groups": 8,
+                "destroyed_hccl_groups": 8,
+                "released_buffers": 2,
+                "last_epoch": 5,
+                "last_error": null,
+                "retained_gloo_groups": 0,
+                "retained_hccl_groups": 0,
+                "retained_buffers": 0,
+                "pending_objects": 0,
+                "hccl_destroy_enabled": true
+              },
+              "resource_cleanup_error": null,
+              "memory_allocated_bytes": 24604840960,
+              "memory_reserved_bytes": 25639780352,
+              "running": 0,
+              "waiting": 0,
+              "paused": false,
+              "pause_pending": false,
+              "recovery_epoch": 4,
+              "recovery_validated": true,
+              "resumed_epoch": 4,
+              "process": {
+                "rank": 2,
+                "pid": 2774185,
+                "start_ticks": "13347837",
+                "rss_bytes": 3645870080,
+                "thread_count": 214,
+                "fd_count": 159,
+                "process_hbm_bytes": 24150802432
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "resource_growth": [
+    {
+      "rank": 0,
+      "pid_stable": true,
+      "allocated_growth_bytes": 0,
+      "reserved_growth_bytes": 0,
+      "retired_objects_growth": 0,
+      "retired_hccl_groups_growth": 0,
+      "rss_growth_bytes": 18137088,
+      "thread_growth": 0,
+      "fd_growth": 0,
+      "process_hbm_growth_bytes": -12701401088
+    },
+    {
+      "rank": 1,
+      "pid_stable": false,
+      "allocated_growth_bytes": null,
+      "reserved_growth_bytes": null,
+      "retired_objects_growth": null,
+      "retired_hccl_groups_growth": null,
+      "rss_growth_bytes": null,
+      "thread_growth": null,
+      "fd_growth": null,
+      "process_hbm_growth_bytes": null
+    },
+    {
+      "rank": 2,
+      "pid_stable": true,
+      "allocated_growth_bytes": 0,
+      "reserved_growth_bytes": 0,
+      "retired_objects_growth": 0,
+      "retired_hccl_groups_growth": 0,
+      "rss_growth_bytes": -9306112,
+      "thread_growth": 0,
+      "fd_growth": 0,
+      "process_hbm_growth_bytes": -12702449664
+    },
+    {
+      "rank": 3,
+      "pid_stable": true,
+      "allocated_growth_bytes": 0,
+      "reserved_growth_bytes": 0,
+      "retired_objects_growth": 0,
+      "retired_hccl_groups_growth": 0,
+      "rss_growth_bytes": -9486336,
+      "thread_growth": 0,
+      "fd_growth": 0,
+      "process_hbm_growth_bytes": -12702449664
+    }
+  ],
+  "note": "记录同身份进程首轮到末轮增量；PID变化或不可读值为null。Gloo和Buffer必须已回收，HCCL默认保留并单独计数；未设置物理内存增长门槛，不把通过写成无资源增长。"
+}

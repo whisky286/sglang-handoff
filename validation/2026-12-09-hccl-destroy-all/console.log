@@ -1,0 +1,127 @@
+HCCL_DESTROY_DIR=artifacts/npu_ft/hccl-destroy-all-20261209-185015-2672669
+2026-12-09T18:50:15+08:00
+Running parallel-reliability-1-normal -> /home/hww/projects/sglang/artifacts/npu_ft/hccl-destroy-all-20261209-185015-2672669/run/parallel-reliability-1-normal
+test/manual/ep/run_npu_ft_bench.sh: line 196: 2673907 Killed                  env DEEP_USE_MODE=ops SGLANG_USE_MESSAGE_QUEUE_BROADCASTER=0 SGLANG_ONE_VISIBLE_DEVICE_PER_PROCESS=0 "PYTHONPATH=$SERVING_SOURCE/python${PYTHONPATH:+:$PYTHONPATH}" "${launch[@]}" > "$SERVER_DIR/server.log" 2>&1
+Running reliability-1-repeat -> /home/hww/projects/sglang/artifacts/npu_ft/hccl-destroy-all-20261209-185015-2672669/run/reliability-1-repeat
+Running reliability-1-joiner-exit -> /home/hww/projects/sglang/artifacts/npu_ft/hccl-destroy-all-20261209-185015-2672669/run/reliability-1-joiner-exit
+Running reliability-1-timeout -> /home/hww/projects/sglang/artifacts/npu_ft/hccl-destroy-all-20261209-185015-2672669/run/reliability-1-timeout
+test/manual/ep/run_npu_ft_bench.sh: line 196: 2910527 Killed                  env DEEP_USE_MODE=ops SGLANG_USE_MESSAGE_QUEUE_BROADCASTER=0 SGLANG_ONE_VISIBLE_DEVICE_PER_PROCESS=0 "PYTHONPATH=$SERVING_SOURCE/python${PYTHONPATH:+:$PYTHONPATH}" "${launch[@]}" > "$SERVER_DIR/server.log" 2>&1
+Running reliability-1-cancel -> /home/hww/projects/sglang/artifacts/npu_ft/hccl-destroy-all-20261209-185015-2672669/run/reliability-1-cancel
+Running reliability-1-survivor-fault -> /home/hww/projects/sglang/artifacts/npu_ft/hccl-destroy-all-20261209-185015-2672669/run/reliability-1-survivor-fault
+Running parallel-reliability-2-normal -> /home/hww/projects/sglang/artifacts/npu_ft/hccl-destroy-all-20261209-185015-2672669/run/parallel-reliability-2-normal
+Running reliability-2-repeat -> /home/hww/projects/sglang/artifacts/npu_ft/hccl-destroy-all-20261209-185015-2672669/run/reliability-2-repeat
+Terminated
+Running reliability-2-joiner-exit -> /home/hww/projects/sglang/artifacts/npu_ft/hccl-destroy-all-20261209-185015-2672669/run/reliability-2-joiner-exit
+Running reliability-2-timeout -> /home/hww/projects/sglang/artifacts/npu_ft/hccl-destroy-all-20261209-185015-2672669/run/reliability-2-timeout
+Running reliability-2-cancel -> /home/hww/projects/sglang/artifacts/npu_ft/hccl-destroy-all-20261209-185015-2672669/run/reliability-2-cancel
+Running reliability-2-survivor-fault -> /home/hww/projects/sglang/artifacts/npu_ft/hccl-destroy-all-20261209-185015-2672669/run/reliability-2-survivor-fault
+Reliability: 12/12 PASS
+Completed. Raw streams, events, PID identities and summaries: /home/hww/projects/sglang/artifacts/npu_ft/hccl-destroy-all-20261209-185015-2672669/run
+{
+  "run": "artifacts/npu_ft/hccl-destroy-all-20261209-185015-2672669/run/reliability-1-repeat/summary.json",
+  "resource_growth": [
+    {
+      "rank": 0,
+      "pid_stable": true,
+      "allocated_growth_bytes": 0,
+      "reserved_growth_bytes": 0,
+      "retired_objects_growth": 0,
+      "retired_hccl_groups_growth": 0,
+      "rss_growth_bytes": 18137088,
+      "thread_growth": 0,
+      "fd_growth": 0,
+      "process_hbm_growth_bytes": -12701401088
+    },
+    {
+      "rank": 1,
+      "pid_stable": false,
+      "allocated_growth_bytes": null,
+      "reserved_growth_bytes": null,
+      "retired_objects_growth": null,
+      "retired_hccl_groups_growth": null,
+      "rss_growth_bytes": null,
+      "thread_growth": null,
+      "fd_growth": null,
+      "process_hbm_growth_bytes": null
+    },
+    {
+      "rank": 2,
+      "pid_stable": true,
+      "allocated_growth_bytes": 0,
+      "reserved_growth_bytes": 0,
+      "retired_objects_growth": 0,
+      "retired_hccl_groups_growth": 0,
+      "rss_growth_bytes": -9306112,
+      "thread_growth": 0,
+      "fd_growth": 0,
+      "process_hbm_growth_bytes": -12702449664
+    },
+    {
+      "rank": 3,
+      "pid_stable": true,
+      "allocated_growth_bytes": 0,
+      "reserved_growth_bytes": 0,
+      "retired_objects_growth": 0,
+      "retired_hccl_groups_growth": 0,
+      "rss_growth_bytes": -9486336,
+      "thread_growth": 0,
+      "fd_growth": 0,
+      "process_hbm_growth_bytes": -12702449664
+    }
+  ]
+}
+{
+  "run": "artifacts/npu_ft/hccl-destroy-all-20261209-185015-2672669/run/reliability-2-repeat/summary.json",
+  "resource_growth": [
+    {
+      "rank": 0,
+      "pid_stable": true,
+      "allocated_growth_bytes": 0,
+      "reserved_growth_bytes": 0,
+      "retired_objects_growth": 0,
+      "retired_hccl_groups_growth": 0,
+      "rss_growth_bytes": 17879040,
+      "thread_growth": 0,
+      "fd_growth": 0,
+      "process_hbm_growth_bytes": -12702449664
+    },
+    {
+      "rank": 1,
+      "pid_stable": false,
+      "allocated_growth_bytes": null,
+      "reserved_growth_bytes": null,
+      "retired_objects_growth": null,
+      "retired_hccl_groups_growth": null,
+      "rss_growth_bytes": null,
+      "thread_growth": null,
+      "fd_growth": null,
+      "process_hbm_growth_bytes": null
+    },
+    {
+      "rank": 2,
+      "pid_stable": true,
+      "allocated_growth_bytes": 0,
+      "reserved_growth_bytes": 0,
+      "retired_objects_growth": 0,
+      "retired_hccl_groups_growth": 0,
+      "rss_growth_bytes": 10006528,
+      "thread_growth": 0,
+      "fd_growth": 0,
+      "process_hbm_growth_bytes": -12702449664
+    },
+    {
+      "rank": 3,
+      "pid_stable": true,
+      "allocated_growth_bytes": 0,
+      "reserved_growth_bytes": 0,
+      "retired_objects_growth": 0,
+      "retired_hccl_groups_growth": 0,
+      "rss_growth_bytes": 9801728,
+      "thread_growth": 0,
+      "fd_growth": 0,
+      "process_hbm_growth_bytes": -12702449664
+    }
+  ]
+}
+true
+2026-12-09T19:35:26+08:00
