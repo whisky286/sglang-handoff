@@ -66,4 +66,13 @@ SGLang NPU 故障容错（FT）验证交接仓库。
   - 显存: 保留组存活 rank2/3 逐轮 27.3→34.6→41.1→最终 47.6 GB；销毁组 27.3→30.4→24.2→最终 17.7 GB
   - 退休 HCCL: 保留 retained=4/8/12；销毁 destroyed=4/8/12、retained=0、无清理错误
   - 限制: 每组单轮观测；销毁组低于初始基线的精确记账未解释；销毁仍为试验性，默认保留
-  - 证据: validation/2026-12-09-hccl-retain-destroy-compare/{REPORT.md,summary-hccl-*.json,logs/hccl_compare.tgz}
+  - 证据: validation/2026-12-09-hccl-retain-destroy-compare/{REPORT.md,summary-hccl-*.json,logs/hccl_compare.tgz.*.part（cat 还原）}
+
+- [2026-12-09 销毁路径完整故障回归（六场景 × 2 轮）](validation/2026-12-09-hccl-destroy-all/REPORT.md)
+  - 代码: parallel-capacity-recovery @ 6f46754d3（docs-only，业务代码同 2c9c328d0）
+  - 结果: SGLANG_NPU_FT_DESTROY_RETIRED_HCCL=1，reliability --case all --repeat-cycles 3 --rounds 2 → 12/12 PASS
+  - 场景: normal/repeat/joiner-exit/timeout/cancel/survivor-fault 各两轮；survivor-fault 终态 rank0/3 healthy、rank1/2 dead
+  - 资源: 所有快照 retired_hccl=0、无清理错误；12 份 server.log 无 HcclCommDestroy/清理失败
+  - 显存: repeat 两轮整卡 HBM 首末仅 +137–138MiB（进程列约 17.7GB 与整卡约 33.4GiB 口径不同，不能互换）
+  - 限制: 单次观测；销毁仍为试验性，默认未改
+  - 证据: validation/2026-12-09-hccl-destroy-all/{REPORT.md,root-summary.json,logs/hccl_destroy_all.tgz.*.part（cat 还原）}
