@@ -1,0 +1,8 @@
+Running recovery-1-restart -> /home/hww/projects/sglang-policy-default/artifacts/npu_ft/handoff-20261215-193543-2401555/shrink-vs-restart/run/recovery-1-restart
+/home/hww/projects/sglang-policy-default/test/manual/ep/run_npu_ft_bench.sh: line 200: 2804154 Killed                  env DEEP_USE_MODE=${DEEP_USE_MODE:-ops} SGLANG_USE_MESSAGE_QUEUE_BROADCASTER=0 SGLANG_ONE_VISIBLE_DEVICE_PER_PROCESS=0 "PYTHONPATH=$SERVING_SOURCE/python${PYTHONPATH:+:$PYTHONPATH}" "${launch[@]}" > "$SERVER_DIR/server.log" 2>&1
+/home/hww/projects/sglang-policy-default/test/manual/ep/run_npu_ft_bench.sh: line 200: 2830589 Killed                  env DEEP_USE_MODE=${DEEP_USE_MODE:-ops} SGLANG_USE_MESSAGE_QUEUE_BROADCASTER=0 SGLANG_ONE_VISIBLE_DEVICE_PER_PROCESS=0 "PYTHONPATH=$SERVING_SOURCE/python${PYTHONPATH:+:$PYTHONPATH}" "${launch[@]}" > "$SERVER_DIR/server.log" 2>&1
+Running recovery-1-shrink -> /home/hww/projects/sglang-policy-default/artifacts/npu_ft/handoff-20261215-193543-2401555/shrink-vs-restart/run/recovery-1-shrink
+STOP: scale-down response unknown; operation will NOT be resent
+/home/hww/projects/sglang-policy-default/test/manual/ep/run_npu_ft_bench.sh: line 166: 2896742 Killed                  env DEEP_USE_MODE=${DEEP_USE_MODE:-ops} SGLANG_USE_MESSAGE_QUEUE_BROADCASTER=0 SGLANG_ONE_VISIBLE_DEVICE_PER_PROCESS=0 "PYTHONPATH=$SERVING_SOURCE/python${PYTHONPATH:+:$PYTHONPATH}" "${launch[@]}" > "$SERVER_DIR/server.log" 2>&1
+FAILED: artifacts retained at /home/hww/projects/sglang-policy-default/artifacts/npu_ft/handoff-20261215-193543-2401555/shrink-vs-restart/run
+Server retained: PID=2896742 log=/home/hww/projects/sglang-policy-default/artifacts/npu_ft/handoff-20261215-193543-2401555/shrink-vs-restart/run/recovery-1-shrink/server/server.log

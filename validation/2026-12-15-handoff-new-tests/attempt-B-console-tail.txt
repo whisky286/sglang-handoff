@@ -1,0 +1,40 @@
+curl: (7) Failed to connect to 127.0.0.1 port 31000 after 0 ms: Connection refused
+curl: (7) Failed to connect to 127.0.0.1 port 31000 after 0 ms: Connection refused
+curl: (7) Failed to connect to 127.0.0.1 port 31000 after 0 ms: Connection refused
+curl: (7) Failed to connect to 127.0.0.1 port 31000 after 0 ms: Connection refused
+curl: (7) Failed to connect to 127.0.0.1 port 31000 after 0 ms: Connection refused
+curl: (7) Failed to connect to 127.0.0.1 port 31000 after 0 ms: Connection refused
+curl: (7) Failed to connect to 127.0.0.1 port 31000 after 0 ms: Connection refused
+curl: (7) Failed to connect to 127.0.0.1 port 31000 after 0 ms: Connection refused
+curl: (7) Failed to connect to 127.0.0.1 port 31000 after 0 ms: Connection refused
+curl: (7) Failed to connect to 127.0.0.1 port 31000 after 0 ms: Connection refused
+curl: (7) Failed to connect to 127.0.0.1 port 31000 after 0 ms: Connection refused
+curl: (7) Failed to connect to 127.0.0.1 port 31000 after 0 ms: Connection refused
+curl: (7) Failed to connect to 127.0.0.1 port 31000 after 0 ms: Connection refused
+curl: (7) Failed to connect to 127.0.0.1 port 31000 after 0 ms: Connection refused
+curl: (7) Failed to connect to 127.0.0.1 port 31000 after 0 ms: Connection refused
+curl: (7) Failed to connect to 127.0.0.1 port 31000 after 0 ms: Connection refused
+curl: (7) Failed to connect to 127.0.0.1 port 31000 after 0 ms: Connection refused
+curl: (7) Failed to connect to 127.0.0.1 port 31000 after 0 ms: Connection refused
+curl: (7) Failed to connect to 127.0.0.1 port 31000 after 0 ms: Connection refused
+curl: (7) Failed to connect to 127.0.0.1 port 31000 after 0 ms: Connection refused
+curl: (7) Failed to connect to 127.0.0.1 port 31000 after 0 ms: Connection refused
+curl: (7) Failed to connect to 127.0.0.1 port 31000 after 0 ms: Connection refused
+curl: (7) Failed to connect to 127.0.0.1 port 31000 after 0 ms: Connection refused
+curl: (7) Failed to connect to 127.0.0.1 port 31000 after 0 ms: Connection refused
+curl: (7) Failed to connect to 127.0.0.1 port 31000 after 0 ms: Connection refused
+curl: (7) Failed to connect to 127.0.0.1 port 31000 after 0 ms: Connection refused
+curl: (7) Failed to connect to 127.0.0.1 port 31000 after 0 ms: Connection refused
+curl: (7) Failed to connect to 127.0.0.1 port 31000 after 0 ms: Connection refused
+curl: (7) Failed to connect to 127.0.0.1 port 31000 after 0 ms: Connection refused
+curl: (7) Failed to connect to 127.0.0.1 port 31000 after 0 ms: Connection refused
+curl: (7) Failed to connect to 127.0.0.1 port 31000 after 0 ms: Connection refused
+curl: (7) Failed to connect to 127.0.0.1 port 31000 after 0 ms: Connection refused
+curl: (7) Failed to connect to 127.0.0.1 port 31000 after 0 ms: Connection refused
+curl: (7) Failed to connect to 127.0.0.1 port 31000 after 0 ms: Connection refused
+curl: (7) Failed to connect to 127.0.0.1 port 31000 after 0 ms: Connection refused
+curl: (28) Operation timed out after 5001 milliseconds with 0 bytes received
+/home/hww/projects/sglang/test/manual/ep/run_npu_ft_bench.sh: line 221: 1669567 Killed                  env DEEP_USE_MODE=ops SGLANG_USE_MESSAGE_QUEUE_BROADCASTER=0 SGLANG_ONE_VISIBLE_DEVICE_PER_PROCESS=0 "PYTHONPATH=$SERVING_SOURCE/python${PYTHONPATH:+:$PYTHONPATH}" "${launch[@]}" > "$SERVER_DIR/server.log" 2>&1
+STOP: server exited; see /home/hww/projects/sglang/artifacts/npu_ft/handoff-20261215-191104-1669161/healthy-overhead/run/overhead-1-off/server/server.log
+FAILED: artifacts retained at /home/hww/projects/sglang/artifacts/npu_ft/handoff-20261215-191104-1669161/healthy-overhead/run
+Server retained: PID=1669567 log=/home/hww/projects/sglang/artifacts/npu_ft/handoff-20261215-191104-1669161/healthy-overhead/run/overhead-1-off/server/server.log

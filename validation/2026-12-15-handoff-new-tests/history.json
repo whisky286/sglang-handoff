@@ -1,0 +1,260 @@
+{
+  "status": "历史NPU实测，本轮不重跑",
+  "tested_commit": "6f46754d310498b69268f4b087bb147a5041773c",
+  "business_commit": "2c9c328d0ea297a99c4835da88b297373c652e18",
+  "handoff_commit": "6cd31043ab215409951928f5c2d639e63af8996f",
+  "report_url": "https://github.com/whisky286/sglang-handoff/blob/6cd31043ab215409951928f5c2d639e63af8996f/validation/2026-12-09-hccl-destroy-all/REPORT.md",
+  "run_date": "2026-12-09",
+  "review_date": "2026-12-10",
+  "hccl_destroy_enabled": true,
+  "root_passed": 12,
+  "root_expected": 12,
+  "verified_files": 50,
+  "archive_files": 5186,
+  "checked_scheduler_snapshots": 94,
+  "normal": [
+    {
+      "case": "parallel-reliability-1-normal",
+      "timings": {
+        "prepare_sec": 30.79253407998476,
+        "switch_sec": 4.595105840009637,
+        "total_sec": 35.3876399199944,
+        "pause_coord_sec": 0.1384268900146708,
+        "commit_sec": 4.454411860002438,
+        "resume_sec": 0.0022670899925287813
+      },
+      "new_requests": 27,
+      "prepare_tokens": 523,
+      "max_output_gap_sec": 4.600000000005821
+    },
+    {
+      "case": "parallel-reliability-2-normal",
+      "timings": {
+        "prepare_sec": 30.68856291999691,
+        "switch_sec": 5.013415669993265,
+        "total_sec": 35.701978589990176,
+        "pause_coord_sec": 0.13480634000734426,
+        "commit_sec": 4.87612065000576,
+        "resume_sec": 0.0024886799801606685
+      },
+      "new_requests": 27,
+      "prepare_tokens": 527,
+      "max_output_gap_sec": 5.010000000009313
+    }
+  ],
+  "repeat": [
+    {
+      "case": "reliability-1-repeat",
+      "cycles": [
+        {
+          "cycle": 1,
+          "hbm_mib": {
+            "0": 34202,
+            "1": 33207,
+            "2": 34123,
+            "3": 33849
+          },
+          "timings": {
+            "prepare_sec": 29.633614600024885,
+            "switch_sec": 4.924492239981191,
+            "total_sec": 34.558106840006076,
+            "pause_coord_sec": 0.1375049299967941,
+            "commit_sec": 4.784987859980902,
+            "resume_sec": 0.00199945000349544
+          },
+          "max_output_gap_sec": 4.919999999983702
+        },
+        {
+          "cycle": 2,
+          "hbm_mib": {
+            "0": 34335,
+            "1": 33207,
+            "2": 34255,
+            "3": 33983
+          },
+          "timings": {
+            "prepare_sec": 30.030784800008405,
+            "switch_sec": 4.921320930006914,
+            "total_sec": 34.95210573001532,
+            "pause_coord_sec": 0.13376045000040904,
+            "commit_sec": 4.785497809993103,
+            "resume_sec": 0.0020626700134016573
+          },
+          "max_output_gap_sec": 4.929999999993015
+        },
+        {
+          "cycle": 3,
+          "hbm_mib": {
+            "0": 34340,
+            "1": 33207,
+            "2": 34260,
+            "3": 33987
+          },
+          "timings": {
+            "prepare_sec": 30.73618592999992,
+            "switch_sec": 4.727805259986781,
+            "total_sec": 35.4639911899867,
+            "pause_coord_sec": 0.12485464999917895,
+            "commit_sec": 4.599184959981358,
+            "resume_sec": 0.003765650006243959
+          },
+          "max_output_gap_sec": 4.739999999990687
+        }
+      ],
+      "hbm_growth_mib": {
+        "0": 138,
+        "2": 137,
+        "3": 138
+      },
+      "survivor_identities_stable": true
+    },
+    {
+      "case": "reliability-2-repeat",
+      "cycles": [
+        {
+          "cycle": 1,
+          "hbm_mib": {
+            "0": 34202,
+            "1": 33207,
+            "2": 34122,
+            "3": 33850
+          },
+          "timings": {
+            "prepare_sec": 30.287252909998642,
+            "switch_sec": 5.068767000018852,
+            "total_sec": 35.356019910017494,
+            "pause_coord_sec": 0.1297921799996402,
+            "commit_sec": 4.936201289994642,
+            "resume_sec": 0.0027735300245694816
+          },
+          "max_output_gap_sec": 5.070000000006985
+        },
+        {
+          "cycle": 2,
+          "hbm_mib": {
+            "0": 34336,
+            "1": 33207,
+            "2": 34256,
+            "3": 33983
+          },
+          "timings": {
+            "prepare_sec": 31.57116133000818,
+            "switch_sec": 5.1709680299973115,
+            "total_sec": 36.74212936000549,
+            "pause_coord_sec": 0.13015014998381957,
+            "commit_sec": 5.038299790001474,
+            "resume_sec": 0.0025180900120176375
+          },
+          "max_output_gap_sec": 5.170000000012806
+        },
+        {
+          "cycle": 3,
+          "hbm_mib": {
+            "0": 34340,
+            "1": 33207,
+            "2": 34261,
+            "3": 33987
+          },
+          "timings": {
+            "prepare_sec": 29.755614980007522,
+            "switch_sec": 4.7398896100057755,
+            "total_sec": 34.4955045900133,
+            "pause_coord_sec": 0.13311943001463078,
+            "commit_sec": 4.604540189990075,
+            "resume_sec": 0.002229990001069382
+          },
+          "max_output_gap_sec": 4.739999999990687
+        }
+      ],
+      "hbm_growth_mib": {
+        "0": 138,
+        "2": 139,
+        "3": 137
+      },
+      "survivor_identities_stable": true
+    }
+  ],
+  "failure": [
+    {
+      "case": "reliability-1-cancel",
+      "prepare_http": 409,
+      "final_state": {
+        "0": "healthy",
+        "1": "healthy",
+        "2": "healthy",
+        "3": "healthy"
+      }
+    },
+    {
+      "case": "reliability-1-joiner-exit",
+      "prepare_http": 503,
+      "final_state": {
+        "0": "healthy",
+        "1": "healthy",
+        "2": "healthy",
+        "3": "healthy"
+      }
+    },
+    {
+      "case": "reliability-1-survivor-fault",
+      "prepare_http": 503,
+      "final_state": {
+        "0": "healthy",
+        "1": "dead",
+        "2": "dead",
+        "3": "healthy"
+      }
+    },
+    {
+      "case": "reliability-1-timeout",
+      "prepare_http": 408,
+      "final_state": {
+        "0": "healthy",
+        "1": "healthy",
+        "2": "healthy",
+        "3": "healthy"
+      }
+    },
+    {
+      "case": "reliability-2-cancel",
+      "prepare_http": 409,
+      "final_state": {
+        "0": "healthy",
+        "1": "healthy",
+        "2": "healthy",
+        "3": "healthy"
+      }
+    },
+    {
+      "case": "reliability-2-joiner-exit",
+      "prepare_http": 503,
+      "final_state": {
+        "0": "healthy",
+        "1": "healthy",
+        "2": "healthy",
+        "3": "healthy"
+      }
+    },
+    {
+      "case": "reliability-2-survivor-fault",
+      "prepare_http": 503,
+      "final_state": {
+        "0": "healthy",
+        "1": "dead",
+        "2": "dead",
+        "3": "healthy"
+      }
+    },
+    {
+      "case": "reliability-2-timeout",
+      "prepare_http": 408,
+      "final_state": {
+        "0": "healthy",
+        "1": "healthy",
+        "2": "healthy",
+        "3": "healthy"
+      }
+    }
+  ],
+  "scope": "本机只复核回传；未执行NPU或模型，KV数值、首次HBM跳升构成和长期稳定性未验证。"
+}
