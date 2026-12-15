@@ -1,5 +1,13 @@
 # 2026-12-15 交接缺项验收（8a6be906f4）
 
+## 本目录内容
+
+- `REPORT.md`：完整执行记录（七个问题的逐项结论、失败现场、合规说明）。
+- `actual-command.txt` / `driver-commit.txt` / `driver-patch.txt`：实际命令与测试驱动改动。
+- `report.json`、`jobs.jsonl`、`plan.json`、`history.json`、`measurements.jsonl`：运行台账。
+- `summaries/`、`summary-*.json`、`breakdown-*.json`、`events-*.jsonl`、`failure-*.json`：各轮指标与缩容失败现场。
+- `logs/`：完整运行时压缩包分卷与 `README.txt`（重组方法及 SHA256）。
+
 ## 范围与结论摘要
 
 - 基线版本：`8a6be906f46a623d69d2273679612efdfe3596b3`（`parallel-capacity-recovery`，2026-12-15 10:32:45 +0800）。
