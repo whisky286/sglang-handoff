@@ -1,0 +1,8 @@
+{"event":"server_started","at":241344.06,"details":{"pid":2896742,"start_ticks":"24134405"}}
+{"event":"server_ready","at":241400.48,"details":{}}
+{"event":"fault_injected","at":241406.75,"details":{"pid":2902296,"start_ticks":"24136609","rank":1,"signal_at":241406.73,"observed_output_tokens":6}}
+{"event":"incident_observed","at":241407.59,"details":{"ranks":[{"rank":0,"state":"healthy"},{"rank":1,"state":"dead"},{"rank":2,"state":"healthy"},{"rank":3,"state":"healthy"}],"membership_epoch":0,"serving_membership_epoch":0,"recovery":{"epoch":null,"phase":null,"operation_in_progress":false,"admission_open":false}}}
+{"event":"status_incident","at":241408.62,"details":{"ranks":[{"rank":0,"state":"unhealthy"},{"rank":1,"state":"dead"},{"rank":2,"state":"unhealthy"},{"rank":3,"state":"unhealthy"}],"membership_epoch":0,"serving_membership_epoch":0,"recovery":{"epoch":null,"phase":null,"operation_in_progress":false,"admission_open":false}}}
+{"event":"status_incident","at":241408.67,"details":{"ranks":[{"rank":0,"state":"unhealthy"},{"rank":1,"state":"dead"},{"rank":2,"state":"unhealthy"},{"rank":3,"state":"unhealthy"}],"membership_epoch":0,"serving_membership_epoch":0,"recovery":{"epoch":null,"phase":null,"operation_in_progress":false,"admission_open":false}}}
+{"event":"scale-down_started","at":241408.68,"details":{}}
+{"event":"scale-down_returned","at":241419.52,"details":{"http":"000","curl_exit":52}}

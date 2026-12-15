@@ -1,0 +1,34 @@
+{
+  "arm": "on",
+  "fault_injected": false,
+  "load": {
+    "start": 240628.43,
+    "end": 240808,
+    "duration": 179.57000000000698,
+    "sent": 36,
+    "normal": 36,
+    "success_rate": 1,
+    "failures": 0,
+    "outcomes": {
+      "normal": 36
+    },
+    "output_tokens_per_second": 48.1205101074771,
+    "p95_ttft": 0.23999999999068677,
+    "p95_tpot": 0.11776470588234837,
+    "latency_seconds": {
+      "p50_ttft": 0.17999999999301508,
+      "p99_ttft": 2.7299999999813735,
+      "p50_tpot": 0.10674509803922025,
+      "p99_tpot": 0.11847058823537629,
+      "p50_e2e": 27.429999999993015,
+      "p95_e2e": 30.25,
+      "p99_e2e": 30.35999999998603,
+      "sample_count": 36,
+      "p99_has_1000_samples": false
+    },
+    "max_send_lag": 0.0500000000174623,
+    "enough_samples": true,
+    "qualified": true,
+    "client_timing_valid": true
+  }
+}

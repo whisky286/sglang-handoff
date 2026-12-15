@@ -1,0 +1,3 @@
+1a82158fc test(npu): allow DEEP_USE_MODE override for EP=4 handoff runs
+ test/manual/ep/run_npu_ft_bench.sh | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)

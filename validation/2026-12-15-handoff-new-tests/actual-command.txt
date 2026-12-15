@@ -1,11 +1,8 @@
-# 本轮交接缺项验收实际命令（2026-12-15）
-cd /home/hww/projects/sglang-policy-default   # 8a6be906f + test-only 1a82158f
-export FT_SERIAL_SOURCE=/home/hww/projects/sglang-serial-capacity-baseline
-export PATH=/home/hww/miniconda3/envs/sglang-ft/bin:$PATH
-export MODEL_PATH=/mnt/share/weights/DeepSeek-V2-Lite-Chat
-export ASCEND_RT_VISIBLE_DEVICES=12,13,14,15
-export DEEP_USE_MODE=default
-export HCCL_SOCKET_IFNAME=lo GLOO_SOCKET_IFNAME=lo HCCL_BUFFSIZE=1000
-export FT_PORT=31000 FT_HANDOFF_BUDGET_SECONDS=12600
-bash test/manual/ep/run_npu_ft_handoff.sh run
-# 2026-12-15T19:35:43+08:00 开始；20:00:26 在 shrink-vs-restart 缩容臂失败后停止
+# actual command
+cd /home/hww/projects/sglang-policy-default
+MODEL_PATH=/mnt/share/weights/DeepSeek-V2-Lite-Chat ASCEND_RT_VISIBLE_DEVICES=12,13,14,15 DEEP_USE_MODE=default HCCL_SOCKET_IFNAME=lo GLOO_SOCKET_IFNAME=lo HCCL_BUFFSIZE=1000 FT_PORT=31000 FT_HANDOFF_BUDGET_SECONDS=12600 bash test/manual/ep/run_npu_ft_handoff.sh run
+# base requested: 8a6be906f4
+# driver head: 1a82158fc6b3a4dd9674b6bac65f9584534803c9
+# driver patch: 1a82158fc6b3a4dd9674b6bac65f9584534803c9 (test-only DEEP_USE_MODE override)
+# policy: DEEP_USE_MODE=default because ops path rejects EP=4 on current host (aclnnMoeDistributeDispatchV4 561002 epWorldSize should be 16 Aligned, got 4)
+# start: 2026-12-15T19:35:50+08:00

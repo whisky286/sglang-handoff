@@ -1,0 +1,37 @@
+{
+  "jobs": [
+    {
+      "id": "healthy-overhead",
+      "mode": "overhead",
+      "args": [
+        "--rounds",
+        "2",
+        "--window",
+        "180",
+        "--min-samples",
+        "30"
+      ],
+      "source": "/home/hww/projects/sglang-policy-default",
+      "load_rate": "0.2",
+      "trigger_tokens": 256,
+      "expected_cases": 4,
+      "status": "failed",
+      "exit_code": 1
+    }
+  ],
+  "pending": [
+    "shrink-vs-restart",
+    "capacity",
+    "serial-1",
+    "parallel-1",
+    "parallel-2",
+    "serial-2",
+    "load-low-early",
+    "load-low-late",
+    "load-high-early",
+    "load-high-late",
+    "eight-cycles",
+    "two-survivors",
+    "operator-profile"
+  ]
+}

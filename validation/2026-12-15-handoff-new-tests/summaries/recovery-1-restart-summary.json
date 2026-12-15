@@ -1,0 +1,37 @@
+{
+  "arm": "restart",
+  "fault_at": 241179.99,
+  "service_at": 241260.04,
+  "recovery_seconds": 80.05000000001746,
+  "within_observation_window": true,
+  "load": {
+    "start": 241179.99,
+    "end": 241299.990000,
+    "duration": 120,
+    "sent": 6,
+    "normal": 3,
+    "success_rate": 0.5,
+    "failures": 3,
+    "outcomes": {
+      "normal": 3,
+      "transport_error": 3
+    },
+    "output_tokens_per_second": 3.975,
+    "p95_ttft": 0.5699999999778811,
+    "p95_tpot": 0.10647058823538542,
+    "latency_seconds": {
+      "p50_ttft": 0.1800000000221189,
+      "p99_ttft": 0.5699999999778811,
+      "p50_tpot": 0.10239215686269032,
+      "p99_tpot": 0.10647058823538542,
+      "p50_e2e": 26.300000000017462,
+      "p95_e2e": 27.729999999981374,
+      "p99_e2e": 27.729999999981374,
+      "sample_count": 3,
+      "p99_has_1000_samples": false
+    },
+    "max_send_lag": 0.029999999998835847,
+    "enough_samples": false,
+    "client_timing_valid": true
+  }
+}

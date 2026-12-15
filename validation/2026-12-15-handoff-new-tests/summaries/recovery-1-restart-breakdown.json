@@ -1,0 +1,15 @@
+{
+  "fault_at": 241180.00,
+  "first_incident_at": 241180.71,
+  "incident_ready_at": 241182.01,
+  "command_started_at": null,
+  "command_returned_at": null,
+  "service_verified_at": 241260.08,
+  "detection_seconds": 0.7099999999918509,
+  "incident_ready_seconds": 2.0100000000093132,
+  "control_seconds": null,
+  "restart_stop_seconds": 15.820000000006985,
+  "restart_startup_seconds": 59.5,
+  "service_recovery_seconds": 80.0799999999872,
+  "note": "从信号到新16-token请求完成；包含检测、控制和生成，不能用控制HTTP耗时代替。"
+}
