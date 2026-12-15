@@ -1,0 +1,9 @@
+{"id":"serial-1","mode":"parallel","args":["--rounds","1"],"source":"/home/hww/projects/sglang-serial-capacity-baseline","load_rate":"0.05","trigger_tokens":256,"expected_cases":1,"status":"completed","exit_code":0}
+{"id":"parallel-1","mode":"parallel","args":["--rounds","1"],"source":"/home/hww/projects/sglang-policy-default","load_rate":"0.05","trigger_tokens":256,"expected_cases":1,"status":"completed","exit_code":0}
+{"id":"parallel-2","mode":"parallel","args":["--rounds","1"],"source":"/home/hww/projects/sglang-policy-default","load_rate":"0.05","trigger_tokens":256,"expected_cases":1,"status":"completed","exit_code":0}
+{"id":"serial-2","mode":"parallel","args":["--rounds","1"],"source":"/home/hww/projects/sglang-serial-capacity-baseline","load_rate":"0.05","trigger_tokens":256,"expected_cases":1,"status":"completed","exit_code":0}
+{"id":"load-low-early","mode":"parallel","args":["--rounds","1"],"source":"/home/hww/projects/sglang-policy-default","load_rate":"0.05","trigger_tokens":64,"expected_cases":1,"status":"completed","exit_code":0}
+{"id":"load-low-late","mode":"parallel","args":["--rounds","1"],"source":"/home/hww/projects/sglang-policy-default","load_rate":"0.05","trigger_tokens":512,"expected_cases":1,"status":"completed","exit_code":0}
+{"id":"load-high-early","mode":"parallel","args":["--rounds","1"],"source":"/home/hww/projects/sglang-policy-default","load_rate":"0.1","trigger_tokens":64,"expected_cases":1,"status":"completed","exit_code":0}
+{"id":"load-high-late","mode":"parallel","args":["--rounds","1"],"source":"/home/hww/projects/sglang-policy-default","load_rate":"0.1","trigger_tokens":512,"expected_cases":1,"status":"completed","exit_code":0}
+{"id":"operator-profile","mode":"profile","args":["--rounds","1"],"source":"/home/hww/projects/sglang-policy-default","load_rate":"0.05","trigger_tokens":256,"expected_cases":1,"status":"failed","exit_code":1}
