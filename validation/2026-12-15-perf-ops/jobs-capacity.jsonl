@@ -1,0 +1,1 @@
+{"id":"capacity","mode":"capacity","args":["--rounds","1","--rates","0.1,0.2,0.4","--step","120","--min-samples","30"],"source":"/home/hww/projects/sglang-policy-default","load_rate":"0.05","trigger_tokens":256,"expected_cases":1,"status":"failed","exit_code":1}

@@ -1,0 +1,141 @@
+{
+  "historical": {
+    "status": "已提取，不重复安排",
+    "handoff": "6cd31043ab215409951928f5c2d639e63af8996f",
+    "covered": [
+      "六类场景两轮12/12",
+      "3轮HCCL保留/销毁对照",
+      "存活PID",
+      "长请求跨切换"
+    ]
+  },
+  "serial_commit": "10334c884d75160b54c743b3eee304fed0ff993e",
+  "jobs": [
+    {
+      "id": "capacity",
+      "mode": "capacity",
+      "args": [
+        "--rounds",
+        "1",
+        "--rates",
+        "0.1,0.2,0.4",
+        "--step",
+        "120",
+        "--min-samples",
+        "30"
+      ],
+      "source": "/home/hww/projects/sglang-policy-default",
+      "load_rate": "0.05",
+      "trigger_tokens": 256,
+      "expected_cases": 1
+    },
+    {
+      "id": "serial-1",
+      "mode": "parallel",
+      "args": [
+        "--rounds",
+        "1"
+      ],
+      "source": "/home/hww/projects/sglang-serial-capacity-baseline",
+      "load_rate": "0.05",
+      "trigger_tokens": 256,
+      "expected_cases": 1
+    },
+    {
+      "id": "parallel-1",
+      "mode": "parallel",
+      "args": [
+        "--rounds",
+        "1"
+      ],
+      "source": "/home/hww/projects/sglang-policy-default",
+      "load_rate": "0.05",
+      "trigger_tokens": 256,
+      "expected_cases": 1
+    },
+    {
+      "id": "parallel-2",
+      "mode": "parallel",
+      "args": [
+        "--rounds",
+        "1"
+      ],
+      "source": "/home/hww/projects/sglang-policy-default",
+      "load_rate": "0.05",
+      "trigger_tokens": 256,
+      "expected_cases": 1
+    },
+    {
+      "id": "serial-2",
+      "mode": "parallel",
+      "args": [
+        "--rounds",
+        "1"
+      ],
+      "source": "/home/hww/projects/sglang-serial-capacity-baseline",
+      "load_rate": "0.05",
+      "trigger_tokens": 256,
+      "expected_cases": 1
+    },
+    {
+      "id": "load-low-early",
+      "mode": "parallel",
+      "args": [
+        "--rounds",
+        "1"
+      ],
+      "source": "/home/hww/projects/sglang-policy-default",
+      "load_rate": "0.05",
+      "trigger_tokens": 64,
+      "expected_cases": 1
+    },
+    {
+      "id": "load-low-late",
+      "mode": "parallel",
+      "args": [
+        "--rounds",
+        "1"
+      ],
+      "source": "/home/hww/projects/sglang-policy-default",
+      "load_rate": "0.05",
+      "trigger_tokens": 512,
+      "expected_cases": 1
+    },
+    {
+      "id": "load-high-early",
+      "mode": "parallel",
+      "args": [
+        "--rounds",
+        "1"
+      ],
+      "source": "/home/hww/projects/sglang-policy-default",
+      "load_rate": "0.1",
+      "trigger_tokens": 64,
+      "expected_cases": 1
+    },
+    {
+      "id": "load-high-late",
+      "mode": "parallel",
+      "args": [
+        "--rounds",
+        "1"
+      ],
+      "source": "/home/hww/projects/sglang-policy-default",
+      "load_rate": "0.1",
+      "trigger_tokens": 512,
+      "expected_cases": 1
+    },
+    {
+      "id": "operator-profile",
+      "mode": "profile",
+      "args": [
+        "--rounds",
+        "1"
+      ],
+      "source": "/home/hww/projects/sglang-policy-default",
+      "load_rate": "0.05",
+      "trigger_tokens": 256,
+      "expected_cases": 1
+    }
+  ]
+}

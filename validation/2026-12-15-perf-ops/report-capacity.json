@@ -1,0 +1,112 @@
+{
+  "execution_complete": false,
+  "jobs": [
+    {
+      "id": "capacity",
+      "mode": "capacity",
+      "args": [
+        "--rounds",
+        "1",
+        "--rates",
+        "0.1,0.2,0.4",
+        "--step",
+        "120",
+        "--min-samples",
+        "30"
+      ],
+      "source": "/home/hww/projects/sglang-policy-default",
+      "load_rate": "0.05",
+      "trigger_tokens": 256,
+      "expected_cases": 1,
+      "status": "failed",
+      "exit_code": 1
+    }
+  ],
+  "pending": [
+    "serial-1",
+    "parallel-1",
+    "parallel-2",
+    "serial-2",
+    "load-low-early",
+    "load-low-late",
+    "load-high-early",
+    "load-high-late",
+    "operator-profile"
+  ],
+  "serial_parallel": {
+    "serial": {
+      "runs": 0,
+      "control_seconds": {
+        "n": 0,
+        "median": null,
+        "min": null,
+        "max": null,
+        "p95": null
+      },
+      "stream_max_gap_seconds": {
+        "n": 0,
+        "median": null,
+        "min": null,
+        "max": null,
+        "p95": null
+      },
+      "main_load_token_per_second": {
+        "n": 0,
+        "median": null,
+        "min": null,
+        "max": null,
+        "p95": null
+      },
+      "main_load_p95_ttft": {
+        "n": 0,
+        "median": null,
+        "min": null,
+        "max": null,
+        "p95": null
+      },
+      "main_load_samples": []
+    },
+    "parallel": {
+      "runs": 0,
+      "control_seconds": {
+        "n": 0,
+        "median": null,
+        "min": null,
+        "max": null,
+        "p95": null
+      },
+      "stream_max_gap_seconds": {
+        "n": 0,
+        "median": null,
+        "min": null,
+        "max": null,
+        "p95": null
+      },
+      "main_load_token_per_second": {
+        "n": 0,
+        "median": null,
+        "min": null,
+        "max": null,
+        "p95": null
+      },
+      "main_load_p95_ttft": {
+        "n": 0,
+        "median": null,
+        "min": null,
+        "max": null,
+        "p95": null
+      },
+      "main_load_samples": []
+    },
+    "note": "ABBA顺序、相同驱动和负载；每臂2轮，只报中位数与范围，不声称可靠P95/P99。旧串行基线没有内部阶段计时，字段保留null。"
+  },
+  "healthy_overhead": [],
+  "expansion": [],
+  "shrink_and_restart": [],
+  "capacity": [],
+  "resources": [],
+  "device_hbm": [],
+  "topology": [],
+  "profiling": [],
+  "assessment": "待按交接说明审阅；执行完成不等于性能达标。未采集、低样本和失败结果不得记为通过。"
+}
