@@ -1,0 +1,32 @@
+{
+  "start": 250742.00,
+  "end": 250894,
+  "duration": 152,
+  "sent": 31,
+  "normal": 31,
+  "success_rate": 1,
+  "failures": 0,
+  "outcomes": {
+    "normal": 31
+  },
+  "output_tokens_per_second": 45.85526315789474,
+  "p95_ttft": 0.2900000000081491,
+  "p95_tpot": 0.14639215686269488,
+  "latency_seconds": {
+    "p50_ttft": 0.23000000001047738,
+    "p99_ttft": 1.4199999999837019,
+    "p50_tpot": 0.142274509803917,
+    "p99_tpot": 0.14701960784310072,
+    "p50_e2e": 36.570000000006985,
+    "p95_e2e": 37.610000000015134,
+    "p99_e2e": 37.76999999998952,
+    "sample_count": 31,
+    "p99_has_1000_samples": false
+  },
+  "max_send_lag": 0.04999999998835847,
+  "enough_samples": true,
+  "qualified": true,
+  "client_timing_valid": true,
+  "rate": 0.2,
+  "phase": "four-before"
+}
