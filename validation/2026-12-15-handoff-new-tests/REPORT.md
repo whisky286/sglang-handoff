@@ -136,3 +136,5 @@ bash test/manual/ep/run_npu_ft_handoff.sh run
 - 唯一的测试驱动改动在独立 worktree 的提交 `1a82158fc`，仅让 `DEEP_USE_MODE` 可由环境覆盖，用于规避当前主机 `ops` 路径的 EP=4 限制。
 - 历史结论只引用、未重跑旧验收；未完成项均标记为 `not_collected`/`failed`，没有填 0 或填成功。
 - 本轮未在 NPU 上访问外部大模型。
+
+> 补充：已在另一组互不重叠的 die（10–13）独立复测 shrink，同一阶段同以 copy_stream 流超时失败；见 [APPENDIX-retry-reproducibility.md](APPENDIX-retry-reproducibility.md)。
