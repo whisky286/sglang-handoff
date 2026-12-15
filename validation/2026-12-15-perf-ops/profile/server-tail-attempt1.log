@@ -1,0 +1,200 @@
+[2026-12-15 23:52:03 DP1 TP1 EP1] Ignore import error when loading sglang.srt.models.inkling: No module named 'helion'
+[2026-12-15 23:52:03 DP2 TP2 EP2] Ignore import error when loading sglang.srt.models.inkling: No module named 'helion'
+[2026-12-15 23:52:03 DP3 TP3 EP3] Ignore import error when loading sglang.srt.models.mindspore: No module named 'mindspore'
+[2026-12-15 23:52:03 DP1 TP1 EP1] Ignore import error when loading sglang.srt.models.mindspore: No module named 'mindspore'
+[2026-12-15 23:52:03 DP0 TP0 EP0] Ignore import error when loading sglang.srt.models.mindspore: No module named 'mindspore'
+[2026-12-15 23:52:03 DP2 TP2 EP2] Ignore import error when loading sglang.srt.models.mindspore: No module named 'mindspore'
+[2026-12-15 23:52:04 DP3 TP3 EP3] Resetting ExpertDistributionRecorder...
+[2026-12-15 23:52:04 DP3 TP3 EP3] [EPLBManager] system started, will rebalance per 1000 iterations.
+[2026-12-15 23:52:04 DP3 TP3 EP3] Load weight begin. avail mem=61.07 GB
+[2026-12-15 23:52:04 DP0 TP0 EP0] Resetting ExpertDistributionRecorder...
+[2026-12-15 23:52:04 DP0 TP0 EP0] [EPLBManager] system started, will rebalance per 1000 iterations.
+[2026-12-15 23:52:04 DP0 TP0 EP0] Load weight begin. avail mem=60.76 GB
+[2026-12-15 23:52:04 DP1 TP1 EP1] Resetting ExpertDistributionRecorder...
+[2026-12-15 23:52:04 DP0 TP0 EP0] DeepEP: fusion off by default (use --enforce-shared-experts-fusion to enable). Shared experts fusion optimization is disabled.
+[2026-12-15 23:52:04 DP2 TP2 EP2] Resetting ExpertDistributionRecorder...
+[2026-12-15 23:52:04 DP1 TP1 EP1] [EPLBManager] system started, will rebalance per 1000 iterations.
+[2026-12-15 23:52:04 DP2 TP2 EP2] [EPLBManager] system started, will rebalance per 1000 iterations.
+[2026-12-15 23:52:04 DP1 TP1 EP1] Load weight begin. avail mem=61.06 GB
+[2026-12-15 23:52:04 DP2 TP2 EP2] Load weight begin. avail mem=60.80 GB
+[2026-12-15 23:52:04 DP3 TP3 EP3] FlashInfer TRTLLM MoE deferred finalize is disabled (moe_runner_backend=auto, quant_method=UnquantizedFusedMoEMethod).
+[2026-12-15 23:52:04 DP0 TP0 EP0] FlashInfer TRTLLM MoE deferred finalize is disabled (moe_runner_backend=auto, quant_method=UnquantizedFusedMoEMethod).
+[2026-12-15 23:52:04 DP1 TP1 EP1] FlashInfer TRTLLM MoE deferred finalize is disabled (moe_runner_backend=auto, quant_method=UnquantizedFusedMoEMethod).
+[2026-12-15 23:52:04 DP2 TP2 EP2] FlashInfer TRTLLM MoE deferred finalize is disabled (moe_runner_backend=auto, quant_method=UnquantizedFusedMoEMethod).
+[2026-12-15 23:52:04 DP3 TP3 EP3] get env SGLANG_DEEPEP_NUM_MAX_DISPATCH_TOKENS_PER_RANK = 512
+[2026-12-15 23:52:04 DP0 TP0 EP0] get env SGLANG_DEEPEP_NUM_MAX_DISPATCH_TOKENS_PER_RANK = 512
+[2026-12-15 23:52:04 DP2 TP2 EP2] get env SGLANG_DEEPEP_NUM_MAX_DISPATCH_TOKENS_PER_RANK = 512
+[2026-12-15 23:52:04 DP1 TP1 EP1] get env SGLANG_DEEPEP_NUM_MAX_DISPATCH_TOKENS_PER_RANK = 512
+Multi-thread loading shards:   0% Completed | 0/4 [00:00<?, ?it/s]Multi-thread loading shards:  25% Completed | 1/4 [00:00<00:01,  1.51it/s]Multi-thread loading shards:  50% Completed | 2/4 [00:01<00:01,  1.29it/s]Multi-thread loading shards: 100% Completed | 4/4 [00:01<00:00,  2.52it/s]
+[2026-12-15 23:52:10 DP0 TP0 EP0] get env ASCEND_OPP_PATH = /usr/local/Ascend/cann-9.0.0/opp
+[2026-12-15 23:52:11 DP0 TP0 EP0] get env LOGNAME = l00899010
+[2026-12-15 23:52:11 DP1 TP1 EP1] get env ASCEND_OPP_PATH = /usr/local/Ascend/cann-9.0.0/opp
+[2026-12-15 23:52:11 DP2 TP2 EP2] get env ASCEND_OPP_PATH = /usr/local/Ascend/cann-9.0.0/opp
+[2026-12-15 23:52:11 DP2 TP2 EP2] get env LOGNAME = l00899010
+[2026-12-15 23:52:11 DP3 TP3 EP3] get env ASCEND_OPP_PATH = /usr/local/Ascend/cann-9.0.0/opp
+[2026-12-15 23:52:11 DP1 TP1 EP1] get env LOGNAME = l00899010
+[2026-12-15 23:52:12 DP3 TP3 EP3] get env LOGNAME = l00899010
+[2026-12-15 23:52:19 DP0 TP0 EP0] get env HOME = /home/l00899010
+[2026-12-15 23:52:20 DP0 TP0 EP0] get env TE_AUTO_RESTART_COUNTER = 0
+[2026-12-15 23:52:20 DP2 TP2 EP2] get env HOME = /home/l00899010
+[2026-12-15 23:52:20 DP2 TP2 EP2] get env TE_AUTO_RESTART_COUNTER = 0
+[2026-12-15 23:52:20 DP3 TP3 EP3] get env HOME = /home/l00899010
+[2026-12-15 23:52:20 DP1 TP1 EP1] get env HOME = /home/l00899010
+[2026-12-15 23:52:20 DP3 TP3 EP3] get env TE_AUTO_RESTART_COUNTER = 0
+[2026-12-15 23:52:20 DP1 TP1 EP1] get env TE_AUTO_RESTART_COUNTER = 0
+[2026-12-15 23:52:21 DP0 TP0 EP0] get env PYTHONPATH = /home/hww/projects/sglang-policy-default/python:/usr/local/Ascend/cann-9.0.0/python/site-packages:/usr/local/Ascend/cann-9.0.0/opp/built-in/op_impl/ai_core/tbe:
+[2026-12-15 23:52:21 DP2 TP2 EP2] get env PYTHONPATH = /home/hww/projects/sglang-policy-default/python:/usr/local/Ascend/cann-9.0.0/python/site-packages:/usr/local/Ascend/cann-9.0.0/opp/built-in/op_impl/ai_core/tbe:
+[2026-12-15 23:52:21 DP0 TP0 EP0] Load weight end. elapsed=17.54 s, type=DeepseekV2ForCausalLM, avail mem=37.99 GB, mem usage=22.77 GB.
+[2026-12-15 23:52:22 DP3 TP3 EP3] get env PYTHONPATH = /home/hww/projects/sglang-policy-default/python:/usr/local/Ascend/cann-9.0.0/python/site-packages:/usr/local/Ascend/cann-9.0.0/opp/built-in/op_impl/ai_core/tbe:
+[2026-12-15 23:52:22 DP1 TP1 EP1] get env PYTHONPATH = /home/hww/projects/sglang-policy-default/python:/usr/local/Ascend/cann-9.0.0/python/site-packages:/usr/local/Ascend/cann-9.0.0/opp/built-in/op_impl/ai_core/tbe:
+[2026-12-15 23:52:22 DP2 TP2 EP2] Load weight end. elapsed=17.93 s, type=DeepseekV2ForCausalLM, avail mem=38.04 GB, mem usage=22.77 GB.
+[2026-12-15 23:52:22 DP3 TP3 EP3] Load weight end. elapsed=18.33 s, type=DeepseekV2ForCausalLM, avail mem=38.31 GB, mem usage=22.76 GB.
+[2026-12-15 23:52:22 DP1 TP1 EP1] Load weight end. elapsed=18.45 s, type=DeepseekV2ForCausalLM, avail mem=38.30 GB, mem usage=22.77 GB.
+[2026-12-15 23:52:23 DP1 TP1 EP1] Fixing v5 tokenizer component mismatch for /mnt/share/weights/DeepSeek-V2-Lite-Chat: pre_tokenizer Metaspace -> Sequence, decoder Sequence -> ByteLevel
+[2026-12-15 23:52:23 DP0 TP0 EP0] Fixing v5 tokenizer component mismatch for /mnt/share/weights/DeepSeek-V2-Lite-Chat: pre_tokenizer Metaspace -> Sequence, decoder Sequence -> ByteLevel
+[2026-12-15 23:52:23 DP1 TP1 EP1] Restoring add_bos_token=True for /mnt/share/weights/DeepSeek-V2-Lite-Chat (was False after v5 loading)
+[2026-12-15 23:52:23 DP0 TP0 EP0] Restoring add_bos_token=True for /mnt/share/weights/DeepSeek-V2-Lite-Chat (was False after v5 loading)
+/home/hww/projects/sglang-policy-default/python/sglang/srt/utils/common.py:2228: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  tensor_data = torch.ByteTensor(
+[2026-12-15 23:52:23 DP2 TP2 EP2] Fixing v5 tokenizer component mismatch for /mnt/share/weights/DeepSeek-V2-Lite-Chat: pre_tokenizer Metaspace -> Sequence, decoder Sequence -> ByteLevel
+[2026-12-15 23:52:23 DP3 TP3 EP3] Fixing v5 tokenizer component mismatch for /mnt/share/weights/DeepSeek-V2-Lite-Chat: pre_tokenizer Metaspace -> Sequence, decoder Sequence -> ByteLevel
+[2026-12-15 23:52:23 DP2 TP2 EP2] Restoring add_bos_token=True for /mnt/share/weights/DeepSeek-V2-Lite-Chat (was False after v5 loading)
+[2026-12-15 23:52:23 DP3 TP3 EP3] Restoring add_bos_token=True for /mnt/share/weights/DeepSeek-V2-Lite-Chat (was False after v5 loading)
+[2026-12-15 23:52:23 DP3 TP3 EP3] KV Cache is allocated. dtype: torch.bfloat16, #tokens: 4096, KV size: 0.12 GB
+[2026-12-15 23:52:23 DP0 TP0 EP0] KV Cache is allocated. dtype: torch.bfloat16, #tokens: 4096, KV size: 0.12 GB
+[2026-12-15 23:52:23 DP2 TP2 EP2] KV Cache is allocated. dtype: torch.bfloat16, #tokens: 4096, KV size: 0.12 GB
+[2026-12-15 23:52:23 DP3 TP3 EP3] Memory pool end. avail mem=38.19 GB
+[2026-12-15 23:52:23 DP1 TP1 EP1] KV Cache is allocated. dtype: torch.bfloat16, #tokens: 4096, KV size: 0.12 GB
+[2026-12-15 23:52:23 DP0 TP0 EP0] Memory pool end. avail mem=37.88 GB
+[2026-12-15 23:52:23 DP2 TP2 EP2] Memory pool end. avail mem=37.92 GB
+[2026-12-15 23:52:23 DP1 TP1 EP1] Memory pool end. avail mem=38.18 GB
+[2026-12-15 23:52:23 DP0 TP0 EP0] Disable prefill CUDA graph because cuda_graph_config resolved prefill.backend='disabled' (e.g. via --cuda-graph-backend-prefill=disabled or auto-disable rules).
+[2026-12-15 23:52:23 DP3 TP3 EP3] Disable prefill CUDA graph because cuda_graph_config resolved prefill.backend='disabled' (e.g. via --cuda-graph-backend-prefill=disabled or auto-disable rules).
+[2026-12-15 23:52:23 DP2 TP2 EP2] Disable prefill CUDA graph because cuda_graph_config resolved prefill.backend='disabled' (e.g. via --cuda-graph-backend-prefill=disabled or auto-disable rules).
+[2026-12-15 23:52:23 DP0 TP0 EP0] max_total_num_tokens=4096, chunked_prefill_size=2048, max_prefill_tokens=16384, max_running_requests=2, context_len=2048, available_gpu_mem=37.86 GB
+[2026-12-15 23:52:23 DP0 TP0 EP0] Tree cache initialized: source=default impl=ChunkCache hybrid_swa=False hybrid_ssm=False hierarchical=False streaming_wrapped=False
+[2026-12-15 23:52:23 DP3 TP3 EP3] Tree cache initialized: source=default impl=ChunkCache hybrid_swa=False hybrid_ssm=False hierarchical=False streaming_wrapped=False
+[2026-12-15 23:52:23 DP2 TP2 EP2] Tree cache initialized: source=default impl=ChunkCache hybrid_swa=False hybrid_ssm=False hierarchical=False streaming_wrapped=False
+[2026-12-15 23:52:23 DP1 TP1 EP1] Disable prefill CUDA graph because cuda_graph_config resolved prefill.backend='disabled' (e.g. via --cuda-graph-backend-prefill=disabled or auto-disable rules).
+[2026-12-15 23:52:23 DP1 TP1 EP1] Tree cache initialized: source=default impl=ChunkCache hybrid_swa=False hybrid_ssm=False hierarchical=False streaming_wrapped=False
+[2026-12-15 23:52:23] INFO:     Started server process [3222405]
+[2026-12-15 23:52:23] INFO:     Waiting for application startup.
+[2026-12-15 23:52:23] Using default chat sampling params from model generation config: {'temperature': 0.3, 'top_p': 0.95}
+[2026-12-15 23:52:23] INFO:     Application startup complete.
+[2026-12-15 23:52:23] INFO:     Uvicorn running on http://127.0.0.1:31000 (Press CTRL+C to quit)
+/home/hww/miniconda3/envs/sglang-ft/lib/python3.11/site-packages/fastapi/routing.py:345: FastAPIDeprecationWarning: ORJSONResponse is deprecated, FastAPI now serializes data directly to JSON bytes via Pydantic when a return type or response model is set, which is faster and doesn't need a custom response class. Read more in the FastAPI docs: https://fastapi.tiangolo.com/advanced/custom-response/#orjson-or-response-model and https://fastapi.tiangolo.com/tutorial/response-model/
+  return await dependant.call(**values)
+[2026-12-15 23:52:24] INFO:     127.0.0.1:52504 - "GET /fault_tolerance/status HTTP/1.1" 200 OK
+[2026-12-15 23:52:24] get env no_proxy = 127.0.0.1,localhost,::1
+[2026-12-15 23:52:24] INFO:     127.0.0.1:52508 - "GET /model_info HTTP/1.1" 200 OK
+[2026-12-15 23:52:25] INFO:     127.0.0.1:52526 - "POST /v1/tokenize HTTP/1.1" 200 OK
+[2026-12-15 23:52:25] Endpoint '/get_server_info' is deprecated and will be removed in a future version. Please use '/server_info' instead.
+[2026-12-15 23:52:26 DP0 TP0 EP0] get env DEEP_USE_MODE = ops
+[2026-12-15 23:52:26 DP3 TP3 EP3] get env DEEP_USE_MODE = ops
+[2026-12-15 23:52:26 DP2 TP2 EP2] get env DEEP_USE_MODE = ops
+[2026-12-15 23:52:26 DP1 TP1 EP1] get env DEEP_USE_MODE = ops
+[2026-12-15 23:52:27 DP2 TP2 EP2] Prefill batch, #new-seq: 1, #new-token: 128, #cached-token: 0, token usage: 0.03, #running-req: 0, #queue-req: 0, #pending-token: 0, npu graph: False, input throughput (token/s): 31.64
+[2026-12-15 23:52:27 DP0 TP0 EP0] Prefill batch, #new-seq: 1, #new-token: 128, #cached-token: 0, token usage: 0.03, #running-req: 0, #queue-req: 0, #pending-token: 0, npu graph: False, input throughput (token/s): 31.58
+[2026-12-15 23:52:27 DP1 TP1 EP1] Prefill batch, #new-seq: 1, #new-token: 128, #cached-token: 0, token usage: 0.03, #running-req: 0, #queue-req: 0, #pending-token: 0, npu graph: False, input throughput (token/s): 32.57
+[2026-12-15 23:52:27 DP3 TP3 EP3] Prefill batch, #new-seq: 1, #new-token: 128, #cached-token: 0, token usage: 0.03, #running-req: 0, #queue-req: 0, #pending-token: 0, npu graph: False, input throughput (token/s): 31.48
+[2026-12-15 23:52:27] INFO:     127.0.0.1:52532 - "GET /get_server_info HTTP/1.1" 200 OK
+[2026-12-15 23:52:27] INFO:     127.0.0.1:52542 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-15 23:52:27 DP0 TP0 EP0] Prefill batch, #new-seq: 1, #new-token: 256, #cached-token: 0, token usage: 0.09, #running-req: 1, #queue-req: 0, #pending-token: 0, npu graph: False, input throughput (token/s): 522.82
+[2026-12-15 23:52:28] INFO:     127.0.0.1:52510 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-15 23:52:28] The server is fired up and ready to roll!
+[2026-12-15 23:52:30] get env SGLANG_PROFILE_WITH_STACK = true
+[2026-12-15 23:52:30] get env SGLANG_PROFILE_RECORD_SHAPES = true
+[2026-12-15 23:52:30 DP2 TP2 EP2] Profiling starts. Traces will be saved to: /mnt/share/l00899010/sglang-artifacts/npu_ft/perf-ops2-20261215-230725/operator-profile/run/profile-1/profile-four-before/trace (with profile id: 1797349950.1755517)
+[2026-12-15 23:52:30 DP0 TP0 EP0] Profiling starts. Traces will be saved to: /mnt/share/l00899010/sglang-artifacts/npu_ft/perf-ops2-20261215-230725/operator-profile/run/profile-1/profile-four-before/trace (with profile id: 1797349950.1755517)
+[2026-12-15 23:52:30 DP1 TP1 EP1] Profiling starts. Traces will be saved to: /mnt/share/l00899010/sglang-artifacts/npu_ft/perf-ops2-20261215-230725/operator-profile/run/profile-1/profile-four-before/trace (with profile id: 1797349950.1755517)
+[2026-12-15 23:52:30 DP3 TP3 EP3] Profiling starts. Traces will be saved to: /mnt/share/l00899010/sglang-artifacts/npu_ft/perf-ops2-20261215-230725/operator-profile/run/profile-1/profile-four-before/trace (with profile id: 1797349950.1755517)
+[2026-12-15 23:52:30] INFO:     127.0.0.1:52558 - "POST /start_profile HTTP/1.1" 200 OK
+[2026-12-15 23:52:30] INFO:     127.0.0.1:52562 - "POST /generate HTTP/1.1" 200 OK
+[2026-12-15 23:52:31 DP0 TP0 EP0] Prefill batch, #new-seq: 1, #new-token: 256, #cached-token: 0, token usage: 0.06, #running-req: 0, #queue-req: 0, #pending-token: 0, npu graph: False, input throughput (token/s): 76.45
+[2026-12-15 23:52:37 DP0 TP0 EP0] Stop profiling...
+[2026-12-15 23:52:37] [WARNING] [3228033] profiler.py: Incorrect schedule: Stop profiler while current state is RECORD which may result in incomplete parsed data.
+[2026-12-15 23:52:37 DP2 TP2 EP2] Stop profiling...
+[2026-12-15 23:52:37 DP3 TP3 EP3] Stop profiling...
+[2026-12-15 23:52:37 DP1 TP1 EP1] Stop profiling...
+[2026-12-15 23:52:37] [WARNING] [3228081] profiler.py: Incorrect schedule: Stop profiler while current state is RECORD which may result in incomplete parsed data.
+[2026-12-15 23:52:37] [WARNING] [3228080] profiler.py: Incorrect schedule: Stop profiler while current state is RECORD which may result in incomplete parsed data.
+[2026-12-15 23:52:37] [WARNING] [3228079] profiler.py: Incorrect schedule: Stop profiler while current state is RECORD which may result in incomplete parsed data.
+[2026-12-15 23:52:44 DP1 TP1 EP1] get env PYTORCH_NPU_ALLOC_CONF = expandable_segments:True
+[2026-12-15 23:52:44] [INFO] [3244161] profiler.py: Start parsing profiling data in sync mode at: /mnt/share/l00899010/sglang-artifacts/npu_ft/perf-ops2-20261215-230725/operator-profile/run/profile-1/profile-four-before/trace/node73-144_3228079_20261215235230180_ascend_pt
+|/-\|[2026-12-15 23:52:50 DP2 TP2 EP2] get env PYTORCH_NPU_ALLOC_CONF = expandable_segments:True
+[2026-12-15 23:52:50 DP3 TP3 EP3] get env PYTORCH_NPU_ALLOC_CONF = expandable_segments:True
+[2026-12-15 23:52:50] [INFO] [3245803] profiler.py: Start parsing profiling data in sync mode at: /mnt/share/l00899010/sglang-artifacts/npu_ft/perf-ops2-20261215-230725/operator-profile/run/profile-1/profile-four-before/trace/node73-144_3228080_20261215235230180_ascend_pt
+/|[2026-12-15 23:52:50] [INFO] [3245834] profiler.py: Start parsing profiling data in sync mode at: /mnt/share/l00899010/sglang-artifacts/npu_ft/perf-ops2-20261215-230725/operator-profile/run/profile-1/profile-four-before/trace/node73-144_3228081_20261215235230181_ascend_pt
+|/-/-\-\|\|/[2026-12-15 23:52:55] [INFO] [3244374] profiler.py: CANN profiling data parsed in a total time of 0:00:11.027515
+|/-/-\-\|\|/|/-/-\[2026-12-15 23:53:01] [INFO] [3244161] profiler.py: All profiling data parsed in a total time of 0:00:17.681709
+\-[2026-12-15 23:53:02] [INFO] [3246083] profiler.py: CANN profiling data parsed in a total time of 0:00:11.028142
+[2026-12-15 23:53:02 DP1 TP1 EP1] Profiling done. Traces are saved to: /mnt/share/l00899010/sglang-artifacts/npu_ft/perf-ops2-20261215-230725/operator-profile/run/profile-1/profile-four-before/trace
+|\/|-[2026-12-15 23:53:05] [INFO] [3245881] profiler.py: CANN profiling data parsed in a total time of 0:00:15.036940
+[2026-12-15 23:53:05 DP0 TP0 EP0] get env PYTORCH_NPU_ALLOC_CONF = expandable_segments:True
+/[2026-12-15 23:53:06] [INFO] [3251207] profiler.py: Start parsing profiling data in sync mode at: /mnt/share/l00899010/sglang-artifacts/npu_ft/perf-ops2-20261215-230725/operator-profile/run/profile-1/profile-four-before/trace/node73-144_3228033_20261215235230180_ascend_pt
+|\-/|\-/|[2026-12-15 23:53:09] [INFO] [3245834] profiler.py: All profiling data parsed in a total time of 0:00:19.230399
+-\[2026-12-15 23:53:10 DP3 TP3 EP3] Profiling done. Traces are saved to: /mnt/share/l00899010/sglang-artifacts/npu_ft/perf-ops2-20261215-230725/operator-profile/run/profile-1/profile-four-before/trace
+\||/[2026-12-15 23:53:12 DP1 TP1 EP1] NPU FT scheduler iteration failed: dp_rank=1
+Traceback (most recent call last):
+  File "/home/hww/projects/sglang-policy-default/python/sglang/srt/managers/scheduler.py", line 1573, in _run_event_loop_fault_tolerance
+    dispatch_event_loop(self)
+  File "/home/hww/projects/sglang-policy-default/python/sglang/srt/managers/scheduler.py", line 5069, in dispatch_event_loop
+    scheduler.event_loop_normal()
+  File "/home/hww/miniconda3/envs/sglang-ft/lib/python3.11/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hww/projects/sglang-policy-default/python/sglang/srt/managers/scheduler.py", line 1794, in event_loop_normal
+    result = self.run_batch(batch)
+             ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hww/projects/sglang-policy-default/python/sglang/srt/utils/nvtx_utils.py", line 109, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hww/projects/sglang-policy-default/python/sglang/srt/managers/scheduler.py", line 3745, in run_batch
+    batch_result = self.model_worker.forward_batch_generation(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hww/projects/sglang-policy-default/python/sglang/srt/managers/tp_worker.py", line 575, in forward_batch_generation
+    out = self.model_runner.forward(
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hww/projects/sglang-policy-default/python/sglang/srt/model_executor/model_runner.py", line 1417, in forward
+    output = self._maybe_rebalance_after_rank_fault(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hww/projects/sglang-policy-default/python/sglang/srt/model_executor/model_runner.py", line 1927, in _maybe_rebalance_after_rank_fault
+    and bool(
+        ^^^^^
+RuntimeError: operator():../torch_npu/csrc/aten/common/LocalScalarDenseNpu.cpp:23 NPU function error: c10_npu::acl::AclrtSynchronizeStreamWithTimeout(copy_stream), error code is 507046
+[ERROR] 2026-12-15-23:53:12 (PID:3228079, Device:1, RankID:-1) ERR00100 PTA call acl api failed
+[Error]: In the specified timeout waiting event, all tasks in the specified stream are not completed. 
+        Rectify the fault based on the error information in the ascend log.
+[PID: 3228079] 2026-12-15-23:53:12.681.748 Execution_Error_Stream_Synchronize_Timeout(EE1002): Stream synchronize timeout. rtStreamSynchronizeWithTimeout execution failed.
+        Possible Cause: 1. The timeout interval may be improperly set.
+        Solution: 1. Check whether the timeout interval is properly set. 2. Check whether the network is normal.
+        TraceBack (most recent call last):
+        synchronize stream timeout, timeout = 10000ms[FUNC:ReportCallError][FILE:log_inner.cpp][LINE:148]
+
+[2026-12-15 23:53:12 DP1 TP1 EP1] FT discarded 0 in-flight request(s); KV release deferred until device recovery: operator():../torch_npu/csrc/aten/common/LocalScalarDenseNpu.cpp:23 NPU function error: c10_npu::acl::AclrtSynchronizeStreamWithTimeout(copy_stream), error code is 507046
+[ERROR] 2026-12-15-23:53:12 (PID:3228079, Device:1, RankID:-1) ERR00100 PTA call acl api failed
+[Error]: In the specified timeout waiting event, all tasks in the specified stream are not completed. 
+        Rectify the fault based on the error information in the ascend log.
+[PID: 3228079] 2026-12-15-23:53:12.681.748 Execution_Error_Stream_Synchronize_Timeout(EE1002): Stream synchronize timeout. rtStreamSynchronizeWithTimeout execution failed.
+        Possible Cause: 1. The timeout interval may be improperly set.
+        Solution: 1. Check whether the timeout interval is properly set. 2. Check whether the network is normal.
+        TraceBack (most recent call last):
+        synchronize stream timeout, timeout = 10000ms[FUNC:ReportCallError][FILE:log_inner.cpp][LINE:148]
+
+[2026-12-15 23:53:12] FT observed scheduler exception on rank 1: operator():../torch_npu/csrc/aten/common/LocalScalarDenseNpu.cpp:23 NPU function error: c10_npu::acl::AclrtSynchronizeStreamWithTimeout(copy_stream), error code is 507046
+[ERROR] 2026-12-15-23:53:12 (PID:3228079, Device:1, RankID:-1) ERR00100 PTA call acl api failed
+[Error]: In the specified timeout waiting event, all tasks in the specified stream are not completed. 
+        Rectify the fault based on the error information in the ascend log.
+[PID: 3228079] 2026-12-15-23:53:12.681.748 Execution_Error_Stream_Synchronize_Timeout(EE1002): Stream synchronize timeout. rtStreamSynchronizeWithTimeout execution failed.
+        Possible Cause: 1. The timeout interval may be improperly set.
+        Solution: 1. Check whether the timeout interval is properly set. 2. Check whether the network is normal.
+        TraceBack (most recent call last):
+        synchronize stream timeout, timeout = 10000ms[FUNC:ReportCallError][FILE:log_inner.cpp][LINE:148]
+
+/home/hww/miniconda3/envs/sglang-ft/lib/python3.11/site-packages/starlette/middleware/base.py:193: FastAPIDeprecationWarning: ORJSONResponse is deprecated, FastAPI now serializes data directly to JSON bytes via Pydantic when a return type or response model is set, which is faster and doesn't need a custom response class. Read more in the FastAPI docs: https://fastapi.tiangolo.com/advanced/custom-response/#orjson-or-response-model and https://fastapi.tiangolo.com/tutorial/response-model/
+  response = await self.dispatch_func(request, call_next)
+[2026-12-15 23:53:12] INFO:     127.0.0.1:40610 - "POST /generate HTTP/1.1" 503 Service Unavailable
+[2026-12-15 23:53:12] INFO:     127.0.0.1:40614 - "POST /generate HTTP/1.1" 503 Service Unavailable
+[2026-12-15 23:53:12] INFO:     127.0.0.1:40618 - "POST /generate HTTP/1.1" 503 Service Unavailable
+[2026-12-15 23:53:12] [INFO] [3245803] profiler.py: All profiling data parsed in a total time of 0:00:22.680954
+[2026-12-15 23:53:12] INFO:     127.0.0.1:40632 - "GET /fault_tolerance/status HTTP/1.1" 200 OK

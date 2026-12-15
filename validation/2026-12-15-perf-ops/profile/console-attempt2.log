@@ -1,0 +1,3 @@
+Running profile-1 -> /mnt/share/l00899010/sglang-artifacts/npu_ft/perf-ops3-20261215-235543/operator-profile/run/profile-1
+FAILED: artifacts retained at /mnt/share/l00899010/sglang-artifacts/npu_ft/perf-ops3-20261215-235543/operator-profile/run
+Server retained: PID=3290381 log=/mnt/share/l00899010/sglang-artifacts/npu_ft/perf-ops3-20261215-235543/operator-profile/run/profile-1/server/server.log

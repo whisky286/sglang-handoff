@@ -1,0 +1,1 @@
+{"ranks":[{"rank":0,"state":"healthy"},{"rank":1,"state":"unhealthy"},{"rank":2,"state":"healthy"},{"rank":3,"state":"healthy"}],"membership_epoch":0,"serving_membership_epoch":0,"recovery":{"epoch":null,"phase":null,"operation_in_progress":false,"admission_open":false}}
